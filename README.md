@@ -6,6 +6,8 @@ Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.ins
 
 **Preprint** · [DOI 10.5281/zenodo.25247794](https://doi.org/10.5281/zenodo.25247794) · [Source release v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.16) · [Exploratory analysis](exploratory/) · [Offline HTML](paper/gnn-research.html)
 
+For software citations, use the [GNN release index](https://github.com/ActiveInferenceInstitute/.github/blob/main/standards/gnn-releases.md) and the [core archive](https://doi.org/10.5281/zenodo.25306355). For an exact replay, follow the original engine revisions recorded with each result. The calendar date groups releases and does not override those pins.
+
 This repository coordinates twenty paired simulation studies across ten domains. It also asks how much a successful replay reveals about the independence of the checks. The [methods](docs/methods.md) explain the audit model. The [independent benchmarks](https://github.com/ActiveInferenceInstitute/gnn-benchmarks) reconstruct results from the underlying records.
 
 ## Study directory
