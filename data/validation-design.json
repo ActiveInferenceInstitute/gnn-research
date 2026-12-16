@@ -1,0 +1,81 @@
+{
+  "measurements": {
+    "all_ties": 6,
+    "astronomy": {
+      "development_contingent": 0.467731568,
+      "development_distinct": 0.0,
+      "development_gain": 0.0,
+      "development_loss": 0.0,
+      "development_paths": 16384,
+      "development_rolling": 0.467731568,
+      "development_win": 0.0,
+      "mechanism_contingent": 0.43846246208,
+      "mechanism_distinct": 0.768,
+      "mechanism_gain": 0.00023059008,
+      "mechanism_loss": 0.1980946732,
+      "mechanism_paths": 16384,
+      "mechanism_rolling": 0.43869305216,
+      "mechanism_win": 0.17394728003,
+      "stress_contingent": 0.45750620904,
+      "stress_distinct": 0.0,
+      "stress_gain": 0.0,
+      "stress_loss": 0.0,
+      "stress_paths": 16384,
+      "stress_rolling": 0.45750620904,
+      "stress_win": 0.0
+    },
+    "encouragement": {
+      "counts": [
+        44,
+        45,
+        46
+      ],
+      "diagnostics": "3dee2a95b32f13863311aa18f5602fbb3859ce00d5fd5708d79e014173654675",
+      "new_fallbacks": 34,
+      "new_mse": 0.047859080487,
+      "old_mse": 0.046227136042,
+      "only_changed": [
+        60005,
+        60019,
+        60096
+      ],
+      "original_fallbacks": 37,
+      "per_arm": 450
+    },
+    "inventory": {
+      "cap7_rate0.18_unequal": 0,
+      "cap7_rate0.8_unequal": 60,
+      "cap8_rate0.18_unequal": 0,
+      "cap8_rate0.8_unequal": 60,
+      "delta_carry": -1.81875,
+      "delta_discarded": 0.7890625,
+      "delta_disposal": 1.578125,
+      "delta_expired": -0.6015625,
+      "delta_ordered": 4.9453125,
+      "delta_ordering": 2.9671875,
+      "delta_recovery": -4.15625,
+      "delta_score": -13.8984375,
+      "delta_shortage": -16.625,
+      "delta_substitutions": 6.1875,
+      "delta_terminal": 1.390625,
+      "development_unequal_order_states": 0,
+      "mechanism_unequal_order_states": 60,
+      "se_carry": 0.1945547802,
+      "se_discarded": 0.15072509447,
+      "se_disposal": 0.30145018894,
+      "se_expired": 0.081009140079,
+      "se_ordered": 0.24131279367,
+      "se_ordering": 0.1447876762,
+      "se_recovery": 0.32422634674,
+      "se_score": 1.5679742625,
+      "se_shortage": 1.2969053869,
+      "se_substitutions": 0.2952940447,
+      "se_terminal": 0.12313289375,
+      "stress_unequal_order_states": 0
+    },
+    "ordinary_decline": 0.602,
+    "pairs": 20480,
+    "terminal_growth": 1.391
+  },
+  "source": "5a5dad1fed3b19c528eba9723cb0c7fabb0c55157b84da8df22ce974a9c403c7"
+}

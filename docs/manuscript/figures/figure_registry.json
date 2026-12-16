@@ -1,0 +1,68 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "panel-1.png",
+      "caption": "Four receipts passed structure checks and zero had checkout evidence.",
+      "label": "fig:panel1",
+      "metadata": {
+        "alt_text": "receipts. Absent 3, Invalid 3, Unverified 4, Verified 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-2.png",
+      "caption": "The structural validator accepted all ten intact fixtures in two families.",
+      "label": "fig:panel2",
+      "metadata": {
+        "alt_text": "receipts. Information value 3, Bayesian filter 7."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-3.png",
+      "caption": "Each decoding, identity or metric defect produced an invalid row.",
+      "label": "fig:panel3",
+      "metadata": {
+        "alt_text": "mutations. JSON decoding 3, Envelope identity 4, Metric fields 4."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-4.png",
+      "caption": "The audit rejected a link to identical bytes outside the directory.",
+      "label": "fig:panel4",
+      "metadata": {
+        "alt_text": "receipts. Regular file 1, Inside link 1, Outside link 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-5.png",
+      "caption": "Layer-level defects affect the selected case while duplicate identity and stale report pins invalidate the whole constructed report.",
+      "label": "fig:panel5",
+      "metadata": {
+        "alt_text": "verified fixture rows. Intact 10, Expectation drift 9, At tolerance 10, Above tolerance 9, Duplicate case 0, Stale report pin 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-6.png",
+      "caption": "Correctly pinned reports first pass on the audit day. With all other evidence held fixed, reports still pass at 365 days.",
+      "label": "fig:panel6",
+      "metadata": {
+        "alt_text": "verified fixture rows. -1 d 0, 0 d 10, 1 d 10, 30 d 10, 31 d 10, 365 d 10."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-7.png",
+      "caption": "Mean incorrect decisions per audit across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
+      "label": "fig:panel7",
+      "metadata": {
+        "alt_text": "incorrect decisions per audit. pinned 0.64062, ancestry 0.50781, agreement 0.70312."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

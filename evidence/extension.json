@@ -1,0 +1,268 @@
+{
+  "audit_day": "2000-01-01",
+  "case_count": 10,
+  "clock_unit": "UTC days",
+  "plot": {
+    "caption": "Correctly pinned reports first pass on the audit day. With all other evidence held fixed, reports still pass at 365 days.",
+    "labels": [
+      "-1 d",
+      "0 d",
+      "1 d",
+      "30 d",
+      "31 d",
+      "365 d"
+    ],
+    "title": "Pinned report replay by age",
+    "unit": "verified fixture rows",
+    "values": [
+      0,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  "scenarios": [
+    {
+      "age_days": -1,
+      "benchmark_state": "rejected",
+      "observed_at": "2000-01-02T00:00:00Z",
+      "pin_matches": true,
+      "reason": "Benchmark observation postdates the audit",
+      "report_sha256": "718fcc1a505ef005325c7b295b9fb80cd23b72aaa86d4a37950b9e9510119cb0",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": -1,
+      "benchmark_state": "rejected",
+      "observed_at": "2000-01-02T00:00:00Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "718fcc1a505ef005325c7b295b9fb80cd23b72aaa86d4a37950b9e9510119cb0",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": -1,
+      "benchmark_state": "rejected",
+      "observed_at": "2000-01-02T23:59:59Z",
+      "pin_matches": true,
+      "reason": "Benchmark observation postdates the audit",
+      "report_sha256": "a8ea2c7cceb7ef40947bac62cb4a7f1f25a1c1d09ae5278291dd4e3f450adeae",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": -1,
+      "benchmark_state": "rejected",
+      "observed_at": "2000-01-02T23:59:59Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "a8ea2c7cceb7ef40947bac62cb4a7f1f25a1c1d09ae5278291dd4e3f450adeae",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 0,
+      "benchmark_state": "loaded",
+      "observed_at": "2000-01-01T00:00:00Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "146c4eb61b8f2974ce60bd52d0947348f949021a23595ad945e9039556075498",
+      "verified": 10,
+      "verified_under_30_day_policy": 10
+    },
+    {
+      "age_days": 0,
+      "benchmark_state": "rejected",
+      "observed_at": "2000-01-01T00:00:00Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "146c4eb61b8f2974ce60bd52d0947348f949021a23595ad945e9039556075498",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 0,
+      "benchmark_state": "loaded",
+      "observed_at": "2000-01-01T23:59:59Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "8c5eb5d1ba57300fd81989ba2bfe9641fb094e4d6cc05e6deab1b448fe9da160",
+      "verified": 10,
+      "verified_under_30_day_policy": 10
+    },
+    {
+      "age_days": 0,
+      "benchmark_state": "rejected",
+      "observed_at": "2000-01-01T23:59:59Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "8c5eb5d1ba57300fd81989ba2bfe9641fb094e4d6cc05e6deab1b448fe9da160",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 1,
+      "benchmark_state": "loaded",
+      "observed_at": "1999-12-31T00:00:00Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "a31e3caeeb94f3ea124cf688a85215a7c610653d388e76f364d71b0580ef505d",
+      "verified": 10,
+      "verified_under_30_day_policy": 10
+    },
+    {
+      "age_days": 1,
+      "benchmark_state": "rejected",
+      "observed_at": "1999-12-31T00:00:00Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "a31e3caeeb94f3ea124cf688a85215a7c610653d388e76f364d71b0580ef505d",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 1,
+      "benchmark_state": "loaded",
+      "observed_at": "1999-12-31T23:59:59Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "36c5f9e640aeba207485d14b65145ef9d9ab6b9d3d05f0b92f46d4c19bb3fdf5",
+      "verified": 10,
+      "verified_under_30_day_policy": 10
+    },
+    {
+      "age_days": 1,
+      "benchmark_state": "rejected",
+      "observed_at": "1999-12-31T23:59:59Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "36c5f9e640aeba207485d14b65145ef9d9ab6b9d3d05f0b92f46d4c19bb3fdf5",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 30,
+      "benchmark_state": "loaded",
+      "observed_at": "1999-12-02T00:00:00Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "d8111df31ada91a27af2eded2961db90ab89599746128902b6963d47049264d6",
+      "verified": 10,
+      "verified_under_30_day_policy": 10
+    },
+    {
+      "age_days": 30,
+      "benchmark_state": "rejected",
+      "observed_at": "1999-12-02T00:00:00Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "d8111df31ada91a27af2eded2961db90ab89599746128902b6963d47049264d6",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 30,
+      "benchmark_state": "loaded",
+      "observed_at": "1999-12-02T23:59:59Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "edd0a5472e2001fd5da4d134f60a966334d3a13c3f9d09aace80d28c4c2ccdd9",
+      "verified": 10,
+      "verified_under_30_day_policy": 10
+    },
+    {
+      "age_days": 30,
+      "benchmark_state": "rejected",
+      "observed_at": "1999-12-02T23:59:59Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "edd0a5472e2001fd5da4d134f60a966334d3a13c3f9d09aace80d28c4c2ccdd9",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 31,
+      "benchmark_state": "loaded",
+      "observed_at": "1999-12-01T00:00:00Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "fdc71fac451c56c898bde23090ea0db800717d9f5e9ee4c9e5216bf7af35919e",
+      "verified": 10,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 31,
+      "benchmark_state": "rejected",
+      "observed_at": "1999-12-01T00:00:00Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "fdc71fac451c56c898bde23090ea0db800717d9f5e9ee4c9e5216bf7af35919e",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 31,
+      "benchmark_state": "loaded",
+      "observed_at": "1999-12-01T23:59:59Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "de24146ba7cebe6fd4772778d1aac1c382285e732b79cc90660338cf5d9c1f8b",
+      "verified": 10,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 31,
+      "benchmark_state": "rejected",
+      "observed_at": "1999-12-01T23:59:59Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "de24146ba7cebe6fd4772778d1aac1c382285e732b79cc90660338cf5d9c1f8b",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 365,
+      "benchmark_state": "loaded",
+      "observed_at": "1999-01-01T00:00:00Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "bc614832e3734dcb0b6d9fb7a65222a7adf2929ededc684c36e4058cabbde092",
+      "verified": 10,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 365,
+      "benchmark_state": "rejected",
+      "observed_at": "1999-01-01T00:00:00Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "bc614832e3734dcb0b6d9fb7a65222a7adf2929ededc684c36e4058cabbde092",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 365,
+      "benchmark_state": "loaded",
+      "observed_at": "1999-01-01T23:59:59Z",
+      "pin_matches": true,
+      "reason": null,
+      "report_sha256": "43b28fb8aa729b6d9d2ba48b06c3747766fdda4fd50ccb8e364e602326986f16",
+      "verified": 10,
+      "verified_under_30_day_policy": 0
+    },
+    {
+      "age_days": 365,
+      "benchmark_state": "rejected",
+      "observed_at": "1999-01-01T23:59:59Z",
+      "pin_matches": false,
+      "reason": "Benchmark report digest differs from the pin",
+      "report_sha256": "43b28fb8aa729b6d9d2ba48b06c3747766fdda4fd50ccb8e364e602326986f16",
+      "verified": 0,
+      "verified_under_30_day_policy": 0
+    }
+  ]
+}

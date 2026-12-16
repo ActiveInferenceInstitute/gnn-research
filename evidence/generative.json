@@ -1,0 +1,150 @@
+{
+  "gnn_sha256": null,
+  "implementation_sha256": "fb8833844df9ed84476cc028e93f2078ef4eb604cc652c04fecdb81e8f833372",
+  "ledger": {
+    "evaluator.jsonl": "342a7e44ea064870a5cd24973b9ea8b838ddae660652516d669f54b0338d0f5c",
+    "trials.jsonl": "c595196d5eaee982424d819bb1482ded8f2fdcb62573999334d063039964e5b7"
+  },
+  "methods_sha256": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+  "microcase": {
+    "disclosed_acceptance": 0,
+    "mistaken_pin_acceptance": 1,
+    "observable_collision": 1
+  },
+  "phases": {
+    "development": {
+      "contrast": {
+        "adverse": 0,
+        "favorable": 44,
+        "max": 0,
+        "mean": -0.6875,
+        "min": -1,
+        "se": 0.058397074019,
+        "ties": 20
+      },
+      "n": 64,
+      "recovery": {
+        "concealed": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "se": 0.0
+        },
+        "eligible": {
+          "max": 1,
+          "mean": 0.1875,
+          "min": 0,
+          "se": 0.049174737029
+        },
+        "false_accept": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "se": 0.0
+        },
+        "wrong_agreement": {
+          "max": 1,
+          "mean": 0.0625,
+          "min": 0,
+          "se": 0.03049687728
+        }
+      },
+      "scores": {
+        "agreement": {
+          "max": 1,
+          "mean": 0.6875,
+          "min": 0,
+          "se": 0.058397074019
+        },
+        "ancestry": {
+          "max": 0,
+          "mean": 0.0,
+          "min": 0,
+          "se": 0.0
+        },
+        "pinned": {
+          "max": 1,
+          "mean": 0.6875,
+          "min": 0,
+          "se": 0.058397074019
+        }
+      }
+    },
+    "heldout": {
+      "contrast": {
+        "adverse": 0,
+        "favorable": 17,
+        "max": 0,
+        "mean": -0.1328125,
+        "min": -1,
+        "se": 0.03011439343,
+        "ties": 111
+      },
+      "n": 128,
+      "recovery": {
+        "concealed": {
+          "max": 1,
+          "mean": 0.5078125,
+          "min": 0,
+          "se": 0.044362409146
+        },
+        "eligible": {
+          "max": 1,
+          "mean": 0.21875,
+          "min": 0,
+          "se": 0.036683197628
+        },
+        "false_accept": {
+          "max": 1,
+          "mean": 0.5078125,
+          "min": 0,
+          "se": 0.044362409146
+        },
+        "wrong_agreement": {
+          "max": 1,
+          "mean": 0.0859375,
+          "min": 0,
+          "se": 0.024870094949
+        }
+      },
+      "scores": {
+        "agreement": {
+          "max": 1,
+          "mean": 0.703125,
+          "min": 0,
+          "se": 0.040541631599
+        },
+        "ancestry": {
+          "max": 1,
+          "mean": 0.5078125,
+          "min": 0,
+          "se": 0.044362409146
+        },
+        "pinned": {
+          "max": 1,
+          "mean": 0.640625,
+          "min": 0,
+          "se": 0.042576897489
+        }
+      }
+    }
+  },
+  "schema": "gnn-generative/2",
+  "spec": {
+    "baseline": "pinned",
+    "development": "declared",
+    "direction": "min",
+    "finding": "False acceptance of dependent expectations under an incomplete chain of custody",
+    "heldout": "concealed",
+    "limitation": "Synthetic dependency graphs contain a hidden common cause. No local digest authenticates an undeclared input.",
+    "parameters": {
+      "common_probability": 0.6,
+      "correct_probability": 0.86,
+      "unbiased_recheck": 0.93
+    },
+    "proposal": "ancestry",
+    "question": "When can a graph of declared inputs distinguish reproduction from a copied answer?",
+    "roles": {},
+    "unit": "incorrect decisions per audit"
+  }
+}

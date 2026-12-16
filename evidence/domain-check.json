@@ -1,0 +1,73 @@
+{
+  "finding": "A declared failure and an inconsistent success each left nine verified rows. A coherent substitution in the producer and expectation retained all ten with a new matching pin. The original pin withheld all ten.",
+  "limitation": "All values and report layers are constructed. This tests the information available to the hub and does not measure benchmark independence in practice.",
+  "measures": {
+    "absolute_tolerance": 1e-12,
+    "arms": [
+      {
+        "arm": "baseline",
+        "expected_value": 0,
+        "focal_reason": null,
+        "focal_status": "externally_verified",
+        "pin_matches": true,
+        "producer_value": 0,
+        "report_sha256": "146c4eb61b8f2974ce60bd52d0947348f949021a23595ad945e9039556075498",
+        "report_state": "loaded",
+        "reported_status": "success",
+        "verified_rows": 10
+      },
+      {
+        "arm": "producer_only",
+        "expected_value": 0,
+        "focal_reason": "Benchmark reported numerical_failure",
+        "focal_status": "unverified",
+        "pin_matches": true,
+        "producer_value": 0.25,
+        "report_sha256": "dec003f2a1acd336760362ccfded99c25578c1f1a6147b3bdcf1dd177d90f388",
+        "report_state": "loaded",
+        "reported_status": "numerical_failure",
+        "verified_rows": 9
+      },
+      {
+        "arm": "producer_and_expected",
+        "expected_value": 0.25,
+        "focal_reason": null,
+        "focal_status": "externally_verified",
+        "pin_matches": true,
+        "producer_value": 0.25,
+        "report_sha256": "ce1b49005319d0c6405d2b1597d1672686131db6a74179b5a08f268f504bc49a",
+        "report_state": "loaded",
+        "reported_status": "success",
+        "verified_rows": 10
+      },
+      {
+        "arm": "shared_expectation_old_pin",
+        "expected_value": 0.25,
+        "focal_reason": "No eligible benchmark case",
+        "focal_status": "unverified",
+        "pin_matches": false,
+        "producer_value": 0.25,
+        "report_sha256": "ce1b49005319d0c6405d2b1597d1672686131db6a74179b5a08f268f504bc49a",
+        "report_state": "rejected",
+        "reported_status": "success",
+        "verified_rows": 0
+      },
+      {
+        "arm": "inconsistent_success",
+        "expected_value": 0,
+        "focal_reason": "Incomplete or inconsistent benchmark evidence",
+        "focal_status": "unverified",
+        "pin_matches": true,
+        "producer_value": 0.25,
+        "report_sha256": "78209e3c52df2dbf5960b9b9279ac5e9718da6c659a0100d9de20b3e58989ce4",
+        "report_state": "loaded",
+        "reported_status": "success",
+        "verified_rows": 9
+      }
+    ],
+    "baseline_value": 0,
+    "metric": "repeat_net",
+    "substitute_value": 0.25
+  },
+  "question": "Does agreement across report layers identify an independent numerical expectation?"
+}

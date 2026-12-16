@@ -1,0 +1,168 @@
+{
+  "finding": "All 10 constructed rows passed intact and 10 passed at tolerance. Expectation drift left 9 passing and excess deviation left 9. A duplicate case left 0 passing and a stale report pin left 0.",
+  "inputs": {
+    "absolute_tolerance": 1e-12,
+    "case_count": 10,
+    "example_deviation_above_tolerance": 2e-12,
+    "initial_metric_values": [
+      0
+    ]
+  },
+  "limitation": "The report and receipts are constructed fixtures that exercise the join under assumed pins.",
+  "panel": {
+    "caption": "Layer-level defects affect the selected case while duplicate identity and stale report pins invalidate the whole constructed report.",
+    "labels": [
+      "Intact",
+      "Expectation drift",
+      "At tolerance",
+      "Above tolerance",
+      "Duplicate case",
+      "Stale report pin"
+    ],
+    "title": "Scope of benchmark report faults",
+    "unit": "verified fixture rows",
+    "values": [
+      10,
+      9,
+      10,
+      9,
+      0,
+      0
+    ]
+  },
+  "question": "How far does one defect in a linked benchmark report propagate?",
+  "scenarios": [
+    {
+      "change": "All ten constructed success rows",
+      "changed_case": "01-swarm-choice",
+      "counts": {
+        "absent": 0,
+        "externally_verified": 10,
+        "invalid": 0,
+        "unverified": 0
+      },
+      "example_sha256": "a89883991f10f8c1bd643125c0c287aa996c5bef52d4dbe59b5036713d810dfa",
+      "first_case_reason": null,
+      "label": "Intact",
+      "report_state": "loaded",
+      "verified_cases": [
+        "01-swarm-choice",
+        "02-replication",
+        "03-proof-repair",
+        "04-ensemble-music",
+        "05-supply-chains",
+        "06-transients",
+        "07-ant-labor",
+        "08-causal-discovery",
+        "09-transit",
+        "10-precedent"
+      ]
+    },
+    {
+      "change": "First fixture layer expectation and observation set to the tolerance",
+      "changed_case": "01-swarm-choice",
+      "counts": {
+        "absent": 0,
+        "externally_verified": 9,
+        "invalid": 0,
+        "unverified": 1
+      },
+      "example_sha256": "a89883991f10f8c1bd643125c0c287aa996c5bef52d4dbe59b5036713d810dfa",
+      "first_case_reason": "Incomplete or inconsistent benchmark evidence",
+      "label": "Expectation drift",
+      "report_state": "loaded",
+      "verified_cases": [
+        "02-replication",
+        "03-proof-repair",
+        "04-ensemble-music",
+        "05-supply-chains",
+        "06-transients",
+        "07-ant-labor",
+        "08-causal-discovery",
+        "09-transit",
+        "10-precedent"
+      ]
+    },
+    {
+      "change": "First checkout example observation and deviation set to 1e-12",
+      "changed_case": "01-swarm-choice",
+      "counts": {
+        "absent": 0,
+        "externally_verified": 10,
+        "invalid": 0,
+        "unverified": 0
+      },
+      "example_sha256": "d484c9d4b7a937368ab1768004d9093a2b2c80346d0d70439b8254a76cc79349",
+      "first_case_reason": null,
+      "label": "At tolerance",
+      "report_state": "loaded",
+      "verified_cases": [
+        "01-swarm-choice",
+        "02-replication",
+        "03-proof-repair",
+        "04-ensemble-music",
+        "05-supply-chains",
+        "06-transients",
+        "07-ant-labor",
+        "08-causal-discovery",
+        "09-transit",
+        "10-precedent"
+      ]
+    },
+    {
+      "change": "First checkout example observation and deviation set to 2e-12",
+      "changed_case": "01-swarm-choice",
+      "counts": {
+        "absent": 0,
+        "externally_verified": 9,
+        "invalid": 0,
+        "unverified": 1
+      },
+      "example_sha256": "71febaa4f50ffa95b165b0f0d4b48f5dcb7f72936eb337e74e25f30ee8a58037",
+      "first_case_reason": "Incomplete or inconsistent benchmark evidence",
+      "label": "Above tolerance",
+      "report_state": "loaded",
+      "verified_cases": [
+        "02-replication",
+        "03-proof-repair",
+        "04-ensemble-music",
+        "05-supply-chains",
+        "06-transients",
+        "07-ant-labor",
+        "08-causal-discovery",
+        "09-transit",
+        "10-precedent"
+      ]
+    },
+    {
+      "change": "First case appended a second time",
+      "changed_case": "01-swarm-choice",
+      "counts": {
+        "absent": 0,
+        "externally_verified": 0,
+        "invalid": 0,
+        "unverified": 10
+      },
+      "example_sha256": "a89883991f10f8c1bd643125c0c287aa996c5bef52d4dbe59b5036713d810dfa",
+      "first_case_reason": "No eligible benchmark case",
+      "label": "Duplicate case",
+      "report_state": "rejected",
+      "verified_cases": []
+    },
+    {
+      "change": "One trailing space added to the intact report after hashing",
+      "changed_case": "01-swarm-choice",
+      "counts": {
+        "absent": 0,
+        "externally_verified": 0,
+        "invalid": 0,
+        "unverified": 10
+      },
+      "example_sha256": "a89883991f10f8c1bd643125c0c287aa996c5bef52d4dbe59b5036713d810dfa",
+      "first_case_reason": "No eligible benchmark case",
+      "label": "Stale report pin",
+      "report_state": "rejected",
+      "verified_cases": []
+    }
+  ]
+}

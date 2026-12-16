@@ -1,0 +1,22 @@
+{
+  "bridge": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+  "domain_roster": [
+    "gnn-swarm-choice",
+    "gnn-replication",
+    "gnn-proof-repair",
+    "gnn-ensemble-music",
+    "gnn-supply-chains",
+    "gnn-transients",
+    "gnn-ant-labor",
+    "gnn-causal-discovery",
+    "gnn-transit",
+    "gnn-precedent"
+  ],
+  "files": {},
+  "role": "Provenance audit only. No physical observation model.",
+  "upstream": {
+    "Active_Inference_Ontology": "2e87cb3659eab765386222c33b5b7d880ca36583",
+    "Generalized_Notation_Notation": "4c249ce89d8375ee3f67afbdad30bfee704cec63",
+    "fep_formal": "a1088835807114d014fa5dc8752d8747805d4485"
+  }
+}

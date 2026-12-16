@@ -1,0 +1,19 @@
+# Introduction
+
+Suppose a producer and an evaluator hand over the same number. Their commands differ, their source trees differ and each report matches its content digest. A reviewer then discovers that both commands read a common table of answers. Every result can be reproduced, yet the intended cross-check has disappeared.
+
+We model this problem as inference about an unobserved production history. In the first experiment shared calculations leave a visible dependency. The second permits a private common source that neither record names. The two settings separate the benefit of tracing ancestry from the stronger claim that a successful trace identifies independent work. The distinction also matters in the earlier, file-based audit.
+
+Consider two failed audits. In the first, a researcher has reformatted a single result file. In the second, the shared benchmark report differs from its pinned digest. Both collections fail a completeness check, yet the first permits reuse of nine independent comparisons and the second permits none. A useful model of reproducibility must distinguish these situations even when a file is also missing.
+
+Generalized Notation Notation (GNN) was developed to communicate the assumptions of generative models in a representation suitable for human interpretation and software use. The original work relates linguistic, visual and executable representations of a model. A distributed program adds another requirement. A reader should be able to trace a numerical statement to the particular model bytes, analytical control and software revision from which it came. [@smekal2023gnn]
+
+The initial research program includes ten proposed studies, a coordination hub and an independent benchmark. Three studies start with a static latent state and a choice about acquiring another observation. Seven start with a two-observation Bayesian filter. The domains include animal behavior, research design, formal proof, ensemble timing, supply chains, transient astronomy, causal interventions, transit and legal retrieval. The synthetic controls expose shared interfaces at a scale where calculation is transparent. Treating a stored expected answer as evidence of a current passing implementation would defeat that purpose.
+
+We ask two questions of the same protocol. When a check fails, which comparisons remain usable? When all checks pass, can the result identify independent numerical corroboration? The hub validates the envelope and links it to a pinned benchmark record. The benchmark owns the numerical expectation. We vary receipt files and shared report fields independently to measure the scope of failure. A second intervention changes a producer value and then changes whether the benchmark expectation remains fixed. This distinguishes evidence linkage from the benchmark's production history.
+
+An audit also needs to say *when* an agreement was established. Replaying an old result can be useful when reproducing a published calculation, whereas accepting current results may require evidence from a newer revision or time window. In-toto binds supply-chain steps to signed statements by identified functionaries [@torresarias2019]. That approach distinguishes a claimed production step from the artifact it produces. Our application instead starts from operator-supplied pins and uses the recorded observation date to bound replay. We ask how much an audit can infer from that date after digest agreement is secured.
+
+## From replication to falsification
+
+Two implementations can agree because they share an incorrect world generator. We separate the sources of simulated observations, decisions and scores, then trace the remaining dependencies across 20 experiments. The criterion is agreement on consequences of the specified law. A new generator should reproduce the distribution and timing constraints. A new evaluator should agree for the same realized action and world. These are distinct tests.

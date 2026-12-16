@@ -1,0 +1,19 @@
+## The provenance join
+
+The paired studies reuse generated worlds so that both policies can be evaluated against the same exogenous conditions. They also use evidence whose origin can determine what a policy is entitled to infer. A proof receipt binds to an exact candidate and scope. A historical notice binds to particular fictional opinions, with a release date and an effective date. A replication report has a source cohort that can overlap with an earlier cohort even when the reports have distinct identifiers. Each case requires a relation between an observation and the state or artifact to which it applies. The relation alone carries no probability model.
+
+For a planned run, let $P(u,k)$ name the required evidence kind $k$ for unit $u$. Let $E$ hold emitted receipts with the study, environment, artifact, and release metadata needed to resolve them. A time-qualified join can be written as
+$$
+J_T=\{(u,k,e): (u,k)\in P,\ e\in E,\ K_P(u,k)=K_E(e),\ t_{\mathrm{release}}(e)<T\}.
+$$
+The key is the full identity required for the question. Joining a Lean receipt on a candidate name alone can confuse different terms or environments. Checking a fictional opinion's publication key cannot establish that its supersession notice was already available. If cardinality is expected to be one, an unmatched row records absent evidence and duplicate matches require resolution. Treating either as an ordinary observed result can silently change the sample or supply evidence the policy could not have seen.
+
+## Independence after the join
+
+Dependence among effect estimates matters to synthesis even when each observation can be traced unambiguously [@cheung2019]. Suppose two equal-precision reports have identity-verified records and estimate the same effect $\theta$. Each inherits a hidden cohort shock $S$, with independent errors $\epsilon_1,\epsilon_2$. The reports $Y_1=\theta+S+\epsilon_1$ and $Y_2=\theta+S+\epsilon_2$ have covariance $\operatorname{Var}(S)$ conditional on $\theta$. If all three noise terms have variance one, treating the reports as independent would assign their average variance one. The actual variance is $1+1/2$. Conversely, a reanalysis can remove a common disturbance entirely even if its custody record links to previous work. Identity and probability factorization answer different questions.
+
+The overlap audit models a priced attempt to determine whether a cohort disturbance can recur. The registry experiment concerns a separate issue: whether a site disclosed its result conditional on the result itself. Historical retrieval and proof repair offer different controls. The historical cutoff blocks information that arrives after the query. In proof repair, a current receipt permits evidence transfer across repeat actions only within its stated scope. Neither operation implies that repeated measurements or diagnostics form independent trials. This distinction also applies to recruiting animals. Individual encounters can repeat one inspection, a concern related to prior work on communication and independence in swarm choice [@list2009independence].
+
+## Checks at the evidence boundary
+
+A replay should first count unmatched, duplicate, and late records by study phase. It should then verify that each released observation is available before the corresponding decision and reconcile both arms to the same scheduled worlds. A separate audit should enumerate common cohorts, shared environmental shocks, copied observations, and adaptive selection. These determine clustering or likelihood terms even where every key is unique. A useful perturbation is to retain correct receipt identities while varying whether two reports inherit the same cohort noise. A second perturbation preserves the distribution of observations while moving a receipt past its cutoff. The first changes scientific dependence without invalidating custody. The second changes admissibility without changing the source process.

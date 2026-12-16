@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ActiveInferenceInstitute/gnn-research/blob/main/schemas/reference-v1.schema.json",
+  "title": "GNN research numerical reference v1",
+  "type": "object",
+  "required": ["schema", "repository", "case", "stage", "source_sha256", "metrics"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "gnn-research/reference-v1"},
+    "repository": {"type": "string", "pattern": "^gnn-[a-z0-9]+(?:-[a-z0-9]+)*(?![\\s\\S])"},
+    "case": {"type": "string", "pattern": "^(?:0[1-9]|10)-[a-z0-9]+(?:-[a-z0-9]+)*(?![\\s\\S])"},
+    "stage": {"const": "synthetic"},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$", "minLength": 64, "maxLength": 64},
+    "metrics": {"type": "object", "additionalProperties": {"type": "number"}}
+  },
+  "if": {"properties": {"case": {"pattern": "^0[1-3]-"}}},
+  "then": {"properties": {"metrics": {
+    "required": ["repeat_net", "fresh_net", "stop_net"], "maxProperties": 3
+  }}},
+  "else": {"properties": {"metrics": {
+    "required": ["first_posterior", "prediction", "last_posterior", "sequence_probability"], "maxProperties": 4
+  }}}
+}

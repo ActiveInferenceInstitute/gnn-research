@@ -1,0 +1,108 @@
+{
+  "findings": "The offline audit accepted all ten intact envelopes, rejected all eleven mutations and promoted zero fixture receipts.",
+  "limits": "These constructed controls exercise evidence classification, with checkout certification and scientific validity outside their scope.",
+  "panels": [
+    {
+      "caption": "Four receipts passed structure checks and zero had checkout evidence.",
+      "labels": [
+        "Absent",
+        "Invalid",
+        "Unverified",
+        "Verified"
+      ],
+      "title": "Mixed fixture receipt status",
+      "unit": "receipts",
+      "values": [
+        3,
+        3,
+        4,
+        0
+      ]
+    },
+    {
+      "caption": "The structural validator accepted all ten intact fixtures in two families.",
+      "labels": [
+        "Information value",
+        "Bayesian filter"
+      ],
+      "title": "Accepted intact reference shapes",
+      "unit": "receipts",
+      "values": [
+        3,
+        7
+      ]
+    },
+    {
+      "caption": "Each decoding, identity or metric defect produced an invalid row.",
+      "labels": [
+        "JSON decoding",
+        "Envelope identity",
+        "Metric fields"
+      ],
+      "title": "Rejected individual mutations",
+      "unit": "mutations",
+      "values": [
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "caption": "The audit rejected a link to identical bytes outside the directory.",
+      "labels": [
+        "Regular file",
+        "Inside link",
+        "Outside link"
+      ],
+      "title": "Accepted receipt by file location",
+      "unit": "receipts",
+      "values": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "question": "Can one registry track whether all receipts are present and which have independent evidence?",
+  "raw": {
+    "file_layout": {
+      "Inside link": "unverified",
+      "Outside link": "invalid",
+      "Regular file": "unverified"
+    },
+    "intact_counts": {
+      "absent": 0,
+      "externally_verified": 0,
+      "invalid": 0,
+      "unverified": 10
+    },
+    "mixed_counts": {
+      "absent": 3,
+      "externally_verified": 0,
+      "invalid": 3,
+      "unverified": 4
+    },
+    "mutations": {
+      "Envelope identity": {
+        "Malformed digest": "invalid",
+        "Stale schema": "invalid",
+        "Wrong repository": "invalid",
+        "Wrong stage": "invalid"
+      },
+      "JSON decoding": {
+        "Duplicate nested key": "invalid",
+        "Non-JSON NaN": "invalid",
+        "Truncated JSON": "invalid"
+      },
+      "Metric fields": {
+        "Overflow to infinity": "invalid",
+        "Unexpected metric": "invalid",
+        "Wrong type boolean": "invalid",
+        "Wrong type string": "invalid"
+      }
+    }
+  },
+  "short": "GNN Receipt Audit",
+  "synthetic_fixture_only": true,
+  "title": "Auditing Synthetic Reference Receipts Across Ten GNN Studies"
+}

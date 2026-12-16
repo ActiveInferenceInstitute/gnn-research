@@ -1,0 +1,552 @@
+[
+  {
+    "anchors": [
+      {
+        "key": "tutor",
+        "label": "ASSISTments",
+        "title": "ASSISTmentsData - 2009-2010 ASSISTment Data",
+        "url": "https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data"
+      },
+      {
+        "key": "edupri",
+        "label": "Teaching theory",
+        "title": "Active Inference and teacher development",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/13664530.2026.2631491"
+      }
+    ],
+    "comparison": "Compare Bayesian knowledge tracing and a mastery rule on future response log loss using learner-held-out sequences. In simulation compare delayed retention under equal teaching time. Remove forgetting.",
+    "data_dependencies": "Versioned ASSISTments response, problem-skill and hint records with learner-level linkage. Include latency only where its definition and completeness are documented.",
+    "field": "Education",
+    "mechanism": "Infer mastery, forgetting and misconceptions from answers, latency if available and hints. Offer a probe, explanation, practice or delayed review. Prefer retained learning per learner-minute.",
+    "program": "Shared understanding",
+    "promotion_gate": "Proceed once a learner-disjoint time-ordered split and mastery baseline can replay the same response stream. Defer claims about tutoring effects until controlled action variation and delayed retention outcomes are available.",
+    "question": "Should a tutor teach, test or wait?",
+    "rank": 11,
+    "release_boundary": "Release a prerequisite graph and a trace of why each item was selected. Logged choices cannot identify the effect of tutoring actions absent from the records. Reserve causal claims for controlled evaluation.",
+    "reuse": {
+      "Active_Skillference": "https://github.com/ActiveInferenceInstitute/Active_Skillference",
+      "courses": "https://github.com/ActiveInferenceInstitute/courses"
+    },
+    "scale": "Begin with two prerequisite skills and a confusable misconception. Scale to courses where the teacher infers a learner model and students infer which explanations help them.",
+    "stage": "Extend",
+    "title": "Tutoring and curriculum design"
+  },
+  {
+    "anchors": [
+      {
+        "key": "power",
+        "label": "CityLearn",
+        "title": "CityLearn — CityLearn 3.8.4 documentation",
+        "url": "https://www.citylearn.net/"
+      },
+      {
+        "key": "grid",
+        "label": "Two-level active inference",
+        "title": "Active Inference for Energy Control and Planning in Smart Buildings and Communities | IEEE Conference Publication | IEEE Xplore",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11163878"
+      }
+    ],
+    "comparison": "Give controllers a common forecast error. Compare local control, rule-based demand response and model predictive control on coincident peak, energy cost and discomfort. Hold out weather years.",
+    "data_dependencies": "CityLearn scenario and weather-file versions, load and tariff time series, comfort bounds and feeder capacity in consistent units.",
+    "field": "Infrastructure",
+    "mechanism": "Infer occupancy, thermal inertia and neighbors’ flexibility from local meters, forecasts and delayed summaries. Schedule simulated storage and shift flexible demand under comfort constraints.",
+    "program": "Resource allocation",
+    "promotion_gate": "Proceed once energy balance, comfort constraints and year-disjoint splits replay under equal forecast inputs. Defer district conclusions if either benchmark or novel controller receives different feasible actions.",
+    "question": "When do cooperating buildings create a new peak?",
+    "rank": 12,
+    "release_boundary": "Publish a CityLearn-compatible stress test for correlated responses. Vary message delay and shared forecast error separately. Look for cases where coordination raises peak demand despite better local forecasts.",
+    "reuse": {
+      "Active_Fedference": "https://github.com/ActiveInferenceInstitute/Active_Fedference",
+      "Biofirm": "https://github.com/ActiveInferenceInstitute/Biofirm"
+    },
+    "scale": "Grow from two simulated buildings sharing a capacity limit to districts with storage and flexible loads. Existing active inference work already covers building and community control.",
+    "stage": "Extend",
+    "title": "Community energy and flexible demand"
+  },
+  {
+    "anchors": [
+      {
+        "key": "commons",
+        "label": "Watershed experiments",
+        "title": "Collective action for watershed management: field experiments in Colombia and Kenya | Environment and Development Economics | Cambridge Core",
+        "url": "https://www.cambridge.org/core/journals/environment-and-development-economics/article/abs/collective-action-for-watershed-management-field-experiments-in-colombia-and-kenya/BB2CC2EC4F930F0BB78968B27629E5C9"
+      }
+    ],
+    "comparison": "Vary upstream advantage and reporting accuracy. Compare equal shares, conditional cooperation and self-interested policies. Measure downstream shortfall, total yield and contribution persistence at fixed inflow.",
+    "data_dependencies": "Published field-game protocol where available and a documented synthetic canal model with inflow, conveyance losses, allocation rights and task costs.",
+    "field": "Institutions",
+    "mechanism": "Infer available flow, maintenance quality and others’ willingness to contribute from deliveries and public accounts. Invest, request a reading or adjust simulated withdrawals. Declare group and individual preferences separately.",
+    "program": "Resource allocation",
+    "promotion_gate": "Proceed once water balance closes and downstream shortfall changes in a known stress case. Defer calibration to real watersheds until authoritative allocation and flow histories are available.",
+    "question": "What keeps downstream users in a shared system?",
+    "rank": 13,
+    "release_boundary": "Publish a simulation of rule changes informed by field games. Separate physical scarcity from beliefs about compliance. Report the distribution of outcomes under multiple equity criteria.",
+    "reuse": {
+      "Biofirm": "https://github.com/ActiveInferenceInstitute/Biofirm",
+      "GEO_INFER": "https://github.com/ActiveInferenceInstitute/GEO_INFER"
+    },
+    "scale": "Start with an upstream and a downstream user maintaining a canal. Add households, tributaries, seasonal supply and competing allocation rules over several years.",
+    "stage": "Extend",
+    "title": "Irrigation commons and water rights"
+  },
+  {
+    "anchors": [
+      {
+        "key": "oss",
+        "label": "GH Archive",
+        "title": "GH Archive",
+        "url": "https://www.gharchive.org/"
+      }
+    ],
+    "comparison": "Compare first-in-first-out, shortest-task and expertise-based routing. Predict time to first response on future repositories. Simulate assignment changes and measure long waits, rework and load concentration.",
+    "data_dependencies": "Bounded GH Archive snapshots joined by immutable repository and change IDs, with timestamp normalization, event coverage and redaction rules.",
+    "field": "Software ecosystems",
+    "mechanism": "Estimate task difficulty, queue pressure and reviewer availability from public event histories. Assign a simulated review, request clarification or batch changes. Prefer timely review without concentrating load.",
+    "program": "Independent evidence",
+    "promotion_gate": "Proceed once a repository-held-out split and censoring-aware baseline replay. Defer policy effects when the logs omit the reviewer-availability state or relevant alternatives.",
+    "question": "Which review prevents a queue from stalling?",
+    "rank": 14,
+    "release_boundary": "Publish an anonymized queue replay. Group repeat notifications by underlying change and model incomplete event histories. Keep individuals out of rankings and distinguish observed latency from hypothetical routing improvements.",
+    "reuse": {
+      "COGANT": "https://github.com/ActiveInferenceInstitute/COGANT",
+      "aii-evidence": "https://github.com/ActiveInferenceInstitute/aii-evidence"
+    },
+    "scale": "Model one repository, then shared maintainers, dependencies and release cycles across projects. Connect changes in source structure to the social process of review.",
+    "stage": "Extend",
+    "title": "Open-source maintenance networks"
+  },
+  {
+    "anchors": [
+      {
+        "key": "weather",
+        "label": "WeatherBench 2",
+        "title": "WeatherBench 2 Data Guide — WeatherBench 2 documentation",
+        "url": "https://weatherbench2.readthedocs.io/en/latest/data-guide.html"
+      }
+    ],
+    "comparison": "Mask reanalysis fields and reveal selected values. Compare uniform, maximum-variance and ensemble sensitivity sampling. Score next-day probabilistic forecasts on held-out years and rare regimes.",
+    "data_dependencies": "Pinned WeatherBench 2 variables, grids and UTC times plus a versioned collection of synthetic masks aligned to that grid.",
+    "field": "Earth systems",
+    "mechanism": "Infer a weather regime, spatial residuals and sensor bias from sparse pressure, wind and temperature. Query a cell, cross-check a station or wait. Prefer lower forecast error within a sampling budget.",
+    "program": "Adaptive sensing",
+    "promotion_gate": "Proceed once a persistence or fixed forecaster and uniform queries run on disjoint years with identical observation budgets. Defer sensor deployment claims until independent physical station readings are available.",
+    "question": "Where would one more measurement help most?",
+    "rank": 15,
+    "release_boundary": "Publish a station-placement simulator with moving observation gaps. Use reanalysis as a proxy field and disclose that simulated station readings cannot validate physical deployment.",
+    "reuse": {
+      "GEO_INFER": "https://github.com/ActiveInferenceInstitute/GEO_INFER",
+      "fundamentals": "https://github.com/ActiveInferenceInstitute/fundamentals"
+    },
+    "scale": "Expand the Institute’s four-state weather example to a coastal region with sparse stations, then to linked regions and moving fronts. Begin by choosing observations for a fixed forecaster.",
+    "stage": "Extend",
+    "title": "Weather and adaptive observation"
+  },
+  {
+    "anchors": [
+      {
+        "key": "ground",
+        "label": "CoDraw-iCR",
+        "title": "Instruction Clarification Requests in Multimodal Collaborative Dialogue Games: Tasks, and an Analysis of the CoDraw Dataset",
+        "url": "https://aclanthology.org/2023.eacl-main.169/"
+      }
+    ],
+    "comparison": "Withhold later turns. Compare always-ask, never-ask and entropy-threshold policies. Score human clarification prediction on held-out dialogues and scene accuracy per turn with a simulated respondent.",
+    "data_dependencies": "CoDraw-iCR release files with dialogue IDs, scenes, clarification turns and their applicable terms. Supply a separately versioned simulated respondent.",
+    "field": "Communication",
+    "mechanism": "Infer intended objects, relations and shared knowledge from an instruction and partial scene. Ask a contrastive question, place an object or revise. Minimize scene errors and unnecessary turns.",
+    "program": "Shared understanding",
+    "promotion_gate": "Proceed once scene or dialogue grouping blocks leakage and the held-out labels can support a clarification baseline. Defer alternative-turn claims if they depend on untested respondent behavior.",
+    "question": "When is a question better than a guess?",
+    "rank": 16,
+    "release_boundary": "Release a replay showing alternative referents and the question that would separate them. Counterfactual answers require a respondent model. A recorded dialogue supplies one realized path.",
+    "reuse": {
+      "CEREBRUM": "https://github.com/ActiveInferenceInstitute/CEREBRUM",
+      "active_inference_language_model": "https://github.com/ActiveInferenceInstitute/active_inference_language_model"
+    },
+    "scale": "Start with a speaker describing a scene to a listener, then add several partners, shared reference and evolving conventions. Extend linguistic inference into consequential action.",
+    "stage": "Extend",
+    "title": "Grounded language and conversational repair"
+  },
+  {
+    "anchors": [
+      {
+        "key": "bio",
+        "label": "openMSE",
+        "title": "openMSE Technical Manual",
+        "url": "https://docs.openmse.com/index.html"
+      }
+    ],
+    "comparison": "In openMSE scenarios compare fixed surveys and a biomass threshold rule to joint monitoring and management. Score time below a stock reference point, yield variability and monitoring cost across unseen regimes.",
+    "data_dependencies": "Pinned openMSE operating models with separate recruitment, observation and management components, known recovery trajectories and recorded scenario seeds.",
+    "field": "Ecological governance",
+    "mechanism": "Infer biomass, recruitment regime and sampling bias from surveys, effort and catch. Purchase a simulated survey, revise a harvest rule or wait. Use explicit preferences for stock persistence and stable yield.",
+    "program": "Resource allocation",
+    "promotion_gate": "Proceed once catchability can vary with biomass fixed and a fixed-survey comparator reproduces a known trajectory. Defer stock-specific use without licensed surveys, validated stock inputs and a documented reference point.",
+    "question": "When should a manager buy a better survey?",
+    "rank": 17,
+    "release_boundary": "Release scenario files with independent population and decision models. Vary catchability without changing biomass. Test whether agents mistake easier observation for population growth.",
+    "reuse": {
+      "Biofirm": "https://github.com/ActiveInferenceInstitute/Biofirm",
+      "GEO_INFER": "https://github.com/ActiveInferenceInstitute/GEO_INFER"
+    },
+    "scale": "Build a stock, survey and fleet loop, then add multiple stocks, regions and management bodies. Couple costly observation to slow recovery under competing ecological hypotheses.",
+    "stage": "Extend",
+    "title": "Fisheries and changing ecosystems"
+  },
+  {
+    "anchors": [
+      {
+        "key": "net",
+        "label": "Raft specification",
+        "title": "Raft Consensus Algorithm",
+        "url": "https://raft.github.io/"
+      }
+    ],
+    "comparison": "Use a reference protocol simulator for the true commit trace. Compare fixed-time and empirical-latency predictors on commit-time log score and messages per estimate. Hold out delay patterns.",
+    "data_dependencies": "Pinned protocol simulator version, generator for delays and partitions, and an independent committed-index trace with event times.",
+    "field": "Distributed systems",
+    "mechanism": "An observer infers progress and message delay from local terms, acknowledgments and elapsed time. Wait, request a status update or issue a forecast. Prefer calibrated estimates with few messages.",
+    "program": "Distributed scheduling",
+    "promotion_gate": "Proceed once the three-replica reference log passes a known commit and no-commit replay using only local observations. Defer expansion if the forecast trace violates intervention budgets or the truth oracle disagrees with the protocol simulator.",
+    "question": "What can a local observer know about agreement?",
+    "rank": 18,
+    "release_boundary": "Publish a local-view replay that separates an observer’s confidence from protocol guarantees. Keep the protocol unchanged. Forecasting a commit does not certify consensus or replace a formal invariant.",
+    "reuse": {
+      "active-computeference": "https://github.com/ActiveInferenceInstitute/active-computeference",
+      "gnn-router": "https://github.com/ActiveInferenceInstitute/gnn-router"
+    },
+    "scale": "Start with a three-replica simulated log, then add changing workloads and heterogeneous links. Extend the existing stack’s failover statistics into a model of sequential belief and observation.",
+    "stage": "Extend",
+    "title": "Distributed consensus under delay"
+  },
+  {
+    "anchors": [
+      {
+        "key": "robot",
+        "label": "Lifelong path finding",
+        "title": "Lifelong Multi-Agent Path Finding in Large-Scale Warehouses",
+        "url": "https://mlanthology.org/aaai/2021/li2021aaai-lifelong/"
+      }
+    ],
+    "comparison": "Use a collision-free planner to enforce feasibility. Compare rolling-horizon planning with and without inferred intent at equal compute and communication limits. Measure throughput, tail delay and deadlock rate.",
+    "data_dependencies": "Versioned grid, job arrival streams and robot kinematics or timing model. Store planner reservations and an independent feasibility checker.",
+    "field": "Embodied logistics",
+    "mechanism": "Infer queue lengths, intended routes and new orders from local occupancy and reservations. Wait, reroute or exchange a reservation. Prefer deliveries with bounded delays and low communication.",
+    "program": "Distributed scheduling",
+    "promotion_gate": "Proceed once the smallest aisle trial checks collision freedom, starvation or deadlock, and equalizes information and compute for both planners. Defer deployment without calibrated movement and service-time data.",
+    "question": "Which local signal prevents congestion?",
+    "rank": 19,
+    "release_boundary": "Release a fleet replay that scales density separately from fleet size. Check whether gains persist when a strong baseline receives the same reservation information.",
+    "reuse": {
+      "ActiveBlockference": "https://github.com/ActiveInferenceInstitute/ActiveBlockference",
+      "policy_entanglement": "https://github.com/ActiveInferenceInstitute/policy_entanglement"
+    },
+    "scale": "Build a narrow aisle and two robots, then multiple workstations and rolling pickup orders. Treat a feasible route and an informative coordination message as separate decisions.",
+    "stage": "Explore",
+    "title": "Warehouse fleet coordination"
+  },
+  {
+    "anchors": [
+      {
+        "key": "vote",
+        "label": "Pabulib",
+        "title": "Pabulib | Participatory Budgeting Library",
+        "url": "https://ijaniszewski.com/pabulib"
+      }
+    ],
+    "comparison": "Mask known ballots and compare uniform versus uncertainty-directed elicitation. At fixed query count, score agreement with the complete-ballot allocation and underrepresentation of small preference groups.",
+    "data_dependencies": "Versioned Pabulib instance, project costs, rules and ballot format. Define a missingness generator and a disclosure threshold for preference groups.",
+    "field": "Institutions",
+    "mechanism": "Infer support for project bundles from partial ballots. Request a comparison, sample another simulated ballot or stop. Fix the voting rule and disclose alternative representation objectives.",
+    "program": "Shared understanding",
+    "promotion_gate": "Proceed once the complete-ballot rule returns a checkable allocation and masking preserves a sealed evaluator. Defer population-representation claims when nonparticipants have no sampling frame.",
+    "question": "Whose priorities remain uncertain after the vote?",
+    "rank": 20,
+    "release_boundary": "Publish a rule-comparison tool with synthetic missingness scenarios. A complete recorded ballot set is a reference for the selected rule. Unobserved nonparticipants remain outside the inference.",
+    "reuse": {
+      "gnn-orchestrate": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate",
+      "policy_entanglement": "https://github.com/ActiveInferenceInstitute/policy_entanglement"
+    },
+    "scale": "Model voters choosing projects under a fixed budget, then neighborhoods and citywide allocation rounds. Separate information gathering from the rule used to allocate funds.",
+    "stage": "Explore",
+    "title": "Participatory budgeting"
+  },
+  {
+    "anchors": [
+      {
+        "key": "factory",
+        "label": "Job-shop benchmark",
+        "title": "Job shop scheduling benchmark: environments and instances for learning and non-learning methods | Annals of Mathematics and Artificial Intelligence | Springer Nature Link",
+        "url": "https://link.springer.com/article/10.1007/s10472-026-10007-3"
+      }
+    ],
+    "comparison": "Overlay a disclosed defect process on public scheduling instances. Compare periodic inspection, shortest-processing-time dispatch and a rolling optimizer. Hold out job mixes and score escaped defects at matched tardiness.",
+    "data_dependencies": "Pinned job-shop instances and a separate synthetic defect model with named batch IDs, timing and certificate of matched fault draws.",
+    "field": "Industrial operations",
+    "mechanism": "Infer machine condition and batch quality from durations, inspection results and downstream rework. Route, inspect or reschedule. Prefer timely completion and fewer escaped defects.",
+    "program": "Distributed scheduling",
+    "promotion_gate": "Proceed once a small instance replays two feasible schedules and compares escaped defects within a predefined tardiness budget. Defer real quality-effect claims until measured defect and rework records are available.",
+    "question": "Where is an inspection worth the delay?",
+    "rank": 21,
+    "release_boundary": "Publish paired schedules sharing identical latent faults. The synthetic quality layer must stay separate from the benchmark’s processing times. Check sensitivity to correlated defects.",
+    "reuse": {
+      "active-computeference": "https://github.com/ActiveInferenceInstitute/active-computeference",
+      "gnn-connector": "https://github.com/ActiveInferenceInstitute/gnn-connector"
+    },
+    "scale": "Move from a two-machine line to job shops with parallel stations, rework and supplier batches. Jointly schedule production and inspections while a defect source remains hidden.",
+    "stage": "Explore",
+    "title": "Manufacturing and quality control"
+  },
+  {
+    "anchors": [
+      {
+        "key": "map",
+        "label": "OpenStreetMap history",
+        "title": "Planet.osm/full - OpenStreetMap Wiki",
+        "url": "https://wiki.openstreetmap.org/wiki/Planet.osm/full"
+      }
+    ],
+    "comparison": "Compare oldest-first, recent-edit density and uncertainty sampling. Predict future edits in held-out regions. Separately score feature error against an independently audited or simulated map.",
+    "data_dependencies": "Pinned OpenStreetMap extract and history interval, import markers and a permitted independent audit or generated truth layer for the same features.",
+    "field": "Spatial knowledge",
+    "mechanism": "Infer feature persistence, coverage gaps and source dependence from timestamped edits and independent simulated audits. Revisit, reconcile or defer. Prefer accurate coverage per survey-hour.",
+    "program": "Adaptive sensing",
+    "promotion_gate": "Proceed once duplication by common imports can be identified and a region-disjoint split plus audit baseline can be replayed. Defer physical accuracy claims where only edit history is available.",
+    "question": "Which part of a map needs another observation?",
+    "rank": 22,
+    "release_boundary": "Publish a map of uncertainty and observation age. Repeated imports can create spurious consensus. A later edit informs a model of editing, while physical accuracy needs independent checks.",
+    "reuse": {
+      "ATLAS": "https://github.com/ActiveInferenceInstitute/ATLAS",
+      "GEO_INFER": "https://github.com/ActiveInferenceInstitute/GEO_INFER"
+    },
+    "scale": "Start with changes in one neighborhood and scale to an atlas of regions updated by contributors with different coverage. Separate change in the world from change in its record.",
+    "stage": "Explore",
+    "title": "Collaborative maps and spatial memory"
+  },
+  {
+    "anchors": [
+      {
+        "key": "auct",
+        "label": "Auction test suite",
+        "title": "A Test Suite for Combinatorial Auctions | Combinatorial Auctions | MIT Press Scholarship Online | Oxford Academic",
+        "url": "https://academic.oup.com/mit-press-scholarship-online/book/29406/chapter-abstract/244793347"
+      }
+    ],
+    "comparison": "Enumerate the exact optimum in small instances. Compare random, highest-uncertainty and regret-directed elicitation. Measure welfare gap and queries to a fixed tolerance on unseen valuation families.",
+    "data_dependencies": "Pinned valuation generators or auction-test instances with full values sealed, explicit query semantics and an independent exact allocation oracle.",
+    "field": "Market design",
+    "mechanism": "Infer values and complementarities from partial package bids. Query another bundle, refine an allocation or close. Prefer high simulated surplus under a strict question budget.",
+    "program": "Resource allocation",
+    "promotion_gate": "Proceed once small allocations can be enumerated and matched-query baselines agree with the oracle on known cases. Defer incentive claims until strategic responses receive a separate model and test.",
+    "question": "How many bundle valuations must a market ask for?",
+    "rank": 23,
+    "release_boundary": "Release partial bid histories with full values sealed for scoring. Test truthful and strategic response models separately. Accurate value inference does not establish incentive compatibility.",
+    "reuse": {
+      "Active_Cardference": "https://github.com/ActiveInferenceInstitute/Active_Cardference",
+      "policy_entanglement": "https://github.com/ActiveInferenceInstitute/policy_entanglement"
+    },
+    "scale": "Start with three indivisible goods and two bidders. Grow to exchange networks with substitutes and complements. Limit what the clearing process knows about private valuations.",
+    "stage": "Explore",
+    "title": "Auctions and preference discovery"
+  },
+  {
+    "anchors": [
+      {
+        "key": "culture",
+        "label": "Cultural evolution study",
+        "title": "Increasing population size can inhibit cumulative cultural evolution.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30872484/"
+      }
+    ],
+    "comparison": "Hold demonstrations per learner constant. Compare prestige bias, payoff-biased copying and individual search. Score retained improvements, independent rediscoveries and performance after an environmental shift.",
+    "data_dependencies": "Versioned artifact component graph, payoff function, transmission mechanism and independent lineage seeds with explicit lineage IDs.",
+    "field": "Cultural evolution",
+    "mechanism": "Learners infer component effects and demonstrator reliability from partial designs and payoffs. Copy, modify, combine or teach. Prefer effective artifacts within a learning budget.",
+    "program": "Independent evidence",
+    "promotion_gate": "Proceed once a known discovery and loss both replay and copying and search receive equal demonstration budgets. Defer empirical cultural claims until comparable transmission records and a defensible independent unit exist.",
+    "question": "Which social learning rules preserve an invention?",
+    "rank": 24,
+    "release_boundary": "Publish artifact genealogies with controlled losses of transmission. Remove access to demonstrator identity and measure when many copies of one innovation crowd out independent experiments.",
+    "reuse": {
+      "Active_Fedference": "https://github.com/ActiveInferenceInstitute/Active_Fedference",
+      "FEP_Evolution": "https://github.com/ActiveInferenceInstitute/FEP_Evolution"
+    },
+    "scale": "Begin with one artifact passed down a chain. Expand to overlapping generations, tool families, communication networks and changing environments. Separate copying a design from understanding its function.",
+    "stage": "Explore",
+    "title": "Cumulative culture and technology"
+  },
+  {
+    "anchors": [
+      {
+        "key": "migration",
+        "label": "eBird practices",
+        "title": "2  eBird Data – Best Practices for Using eBird Data",
+        "url": "https://ebird.github.io/ebird-best-practices/ebird.html"
+      }
+    ],
+    "comparison": "Compare an effort-aware occupancy model, opportunistic counts and adaptive sampling. Hold out regions and seasons. Score checklist prediction on observations and arrival error under known simulated migration.",
+    "data_dependencies": "Permitted complete checklists with effort, place and timing covariates plus a synthetic migration benchmark with sealed arrivals. Apply sensitive-location and redistribution restrictions.",
+    "field": "Earth systems",
+    "mechanism": "Infer presence, arrival date and detectability from complete checklists, effort and season. Revisit, sample another cell or wait. Prefer calibrated range estimates at fixed travel effort.",
+    "program": "Adaptive sensing",
+    "promotion_gate": "Proceed once repeated-visit units and region-season split support an effort-aware baseline with independent arrivals in simulation. Defer real arrival estimates when effort and occupancy cannot be identified separately.",
+    "question": "Did the birds move, or did the observers?",
+    "rank": 25,
+    "release_boundary": "Publish an effort-sensitive atlas using permitted, aggregated observations. Keep detection separate from absence. Test robustness when most observers visit the same accessible sites.",
+    "reuse": {
+      "Biofirm": "https://github.com/ActiveInferenceInstitute/Biofirm",
+      "GEO_INFER": "https://github.com/ActiveInferenceInstitute/GEO_INFER"
+    },
+    "scale": "Expand from repeated visits at one site to regional passage and continental flyways. Give observation effort its own dynamics alongside seasonal occupancy.",
+    "stage": "Explore",
+    "title": "Migration and community science"
+  },
+  {
+    "anchors": [
+      {
+        "key": "vision",
+        "label": "Fixation benchmark",
+        "title": "MIT/Tübingen Saliency Benchmark",
+        "url": "https://saliency.tuebingen.ai/datasets.html"
+      },
+      {
+        "key": "vis2",
+        "label": "Prior active vision",
+        "title": "Scene Construction, Visual Foraging, and Active Inference.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27378899/"
+      }
+    ],
+    "comparison": "Compare saliency, center bias and greedy information gain with equal pixel budgets. Score recognition versus glimpses on unseen scenes. Use human fixations separately to test predicted gaze distributions.",
+    "data_dependencies": "Pinned images, task labels, permitted held-out scene IDs and exact visibility masks. Use a distinct fixation file for a gaze comparison.",
+    "field": "Perception",
+    "mechanism": "Infer object identity, location and task context from local image patches. Fixate, zoom, revisit or report. Balance accurate recognition against viewing time and movement cost.",
+    "program": "Adaptive sensing",
+    "promotion_gate": "Proceed once compared policies see the same pixel budget and no unobserved pixel enters agent features. Defer claims about human gaze when fixation tasks or image sets differ.",
+    "question": "Which glance reveals the structure of a scene?",
+    "rank": 26,
+    "release_boundary": "Publish scan paths with per-glimpse posterior changes. Prior active vision work is substantial. The contribution is a controlled comparison of task success and human gaze under identical visibility constraints.",
+    "reuse": {
+      "active_inference_battleship": "https://github.com/ActiveInferenceInstitute/active_inference_battleship",
+      "cognitive": "https://github.com/ActiveInferenceInstitute/cognitive"
+    },
+    "scale": "Build from a masked array to objects in scenes and sequential tasks. Replace static binary occupancy with uncertain scene structure, partial visibility and a moving field of view.",
+    "stage": "Explore",
+    "title": "Visual search and scene construction"
+  },
+  {
+    "anchors": [
+      {
+        "key": "move",
+        "label": "Adaptation study",
+        "title": "Dissociating the behavioral and computational features of implicit motor learning and explicit perturbation detection",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13320948/"
+      }
+    ],
+    "comparison": "Compare a two-rate state-space model and a contextual learner on held-out rotation sequences. Score trial-wise errors, aftereffects and recovery. Fit behavior before testing active calibration in simulation.",
+    "data_dependencies": "Trial-level cursor, target, perturbation and feedback timing records with participant-level splits. Identify which trials supply aim reports and aftereffects.",
+    "field": "Embodiment",
+    "mechanism": "Infer mapping, context switches and sensory reliability from cursor errors and reported aim when available. Aim, sample a calibration movement or continue. Prefer accuracy with limited effort.",
+    "program": "Adaptive sensing",
+    "promotion_gate": "Proceed once two-rate and contextual baselines reproduce known synthetic recovery curves and a preregistered recovery criterion distinguishes proposed latent mechanisms. Defer mechanism interpretation if identification fails.",
+    "question": "Did the tool change, or did the movement drift?",
+    "rank": 27,
+    "release_boundary": "Publish a perturbation suite where identical errors arise from different causes. Report model recovery because multiple hidden learning mechanisms can produce similar adaptation curves.",
+    "reuse": {
+      "Generalized_Notation_Notation": "https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation",
+      "cognitive": "https://github.com/ActiveInferenceInstitute/cognitive"
+    },
+    "scale": "Start with a cursor rotated relative to a hand, then tools with multiple contexts and delayed feedback. Separate fast strategic aiming from slow adaptation.",
+    "stage": "Explore",
+    "title": "Motor learning and tool use"
+  },
+  {
+    "anchors": [
+      {
+        "key": "archive",
+        "label": "Ithaca",
+        "title": "GitHub - google-deepmind/ithaca: Restoring and attributing ancient texts using deep neural networks · GitHub",
+        "url": "https://github.com/google-deepmind/ithaca"
+      }
+    ],
+    "comparison": "Mask preserved characters and split related inscriptions together. Compare character n-grams, a contextual restorer and entropy-based reveals. Score held-out character log loss and date error by query count.",
+    "data_dependencies": "Pinned licensed corpus with transcription states, linkage across fragments and parallels, and edition metadata. Mark which text was preserved before artificial masking.",
+    "field": "Humanities",
+    "mechanism": "Infer text, provenance and damage from visible characters and metadata. Reveal a masked span, consult a parallel or abstain. Prefer calibrated restorations with few inspections.",
+    "program": "Sequential search",
+    "promotion_gate": "Proceed once related witnesses remain within one split and preserved characters supply evaluable query outcomes. Defer conclusions about authentic losses where independent evidence is absent.",
+    "question": "Which missing mark would resolve an attribution?",
+    "rank": 28,
+    "release_boundary": "Release a fragment browser showing incompatible readings and their support. Artificial masks supply ground truth only on preserved material. Genuine losses remain unresolved without independent evidence.",
+    "reuse": {
+      "ATLAS": "https://github.com/ActiveInferenceInstitute/ATLAS",
+      "active_inference_language_model": "https://github.com/ActiveInferenceInstitute/active_inference_language_model"
+    },
+    "scale": "Begin with one fragment and candidate readings. Add scribal conventions, dates, regions and potentially related copies. Move from filling gaps to choosing which evidence a scholar should inspect.",
+    "stage": "Explore",
+    "title": "Ancient inscriptions and damaged texts"
+  },
+  {
+    "anchors": [
+      {
+        "key": "soccer",
+        "label": "Metrica tracking",
+        "title": "GitHub - metrica-sports/sample-data: Metrica Sports sample tracking and event data · GitHub",
+        "url": "https://github.com/metrica-sports/sample-data"
+      },
+      {
+        "key": "priorsoc",
+        "label": "Prior sport theory",
+        "title": "An Active Inference Account of Skilled Anticipation in Sport",
+        "url": "https://doi.org/10.1007/s40279-022-01689-w"
+      }
+    ],
+    "comparison": "Compare nearest-player, geometry-only and trajectory-based predictors at matched visibility. Score next-receiver log loss and calibration on held-out matches. Evaluate alternative actions only in a simulator.",
+    "data_dependencies": "Pinned, permitted Metrica tracking and event files aligned by clock, with match and possession IDs and separately documented synthetic visibility masks.",
+    "field": "Joint action",
+    "mechanism": "Estimate intended runs, open passing lanes and team intent from short movement histories under synthetic viewing masks. Pass, carry or delay. Trade possession retention against progress.",
+    "program": "Shared understanding",
+    "promotion_gate": "Proceed once the alignment is checked at pass events and matches stay disjoint while predictors share visibility. Defer judgments about unobserved intent or action effects without a separately validated source.",
+    "question": "Can local views explain a team’s next pass?",
+    "rank": 29,
+    "release_boundary": "Release a synchronized field replay showing what each simulated player could see. Use sample data for the prototype. Tracking coordinates do not reveal gaze or establish a player’s mental state.",
+    "reuse": {
+      "Active_Cardference": "https://github.com/ActiveInferenceInstitute/Active_Cardference",
+      "Active_Chessference": "https://github.com/ActiveInferenceInstitute/Active_Chessference"
+    },
+    "scale": "Move from three-player passing patterns to full football possessions and changing formations. Model teammates and opponents with different observations of the same play.",
+    "stage": "Explore",
+    "title": "Team sport and collective anticipation"
+  },
+  {
+    "anchors": [
+      {
+        "key": "cap",
+        "label": "HELICS",
+        "title": "HELICS: A Co-Simulation Framework for Scalable Multi-Domain Modeling and Analysis | Journal Article | PNNL",
+        "url": "https://www.pnnl.gov/publications/helics-co-simulation-framework-scalable-multi-domain-modeling-and-analysis"
+      },
+      {
+        "key": "power",
+        "label": "CityLearn",
+        "title": "CityLearn — CityLearn 3.8.4 documentation",
+        "url": "https://www.citylearn.net/"
+      }
+    ],
+    "comparison": "Replay matched travel and weather shocks. Compare separate policies, routed beliefs and a centralized scheduler at matched information and compute. Score missed trips, peak load, waiting time and distributional impacts.",
+    "data_dependencies": "Versioned transit 09 and community energy 12 outputs, linked depot capacity and charger parameters, plus shock traces synchronized by a shared clock and unit dictionary.",
+    "field": "Systems integration",
+    "mechanism": "Separate dispatch, charging and district agents infer queues, demand and available capacity on different clocks. Exchange forecasts, shift simulated charging or revise departures. Keep service and capacity constraints explicit.",
+    "program": "Resource allocation",
+    "promotion_gate": "Proceed after both component gates pass and a two-system replay closes energy and schedule constraints with equal information and compute. Defer delivery or citywide couplings until this replay demonstrates an advantage or a diagnosed failure mode.",
+    "question": "What happens when the bus fleet and the grid plan together?",
+    "rank": 30,
+    "release_boundary": "Release a co-simulation with timestamped messages and unit checks. Delay or remove each link. If independent controllers match coordination, report that result before adding another city system.",
+    "reuse": {
+      "GEO_INFER": "https://github.com/ActiveInferenceInstitute/GEO_INFER",
+      "gnn-orchestrate": "https://github.com/ActiveInferenceInstitute/gnn-orchestrate"
+    },
+    "scale": "Connect the transit and community-energy projects through an electric bus depot. Add supply deliveries only after the first coupling works. Scale from one corridor to a city with several operators.",
+    "stage": "Integrate",
+    "title": "The city as coupled infrastructure"
+  }
+]

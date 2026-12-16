@@ -1,0 +1,1296 @@
+{
+  "finding": "Across 160 audit runs, 10 were complete. In 110 incomplete runs the other nine rows remained verified. In 40 runs none of those nine retained verification.",
+  "global_loss": 40,
+  "limitation": "Rotating the affected case repeats some identical controls. Cell counts describe design coverage.",
+  "local_loss": 110,
+  "question": "Can receipt availability and report integrity be inferred from one completion flag?",
+  "run_count": 160,
+  "runs": [
+    {
+      "case": "01-swarm-choice",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "01-swarm-choice",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "02-replication",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "02-replication",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "03-proof-repair",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "04-ensemble-music",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "05-supply-chains",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "06-transients",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "06-transients",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "07-ant-labor",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "08-causal-discovery",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "09-transit",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "09-transit",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "10-precedent",
+      "complete": true,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "intact",
+      "target": "externally_verified"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "intact",
+      "target": "absent"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "intact",
+      "target": "invalid"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "intact",
+      "target": "unverified"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "omitted",
+      "target": "absent"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "omitted",
+      "target": "invalid"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "omitted",
+      "target": "unverified"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "intact",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "missing",
+      "report": "dirty",
+      "target": "absent"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "malformed",
+      "report": "dirty",
+      "target": "invalid"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 9,
+      "receipt": "reserialized",
+      "report": "dirty",
+      "target": "unverified"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "intact",
+      "report": "stale",
+      "target": "unverified"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "missing",
+      "report": "stale",
+      "target": "absent"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "malformed",
+      "report": "stale",
+      "target": "invalid"
+    },
+    {
+      "case": "10-precedent",
+      "complete": false,
+      "other_verified": 0,
+      "receipt": "reserialized",
+      "report": "stale",
+      "target": "unverified"
+    }
+  ],
+  "target_counts": {
+    "absent": 40,
+    "externally_verified": 10,
+    "invalid": 40,
+    "unverified": 70
+  }
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: Cite the software commit used for the calculation. The working manuscript
+  is a separate draft.
+title: gnn-research — What a reproducible experiment can establish about independent
+  evidence
+type: software
+authors:
+- name: Active Inference Institute
+license: Apache-2.0
+version: 2026.12.16.dev10
+abstract: What can a flawless rerun establish about where an expected answer came
+  from? We compare three audit rules on simulated records with known production histories.
+  The strongest rule authenticates declared ancestors and rejects a calculation shared
+  across the two branches. It made no errors in 64 development worlds. In 128 held-out
+  worlds, a hidden common cause produced 65 false acceptances. Checking only the terminal
+  records made 82 errors. The paired reduction was 0.133 errors per audit with a standard
+  error of 0.030. Two different histories can yield the same complete visible record.
+  We derive the resulting error floor for any randomized gate, then use a separate
+  ten-project replay to distinguish case-local from collection-wide failures. The
+  study specifies which observations a stronger audit would need and why agreement
+  alone cannot supply them. We extend the audit to independent study identifiers,
+  graph inputs and executable components across ten domains. A worked dependency example
+  identifies a source of false assurance that survives exact replay.
+
+repository-code: "https://github.com/ActiveInferenceInstitute/gnn-research"

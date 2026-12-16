@@ -1,0 +1,86 @@
+[
+  {
+    "branch": "codex/program-v1",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-research/blob/main/docs/HANDOFF.md",
+    "id": "H",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-research, on codex/program-v1 from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for research coordination, model standards and parallel codex work plans for ten gnn applications. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-research"
+  },
+  {
+    "branch": "codex/benchmark-v1",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/blob/main/docs/HANDOFF.md",
+    "id": "B",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-benchmarks, on codex/benchmark-v1 from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for independent numerical checks for active inference institute gnn research models. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-benchmarks"
+  },
+  {
+    "branch": "codex/01-swarm-choice",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-swarm-choice/blob/main/docs/HANDOFF.md",
+    "id": "01",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-swarm-choice, on codex/01-swarm-choice from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for honeybee nest choice under correlated recruitment signals. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-swarm-choice"
+  },
+  {
+    "branch": "codex/02-replication",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-replication/blob/main/docs/HANDOFF.md",
+    "id": "02",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-replication, on codex/02-replication from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for replication design with overlapping samples and finite budgets. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-replication"
+  },
+  {
+    "branch": "codex/03-proof-repair",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-proof-repair/blob/main/docs/HANDOFF.md",
+    "id": "03",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-proof-repair, on codex/03-proof-repair from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for cost-aware sequential diagnosis and verified lean proof repair. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-proof-repair"
+  },
+  {
+    "branch": "codex/04-ensemble-music",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-ensemble-music/blob/main/docs/HANDOFF.md",
+    "id": "04",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-ensemble-music, on codex/04-ensemble-music from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for tempo, delayed cues and changing leadership in musical ensembles. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-ensemble-music"
+  },
+  {
+    "branch": "codex/05-supply-chains",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-supply-chains/blob/main/docs/HANDOFF.md",
+    "id": "05",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-supply-chains, on codex/05-supply-chains from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for order amplification and information sharing across supply chains. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-supply-chains"
+  },
+  {
+    "branch": "codex/06-transients",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-transients/blob/main/docs/HANDOFF.md",
+    "id": "06",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-transients, on codex/06-transients from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for budgeted astronomical follow-up of fading transient sources. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-transients"
+  },
+  {
+    "branch": "codex/07-ant-labor",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-ant-labor/blob/main/docs/HANDOFF.md",
+    "id": "07",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-ant-labor, on codex/07-ant-labor from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for task switching and reserve labor in ant colonies. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-ant-labor"
+  },
+  {
+    "branch": "codex/08-causal-discovery",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-causal-discovery/blob/main/docs/HANDOFF.md",
+    "id": "08",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-causal-discovery, on codex/08-causal-discovery from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for causal graph discovery under a finite intervention budget. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-causal-discovery"
+  },
+  {
+    "branch": "codex/09-transit",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-transit/blob/main/docs/HANDOFF.md",
+    "id": "09",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-transit, on codex/09-transit from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for bus holding and passenger transfers with delayed arrival information. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-transit"
+  },
+  {
+    "branch": "codex/10-precedent",
+    "brief": "https://github.com/ActiveInferenceInstitute/gnn-precedent/blob/main/docs/HANDOFF.md",
+    "id": "10",
+    "prompt": "Work only in ActiveInferenceInstitute/gnn-precedent, on codex/10-precedent from current main. Read AGENTS.md and docs/HANDOFF.md first. Run sh run.sh and record the baseline. Deliver the first pull request in the brief for time-locked retrieval of legal precedent with partial evidence. Include the requested tests and update the documentation. Preserve v1 and the offline control. Avoid changes outside this repo. Report commit, commands, results, limitations and next task. Leave merging and release decisions to maintainers.",
+    "repo": "gnn-precedent"
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "schema": "gnn-registry/v2",
+  "repositories": [
+    {
+      "id": "H",
+      "repository": "gnn-research",
+      "historical": "gnn-research",
+      "branch": "codex/program-v1",
+      "case": "program-v1",
+      "baseline": "866be5fde3d835b466c5578d97574bb165054534",
+      "studies": [],
+      "capabilities": []
+    },
+    {
+      "id": "B",
+      "repository": "gnn-benchmarks",
+      "historical": "gnn-benchmarks",
+      "branch": "codex/benchmark-v1",
+      "case": "benchmark-v1",
+      "baseline": "ebf37acc4336a0919964f83cd79f6d29f12acd95",
+      "studies": [],
+      "capabilities": []
+    },
+    {
+      "id": "01",
+      "repository": "gnn-domain-bees",
+      "historical": "gnn-swarm-choice",
+      "branch": "codex/01-swarm-choice",
+      "case": "01-swarm-choice",
+      "baseline": "55c770d8b5d94fa476c69500a4094dab430f0d81",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    },
+    {
+      "id": "02",
+      "repository": "gnn-domain-replication-design",
+      "historical": "gnn-replication",
+      "branch": "codex/02-replication",
+      "case": "02-replication",
+      "baseline": "e4ecf2752fb2fc9b8f866f76718729bae571bb09",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    },
+    {
+      "id": "03",
+      "repository": "gnn-domain-proof-repair",
+      "historical": "gnn-proof-repair",
+      "branch": "codex/03-proof-repair",
+      "case": "03-proof-repair",
+      "baseline": "72d2daa0d405a92e50e937ed55d54f2b1d6de368",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": [
+        "lean_packet"
+      ]
+    },
+    {
+      "id": "04",
+      "repository": "gnn-domain-music",
+      "historical": "gnn-ensemble-music",
+      "branch": "codex/04-ensemble-music",
+      "case": "04-ensemble-music",
+      "baseline": "d9892ef4ed64e9f706358fed9fb5ac4b94a8baf2",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    },
+    {
+      "id": "05",
+      "repository": "gnn-domain-supply-chains",
+      "historical": "gnn-supply-chains",
+      "branch": "codex/05-supply-chains",
+      "case": "05-supply-chains",
+      "baseline": "8f78dc49da930978b83d400ab1fcde557ed17233",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    },
+    {
+      "id": "06",
+      "repository": "gnn-domain-astronomy",
+      "historical": "gnn-transients",
+      "branch": "codex/06-transients",
+      "case": "06-transients",
+      "baseline": "cf4ed9d42e65afaf255c87bc436c384f5caec524",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    },
+    {
+      "id": "07",
+      "repository": "gnn-domain-ants",
+      "historical": "gnn-ant-labor",
+      "branch": "codex/07-ant-labor",
+      "case": "07-ant-labor",
+      "baseline": "ebf55614b0567b1bb75e90ef9506c517f628e1a1",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    },
+    {
+      "id": "08",
+      "repository": "gnn-domain-causal-discovery",
+      "historical": "gnn-causal-discovery",
+      "branch": "codex/08-causal-discovery",
+      "case": "08-causal-discovery",
+      "baseline": "8131d9f0d05f913e1f9c94c90fda71995c18e1a1",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    },
+    {
+      "id": "09",
+      "repository": "gnn-domain-transit",
+      "historical": "gnn-transit",
+      "branch": "codex/09-transit",
+      "case": "09-transit",
+      "baseline": "3f252e619074b4e3611aa2c4f0f08c679e627589",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    },
+    {
+      "id": "10",
+      "repository": "gnn-domain-case-law",
+      "historical": "gnn-precedent",
+      "branch": "codex/10-precedent",
+      "case": "10-precedent",
+      "baseline": "5f0223712fe1767075c67da5f44a8a239ddd11b1",
+      "studies": [
+        "primary",
+        "second"
+      ],
+      "capabilities": []
+    }
+  ]
+}

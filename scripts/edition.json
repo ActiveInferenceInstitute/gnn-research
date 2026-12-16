@@ -1,0 +1,14 @@
+{
+  "id": "H",
+  "series": "Research infrastructure",
+  "motif": "Twelve assignments across two shared projects and ten domain studies",
+  "color": "#006F6A",
+  "light": "#83E6C4",
+  "interpretation": [
+    "A receipt can be present and still need a benchmark verdict. The categories here are mutually exclusive.",
+    "The first family records a choice among observations. The second records an update after a fixed observation sequence.",
+    "These counts describe deliberate challenges. They do not estimate failure rates in submitted data.",
+    "The reader resolves a link before reading it. Its destination must stay inside the selected receipt directory."
+  ],
+  "paper_title": "What a reproducible experiment can establish about independent evidence"
+}

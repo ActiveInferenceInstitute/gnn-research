@@ -1,0 +1,109 @@
+{
+  "benchmark": {
+    "reason": "Fixture-only audit",
+    "state": "unused"
+  },
+  "complete": false,
+  "counts": {
+    "absent": 3,
+    "externally_verified": 0,
+    "invalid": 3,
+    "unverified": 4
+  },
+  "mode": "fixtures",
+  "observed_on": "2026-12-15",
+  "rows": [
+    {
+      "case": "01-swarm-choice",
+      "id": "01",
+      "reason": "No eligible benchmark case",
+      "receipt": "gnn-swarm-choice.json",
+      "receipt_sha256": "a89883991f10f8c1bd643125c0c287aa996c5bef52d4dbe59b5036713d810dfa",
+      "repository": "gnn-swarm-choice",
+      "source_sha256": "86a44cabd4adfcea87161891650d83aafb5ec507f13210b3cd3c8838231e749a",
+      "status": "unverified"
+    },
+    {
+      "case": "02-replication",
+      "id": "02",
+      "reason": "No eligible benchmark case",
+      "receipt": "gnn-replication.json",
+      "receipt_sha256": "a2d7dcdb88c247fba9fbdd40dd88b56ef3b35d3f47f095d4274ef6a9d24a5cc5",
+      "repository": "gnn-replication",
+      "source_sha256": "c1a10f37fca7f0d221af3296c8c19d214cd93a2575f13be722a7d6519a6e63ca",
+      "status": "unverified"
+    },
+    {
+      "case": "03-proof-repair",
+      "id": "03",
+      "reason": "No eligible benchmark case",
+      "receipt": "gnn-proof-repair.json",
+      "receipt_sha256": "f15d504d49a4addaa09cfdb37e3c55491576def060157dacd1eb0279fab9cc4f",
+      "repository": "gnn-proof-repair",
+      "source_sha256": "4aa81f8f38fbb6fa1792243e94650e2c89ce5cdffea3e0a1fb542682a70fa74c",
+      "status": "unverified"
+    },
+    {
+      "case": "04-ensemble-music",
+      "id": "04",
+      "reason": "No eligible benchmark case",
+      "receipt": "gnn-ensemble-music.json",
+      "receipt_sha256": "6a679ce002ec188e7230956d4297bcad6ade2022f6a2ef9208f7184b7bdbe584",
+      "repository": "gnn-ensemble-music",
+      "source_sha256": "9743039463625399151acb6e645de043aa9f1b0b177a022a0ad3433c93062efe",
+      "status": "unverified"
+    },
+    {
+      "case": "05-supply-chains",
+      "id": "05",
+      "reason": "Malformed source digest",
+      "receipt": "gnn-supply-chains.json",
+      "receipt_sha256": "1e7f2e926a4104e2d877e4526725a7a27bb1a7b0e0f27a1764278b68697d37b9",
+      "repository": "gnn-supply-chains",
+      "status": "invalid"
+    },
+    {
+      "case": "06-transients",
+      "id": "06",
+      "reason": "Duplicate JSON key: schema",
+      "receipt": "gnn-transients.json",
+      "receipt_sha256": "df5abcb9ec11f5148105a656f9668ae8daa8751eec55d9c742f4b29d95e109ad",
+      "repository": "gnn-transients",
+      "status": "invalid"
+    },
+    {
+      "case": "07-ant-labor",
+      "id": "07",
+      "reason": "Unsupported reference schema",
+      "receipt": "gnn-ant-labor.json",
+      "receipt_sha256": "523cb357b862253d24110f60d8ad99df9aba36dac47bd1734230f88b2abeb5dc",
+      "repository": "gnn-ant-labor",
+      "status": "invalid"
+    },
+    {
+      "case": "08-causal-discovery",
+      "id": "08",
+      "reason": "Receipt file is missing",
+      "receipt": "gnn-causal-discovery.json",
+      "repository": "gnn-causal-discovery",
+      "status": "absent"
+    },
+    {
+      "case": "09-transit",
+      "id": "09",
+      "reason": "Receipt file is missing",
+      "receipt": "gnn-transit.json",
+      "repository": "gnn-transit",
+      "status": "absent"
+    },
+    {
+      "case": "10-precedent",
+      "id": "10",
+      "reason": "Receipt file is missing",
+      "receipt": "gnn-precedent.json",
+      "repository": "gnn-precedent",
+      "status": "absent"
+    }
+  ],
+  "schema": "gnn-research/receipt-status-v1"
+}
