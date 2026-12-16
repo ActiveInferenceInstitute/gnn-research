@@ -119,3 +119,72 @@ The table gives the primary stress gain and the change after restoring one facto
 ## Interpreting reversals
 
 In the encouragement model, removing outcome confounding makes the direct comparison more competitive while the instrument remains weak. In the legal archive, clearing delays leaves missing records untouched. The observed graph then favors a different policy than the full history might support. In transit, a narrower headway distribution still comes with longer total passenger time. These examples motivate separate audits of observation access, decisions and final utility.
+
+
+# Exploratory sensitivity of the comparisons
+
+We chose the following diagnostics after examining the registered outcomes. All calculations reuse the public labels. The comparisons describe what happens inside the simulators and supply no independent replication.
+
+## Changing two assumptions together
+
+Write $g_i(a,b)$ for the oriented gain on label $i$. The registered parameter moves from the stressed value $a_0$ to the restored value $a_1$. We repeat that comparison after changing a second parameter from $b_0$ to $b_1$. For each label we calculate
+
+$$
+I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
+$$ {#eq:twofactors}
+
+The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid. In a sequential simulation the same random stream can yield a different event sequence after the first parameter change.
+
+The design covers 180 cells in twenty studies and 92,160 paired evaluations. The table reports each interaction and its standard error in the corresponding paper’s own units. The two study columns refer to different outcomes.
+
+| Domain | Study I | Study II |
+|:---|---:|---:|
+| Bees | −0.003418 (0.0026728) | 0 (0.0078773) |
+| Replication | 0.0021094 (0.0070203) | 0.36387 (0.026153) |
+| Proof repair | 0.051953 (0.0084845) | −0.043394 (0.0085796) |
+| Music | −0.048975 (0.011873) | −0.05485 (0.0059153) |
+| Supply | 0.50391 (0.71229) | 0 (0) |
+| Astronomy | 0 (0) | −0.0036691 (0.00058523) |
+| Ants | 0.038686 (0.010148) | 0.017972 (0.0018912) |
+| Causality | 0.0097656 (0.027989) | 0.007996 (0.0038957) |
+| Transit | −5.127 (1.6782) | −2133.8 (45.054) |
+| Case law | −0.27539 (0.055233) | 0.26953 (0.030212) |
+
+In bee foraging the advantage shifts with memory even when the two endpoint slopes agree. In astronomical scheduling an earlier reading can change both scores by the same amount. An invariant gain therefore has at least two distinct explanations. The full grids distinguish a shift in overall performance from a change in how the intervention works.
+
+## What is recovery worth?
+
+Let $g$ denote mean gain and $r$ the proposed policy’s mean recovery loss minus the baseline’s. A nonnegative weight $t$ converts recovery units into score units. For this hypothetical tradeoff,
+
+$$
+U(t)=g-tr,\qquad
+(\forall t\geq 0,\ U(t)>0)\ \Longleftrightarrow\ (g>0\ \land\ r\leq 0).
+$$ {#eq:recoverysign}
+
+The equivalence in [@eq:recoverysign] follows by testing zero and allowing arbitrarily large weights. Recovery may already contribute to the primary score. The weight measures an additional preference and needs a separate justification before practical use.
+
+## How concentrated is a strict lead?
+
+Orient individual contributions $x_i$ toward the leading arm. For any threshold $z\geq 0$, removing a set $D$ of at most $k$ labels discards a total bounded by
+
+$$
+\sum_{i\in D} x_i\ \leq\ kz+\sum_i\max(0,x_i-z).
+$$ {#eq:omitpairs}
+
+Each term is at most its capped part plus the positive excess. Sorting contributions from largest to smallest attains the worst removal. We report the smallest prefix that can erase the lead while retaining at least one label. A zero denotes an initial tie. If every pair favors one policy, no such prefix exists. The bound in [@eq:omitpairs] holds regardless of the probability that a particular pair goes missing.
+
+The cover reports these omission counts under stress. The label “all” marks a comparison in which every contribution favors the same arm.
+
+A secondary sensitivity analysis subtracts a nonnegative multiple of the recovery difference from the oriented score gain. Strict preference at every such weight requires a positive score gain and no increase in recovery loss. Across the 60 study settings, the proposal meets this condition in 40 and the baseline in seven. Nine settings tie on both endpoints. Only the three headway settings exhibit a strict tradeoff. The remaining case has zero score gain and a recovery difference below machine precision at unit scale.
+
+These calculations take the stored binary floating-point scores as exact rationals. In the telescope scheduling comparison, removing six selected pairs leaves a mean lead of about $10^{-19}$, negligible at the precision of the original arithmetic. The exact count of seven should be read with that qualification.
+
+The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
+
+## Which errors can survive independent code?
+
+In an experiment with independently developed implementations, Knight and Leveson compared coincident failures against the rate expected under independence [@knight1986]. Their unit was a program executing a test case. Here a shared case can already contain a mistake before either interpreter sees it. If the exporter substitutes event time for release time, two impeccable replays can agree on an action that required information unavailable at the deadline. A provenance graph can name their common input [@moreau2013prov]. Agreement adds little evidence about that input.
+
+The observed ties suggest a practical test. An evaluator that records only the final score cannot distinguish identical decisions from different predictions that fall on the same side of an action threshold. In a future audit, draw cases within each domain and assign the raw event history to one team and the exported observations to another. Give both teams the same written eligibility rule. Independently adjudicate which observations were visible at the decision time before revealing the scores. Include unchanged controls and cases with a release shifted just across the deadline. Keep the adjudication team blind to the implementation.
+
+Measure missed eligibility errors separately from missed scoring errors. Count false alarms on unchanged controls, grouping repeated perturbations of a single history together. If reconstructing observations independently fails to improve detection at a comparable false alarm rate, the proposed advantage of separating the observation pipeline has failed its first test. Shared ambiguity in the written rule would then be a plausible source of agreement. A second adjudication under a clarified rule would distinguish that explanation from shared code.

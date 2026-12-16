@@ -1,0 +1,1658 @@
+{
+  "gnn-domain-ants": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 299,
+            "excess": "2494588869596792157/36028797018963968",
+            "removed": "4249626632384315813/36028797018963968",
+            "status": "erasable",
+            "survives": 298,
+            "threshold": "733711439292443/4503599627370496",
+            "total": "2123499766300841545/18014398509481984",
+            "witness_sha256": "6b9c992347ffaf5618acdf4f2ea40fe8b3f22962a8d8a1e2e5d500ff88ea1b55"
+          },
+          "gain": "2123499766300841545/9223372036854775808",
+          "recovery": "-969/8192",
+          "recovery_deletion": {
+            "count": 163,
+            "excess": "30",
+            "removed": "969/16",
+            "status": "erasable",
+            "survives": 162,
+            "threshold": "3/16",
+            "total": "969/16",
+            "witness_sha256": "3982f5ffa8a91c16b80a9610243b425d99e6f62f8c1a49df318c434bb20c97ea"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.ants_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 159,
+            "excess": "22087810547446201/1125899906842624",
+            "removed": "20311820725642415/562949953421312",
+            "status": "erasable",
+            "survives": 158,
+            "threshold": "116577552854331/1125899906842624",
+            "total": "40515977272693003/1125899906842624",
+            "witness_sha256": "9400049f018bfbd2cd28ad765475eb9166556faf4e40f39e1f4a33cc36aacaac"
+          },
+          "gain": "40515977272693003/576460752303423488",
+          "recovery": "-975/16384",
+          "recovery_deletion": {
+            "count": 112,
+            "excess": "527/32",
+            "removed": "975/32",
+            "status": "erasable",
+            "survives": 111,
+            "threshold": "1/8",
+            "total": "975/32",
+            "witness_sha256": "dd06a47c378a50c2c89cf5418db7c24f57da050fccdebb550643154a00ede1ea"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.ants_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 103,
+            "excess": "7121668754500465/562949953421312",
+            "removed": "17522520987680109/562949953421312",
+            "status": "erasable",
+            "survives": 102,
+            "threshold": "25244786973737/140737488355328",
+            "total": "35001882478931261/1125899906842624",
+            "witness_sha256": "422f4b1250004bfd2b51ba0a12828ca01e1ecfa49ccda24841e498aba02eabd3"
+          },
+          "gain": "35001882478931261/576460752303423488",
+          "recovery": "-213/4096",
+          "recovery_deletion": {
+            "count": 83,
+            "excess": "17/2",
+            "removed": "853/32",
+            "status": "erasable",
+            "survives": 82,
+            "threshold": "7/32",
+            "total": "213/8",
+            "witness_sha256": "e14e7126324ce9eaba5529fbb9d8f1fda21f24737770d2b533e5792d91e97c2c"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.ants_primary_stress"
+        }
+      },
+      "question": "Does calibrating contact marks improve reserve activation across encounter rates and worker removals?",
+      "recovery": "Mean backlog over the first four ticks from the removal or sham checkpoint.",
+      "study": "07.primary",
+      "unit": "task ticks plus deployment cost per tick"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": null,
+            "excess": "16503247823086576881/288230376151711744",
+            "removed": "28361869013328430321/288230376151711744",
+            "status": "uniform",
+            "survives": 511,
+            "threshold": "1447585594511945/18014398509481984",
+            "total": "28361869013328430321/288230376151711744",
+            "witness_sha256": "cdf64bd67d5349d28f8f7490069f80370e38dec0b058f934b5cbd27a9ba35927"
+          },
+          "gain": "28361869013328430321/147573952589676412928",
+          "recovery": "-384006928227124207/576460752303423488",
+          "recovery_deletion": {
+            "count": null,
+            "excess": "307145494586667759/1125899906842624",
+            "removed": "384006928227124207/1125899906842624",
+            "status": "uniform",
+            "survives": 511,
+            "threshold": "300239975158033/2251799813685248",
+            "total": "384006928227124207/1125899906842624",
+            "witness_sha256": "7b47bd0c02961e5fe7541cf7e48285e1d81cf0674e0c26f614e752b8bc4da5e7"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.ants_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": null,
+            "excess": "6116402991069404617/144115188075855872",
+            "removed": "27461921133504745929/144115188075855872",
+            "status": "uniform",
+            "survives": 511,
+            "threshold": "20845232560972013/72057594037927936",
+            "total": "27461921133504745929/144115188075855872",
+            "witness_sha256": "3a32320686796c970461ae5a891d563ffb81f38470c8adb54676130cfa15cdb4"
+          },
+          "gain": "27461921133504745929/73786976294838206464",
+          "recovery": "-18682432454208608915/18446744073709551616",
+          "recovery_deletion": {
+            "count": null,
+            "excess": "7153217408140138131/36028797018963968",
+            "removed": "18682432454208608915/36028797018963968",
+            "status": "uniform",
+            "survives": 511,
+            "threshold": "11258999068426241/18014398509481984",
+            "total": "18682432454208608915/36028797018963968",
+            "witness_sha256": "14fa63d065b13dad545cecafb19f4254769706e0165329d8927eeed283e81435"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.ants_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": null,
+            "excess": "5783908664294394277/144115188075855872",
+            "removed": "43072684184721558949/144115188075855872",
+            "status": "uniform",
+            "survives": 511,
+            "threshold": "36414819844167153/72057594037927936",
+            "total": "43072684184721558949/144115188075855872",
+            "witness_sha256": "28ac256b7a05a59c28da191548831a5f30ccbc23c79da61f09d304174e0f341a"
+          },
+          "gain": "43072684184721558949/73786976294838206464",
+          "recovery": "-22135192168525987799/18446744073709551616",
+          "recovery_deletion": {
+            "count": null,
+            "excess": "6762905440434695127/36028797018963968",
+            "removed": "22135192168525987799/36028797018963968",
+            "status": "uniform",
+            "survives": 511,
+            "threshold": "15011998757901653/18014398509481984",
+            "total": "22135192168525987799/36028797018963968",
+            "witness_sha256": "7e08aba2692929ad16713359746f2442247a8131766241fa42255e3d3e0fb294"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.ants_second_stress"
+        }
+      },
+      "question": "Can fresh inspections reduce the cost of following persistent trails when a route deteriorates?",
+      "recovery": "Mean opportunity loss in the first six ticks following the obstruction.",
+      "study": "07.second",
+      "unit": "resource units foregone per tick"
+    }
+  },
+  "gnn-domain-astronomy": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 7,
+            "excess": "9/9007199254740992",
+            "removed": "31525197391593473/4503599627370496",
+            "status": "erasable",
+            "survives": 6,
+            "threshold": "9007199254740991/9007199254740992",
+            "total": "108086391056891911/18014398509481984",
+            "witness_sha256": "ceaadef6322db4d7909867fadf55c63011b2d7985b7c1fb4a483557dc5f02685"
+          },
+          "gain": "-108086391056891911/9223372036854775808",
+          "recovery": "54024383670751587/4611686018427387904",
+          "recovery_deletion": {
+            "count": 17,
+            "excess": "10321984526204883/4503599627370496",
+            "removed": "13851252611036429/2251799813685248",
+            "status": "erasable",
+            "survives": 16,
+            "threshold": "1022383570345175/4503599627370496",
+            "total": "54024383670751587/9007199254740992",
+            "witness_sha256": "db11c610e66a86a934a83134cc70d97e8462d55ef68cfcec1857c7a809559405"
+          },
+          "regime": "baseline",
+          "theorem": "StudyMargins.astronomy_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.astronomy_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.astronomy_primary_stress"
+        }
+      },
+      "question": "When do contingent and rolling schedules diverge under exposure caps and release deadlines?",
+      "recovery": "Mean absolute posterior error at the two classification deadlines.",
+      "study": "06.primary",
+      "unit": "classification, abstention and exposure loss per queue"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 301,
+            "excess": "12116228692341854746591/9444732965739290427392",
+            "removed": "30867581774531127243487/9444732965739290427392",
+            "status": "erasable",
+            "survives": 300,
+            "threshold": "243347086303328391/36893488147419103232",
+            "total": "123371669110750327787633/37778931862957161709568",
+            "witness_sha256": "68b42e1674630efd5eed81db43f644649f61eb68d535273860274e1afe8928bc"
+          },
+          "gain": "123371669110750327787633/19342813113834066795298816",
+          "recovery": "-1988033150867582016993/37778931862957161709568",
+          "recovery_deletion": {
+            "count": 382,
+            "excess": "961150188007776867041/73786976294838206464",
+            "removed": "1988553411980185575137/73786976294838206464",
+            "status": "erasable",
+            "survives": 381,
+            "threshold": "5253002413144269/144115188075855872",
+            "total": "1988033150867582016993/73786976294838206464",
+            "witness_sha256": "ce398de5e97f3aa5760ef1842944ae1a3043aa0bfacd5cd0b2e6ecbbaae1d502"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.astronomy_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 383,
+            "excess": "218727228076988417572482861/77371252455336267181195264",
+            "removed": "486705482714397058689281837/77371252455336267181195264",
+            "status": "erasable",
+            "survives": 382,
+            "threshold": "20852152317482921/2305843009213693952",
+            "total": "486074055563831081381736237/77371252455336267181195264",
+            "witness_sha256": "65f6ce63f5d4bc3d79e87123e7ad20bca24b6bbc60e64d60152563ea84ba1cf8"
+          },
+          "gain": "486074055563831081381736237/39614081257132168796771975168",
+          "recovery": "-359743201930567886101/4722366482869645213696",
+          "recovery_deletion": {
+            "count": 427,
+            "excess": "203683739761623251541/9223372036854775808",
+            "removed": "359968327257893709269/9223372036854775808",
+            "status": "erasable",
+            "survives": 426,
+            "threshold": "2859422341486213/72057594037927936",
+            "total": "359743201930567886101/9223372036854775808",
+            "witness_sha256": "ff34c9ecbf515e70cc0a0eb19c75e48875f4945816bc803e7ce1ccd6708e147c"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.astronomy_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 130,
+            "excess": "73871571861587913183207/75557863725914323419136",
+            "removed": "249072727303811372752487/75557863725914323419136",
+            "status": "erasable",
+            "survives": 129,
+            "threshold": "21057831182959550429/1180591620717411303424",
+            "total": "248066744623567283403637/75557863725914323419136",
+            "witness_sha256": "a8a65fe7fa0c48fd4a619c133249dd48f5bf1dcc2646cee74237b4b24e516951"
+          },
+          "gain": "248066744623567283403637/38685626227668133590597632",
+          "recovery": "-200094518185891297097/4722366482869645213696",
+          "recovery_deletion": {
+            "count": 184,
+            "excess": "110071216819137055657/9223372036854775808",
+            "removed": "200277276655822663593/9223372036854775808",
+            "status": "erasable",
+            "survives": 183,
+            "threshold": "3830080665620143/72057594037927936",
+            "total": "200094518185891297097/9223372036854775808",
+            "witness_sha256": "b35e14b040ddb1c84996aac0ffe542017c563cb64f6006a4c311c4b8e2b5c65c"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.astronomy_second_stress"
+        }
+      },
+      "question": "Can calibrated follow-up propensities recover the rapid-transient population fraction?",
+      "recovery": "Absolute error against the realized full-field rapid-transient fraction.",
+      "study": "06.second",
+      "unit": "squared prevalence error per survey field"
+    }
+  },
+  "gnn-domain-bees": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 26,
+            "excess": "0",
+            "removed": "13",
+            "status": "erasable",
+            "survives": 25,
+            "threshold": "1/2",
+            "total": "13",
+            "witness_sha256": "c7617660fc1863ce9de1df7d48b14103ed7b60acc5a708d1f85d128e83dd01bb"
+          },
+          "gain": "13/512",
+          "recovery": "-13/512",
+          "recovery_deletion": {
+            "count": 26,
+            "excess": "0",
+            "removed": "13",
+            "status": "erasable",
+            "survives": 25,
+            "threshold": "1/2",
+            "total": "13",
+            "witness_sha256": "c7617660fc1863ce9de1df7d48b14103ed7b60acc5a708d1f85d128e83dd01bb"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.bees_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 34,
+            "excess": "0",
+            "removed": "17",
+            "status": "erasable",
+            "survives": 33,
+            "threshold": "1/2",
+            "total": "67/4",
+            "witness_sha256": "1756f57356f857ff01661141a598381bb4bc5e0ca4d2c0991450f4c2f8ae5ae9"
+          },
+          "gain": "67/2048",
+          "recovery": "-40907696615282005/1152921504606846976",
+          "recovery_deletion": {
+            "count": 37,
+            "excess": "0",
+            "removed": "37/2",
+            "status": "erasable",
+            "survives": 36,
+            "threshold": "1/2",
+            "total": "40907696615282005/2251799813685248",
+            "witness_sha256": "a49558e4883d6ebb14baf457d5a64f8c9538a99be451f9ae0cff277f413b72fd"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.bees_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 27,
+            "excess": "3",
+            "removed": "105/8",
+            "status": "erasable",
+            "survives": 26,
+            "threshold": "3/8",
+            "total": "105/8",
+            "witness_sha256": "93de0dd624db391d581c7ff5d4542ec4bd674748790f15a2315e6aed67034587"
+          },
+          "gain": "105/4096",
+          "recovery": "-308496574474878967/9223372036854775808",
+          "recovery_deletion": {
+            "count": 35,
+            "excess": "39781796708439409/36028797018963968",
+            "removed": "617743748887653039/36028797018963968",
+            "status": "erasable",
+            "survives": 34,
+            "threshold": "8256599316845909/18014398509481984",
+            "total": "308496574474878967/18014398509481984",
+            "witness_sha256": "819199baaa0e36f3e13accbbb7493a1dca9b055615aaad48949738f9ac95629c"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.bees_primary_stress"
+        }
+      },
+      "question": "Does counting each founding inspection once improve correct quorum under unequal access?",
+      "recovery": "Mean fraction of the required superior-site quorum missing by the dispatch deadline.",
+      "study": "01.primary",
+      "unit": "fraction of swarms with timely quorum at superior site"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 474,
+            "excess": "685673043267157765/2251799813685248",
+            "removed": "442456145391014303/1125899906842624",
+            "status": "erasable",
+            "survives": 473,
+            "threshold": "840671930442493/4503599627370496",
+            "total": "1769404245598835969/4503599627370496",
+            "witness_sha256": "ab3e31766f080a639d5c0a3d108c412dcc4babfb7139667c4270e5ede735ae82"
+          },
+          "gain": "1769404245598835969/2305843009213693952",
+          "recovery": "-6181040368578427085/4611686018427387904",
+          "recovery_deletion": {
+            "count": 464,
+            "excess": "2116391584888975477/4503599627370496",
+            "removed": "3091571024202266661/4503599627370496",
+            "status": "erasable",
+            "survives": 463,
+            "threshold": "2101679826106231/4503599627370496",
+            "total": "6181040368578427085/9007199254740992",
+            "witness_sha256": "05951445e9d8a3b7c14fc7b9e03326faaeae26ae7887292dab2728c58117c04f"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.bees_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 417,
+            "excess": "1545491276925478195/9007199254740992",
+            "removed": "561652916728629235/2251799813685248",
+            "status": "erasable",
+            "survives": 416,
+            "threshold": "1681343860884985/9007199254740992",
+            "total": "2245266591825808957/9007199254740992",
+            "witness_sha256": "a041791cc87a3178a8d1ce07bdfac337751616a46b006869819e8a41d030afdf"
+          },
+          "gain": "2245266591825808957/4611686018427387904",
+          "recovery": "-4094072301254939981/4611686018427387904",
+          "recovery_deletion": {
+            "count": 414,
+            "excess": "5410564544327879733/18014398509481984",
+            "removed": "8194869977953419861/18014398509481984",
+            "status": "erasable",
+            "survives": 413,
+            "threshold": "420335965221247/1125899906842624",
+            "total": "4094072301254939981/9007199254740992",
+            "witness_sha256": "546323a57a465601908aade8b527c47db3a8d7c543da9b32238824d7df1ea6cd"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.bees_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 388,
+            "excess": "1327925381326961137/9007199254740992",
+            "removed": "2110759082955010153/9007199254740992",
+            "status": "erasable",
+            "survives": 387,
+            "threshold": "1008806316530991/4503599627370496",
+            "total": "527269434773531289/2251799813685248",
+            "witness_sha256": "31042df09919c03998173722f7f393b3334931724c5039996bea377dab16f2ef"
+          },
+          "gain": "527269434773531289/1152921504606846976",
+          "recovery": "-1873857732956316439/2305843009213693952",
+          "recovery_deletion": {
+            "count": 373,
+            "excess": "4993591266828403529/18014398509481984",
+            "removed": "7502156307268805625/18014398509481984",
+            "status": "erasable",
+            "survives": 372,
+            "threshold": "420335965221247/1125899906842624",
+            "total": "1873857732956316439/4503599627370496",
+            "witness_sha256": "4ea0116e61e9b6b2156c6c0afcd64c1b48cc6e740b428ffad87924783d70c294"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.bees_second_stress"
+        }
+      },
+      "question": "Does recent nectar evidence improve allocation after the rewarding patch changes?",
+      "recovery": "Mean allocation regret over the first six intervals beginning at turnover.",
+      "study": "01.second",
+      "unit": "nectar units foregone per interval"
+    }
+  },
+  "gnn-domain-case-law": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 287,
+            "excess": "654",
+            "removed": "1515",
+            "status": "erasable",
+            "survives": 286,
+            "threshold": "3",
+            "total": "1515",
+            "witness_sha256": "f12ef862f70b5e1b4e0d07660613cc2da08f4b8a1e4a4324a57b5db2a87c4a68"
+          },
+          "gain": "1515/512",
+          "recovery": "-505/512",
+          "recovery_deletion": {
+            "count": 287,
+            "excess": "218",
+            "removed": "505",
+            "status": "erasable",
+            "survives": 286,
+            "threshold": "1",
+            "total": "505",
+            "witness_sha256": "f12ef862f70b5e1b4e0d07660613cc2da08f4b8a1e4a4324a57b5db2a87c4a68"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.case_law_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 238,
+            "excess": "495",
+            "removed": "1209",
+            "status": "erasable",
+            "survives": 237,
+            "threshold": "3",
+            "total": "1209",
+            "witness_sha256": "9f9efbd03da62732b72a6154d80bfd0b78f0716b681eab64380bd33ae6fc8941"
+          },
+          "gain": "1209/512",
+          "recovery": "-403/512",
+          "recovery_deletion": {
+            "count": 238,
+            "excess": "165",
+            "removed": "403",
+            "status": "erasable",
+            "survives": 237,
+            "threshold": "1",
+            "total": "403",
+            "witness_sha256": "9f9efbd03da62732b72a6154d80bfd0b78f0716b681eab64380bd33ae6fc8941"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.case_law_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 138,
+            "excess": "336",
+            "removed": "750",
+            "status": "erasable",
+            "survives": 137,
+            "threshold": "3",
+            "total": "750",
+            "witness_sha256": "bb1a5516da7d09753bc7fad213b2207a6ccdbefa1f77d29022e64845f91cb726"
+          },
+          "gain": "375/256",
+          "recovery": "-125/256",
+          "recovery_deletion": {
+            "count": 138,
+            "excess": "112",
+            "removed": "250",
+            "status": "erasable",
+            "survives": 137,
+            "threshold": "1",
+            "total": "250",
+            "witness_sha256": "bb1a5516da7d09753bc7fad213b2207a6ccdbefa1f77d29022e64845f91cb726"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.case_law_primary_stress"
+        }
+      },
+      "question": "Does query-family transfer from opened clues improve retrieval under ambiguous fictional vocabularies?",
+      "recovery": "Eligible authored citations that were left unread.",
+      "study": "10.primary",
+      "unit": "net fictional citation credits per query"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.case_law_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 387,
+            "excess": "0",
+            "removed": "774",
+            "status": "erasable",
+            "survives": 386,
+            "threshold": "2",
+            "total": "774",
+            "witness_sha256": "adac2bc3b7c69a05525c455548444e72dfc47301f843545d0a049d241f14d7d2"
+          },
+          "gain": "-387/256",
+          "recovery": "387/512",
+          "recovery_deletion": {
+            "count": 387,
+            "excess": "0",
+            "removed": "387",
+            "status": "erasable",
+            "survives": 386,
+            "threshold": "1",
+            "total": "387",
+            "witness_sha256": "adac2bc3b7c69a05525c455548444e72dfc47301f843545d0a049d241f14d7d2"
+          },
+          "regime": "baseline",
+          "theorem": "StudyMargins.case_law_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 39,
+            "excess": "0",
+            "removed": "78",
+            "status": "erasable",
+            "survives": 38,
+            "threshold": "2",
+            "total": "78",
+            "witness_sha256": "eaf6800c5fad90c4b90b5408cd5ca324b7fffe2ace17165b9eb25b8002982fed"
+          },
+          "gain": "39/256",
+          "recovery": "-39/512",
+          "recovery_deletion": {
+            "count": 39,
+            "excess": "0",
+            "removed": "39",
+            "status": "erasable",
+            "survives": 38,
+            "threshold": "1",
+            "total": "39",
+            "witness_sha256": "eaf6800c5fad90c4b90b5408cd5ca324b7fffe2ace17165b9eb25b8002982fed"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.case_law_second_stress"
+        }
+      },
+      "question": "Can a time-aware supersession graph recover the operative fictional rule more reliably than recency?",
+      "recovery": "Indicator that the selected rule differs from the operative rule.",
+      "study": "10.second",
+      "unit": "retrieval error with invalid-authority penalty"
+    }
+  },
+  "gnn-domain-causal-discovery": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 39,
+            "excess": "0",
+            "removed": "39",
+            "status": "erasable",
+            "survives": 38,
+            "threshold": "1",
+            "total": "39",
+            "witness_sha256": "78fa97f7ba67b068325c2de08c78237e49a8575f022fb3898c5b7b8185bbb91b"
+          },
+          "gain": "39/512",
+          "recovery": "-1130807394734348338972425/19342813113834066795298816",
+          "recovery_deletion": {
+            "count": 69,
+            "excess": "32289003432218306947/2305843009213693952",
+            "removed": "69206560311174480883/2305843009213693952",
+            "status": "erasable",
+            "survives": 68,
+            "threshold": "33439816013547259/144115188075855872",
+            "total": "1130807394734348338972425/37778931862957161709568",
+            "witness_sha256": "86e5944bac61f9b8287e79a64e9c5944b2c3886ed09cdcb9ff3a25c14dde3e65"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.causal_discovery_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 46,
+            "excess": "0",
+            "removed": "46",
+            "status": "erasable",
+            "survives": 45,
+            "threshold": "1",
+            "total": "46",
+            "witness_sha256": "88806b561bf3fc1f56857b93b4fbc8b83d47e663d7eb839e867634958f3c92e0"
+          },
+          "gain": "23/256",
+          "recovery": "-398632541169976361895915/4835703278458516698824704",
+          "recovery_deletion": {
+            "count": 85,
+            "excess": "2519335007807923991/144115188075855872",
+            "removed": "6116247165032766171/144115188075855872",
+            "status": "erasable",
+            "survives": 84,
+            "threshold": "10579153403602477/36028797018963968",
+            "total": "398632541169976361895915/9444732965739290427392",
+            "witness_sha256": "f3f96be57649c92988596a9d5d12ccdb0d3d7ebd82831877fd6db2cac660aeb8"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.causal_discovery_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 9,
+            "excess": "0",
+            "removed": "9",
+            "status": "erasable",
+            "survives": 8,
+            "threshold": "1",
+            "total": "9",
+            "witness_sha256": "9dd143ab09ef8cf3c3debaf41ee70a10d6ee2fc72c08042d24563fd430581b38"
+          },
+          "gain": "-9/512",
+          "recovery": "4458165466158115008210471/309485009821345068724781056",
+          "recovery_deletion": {
+            "count": 13,
+            "excess": "393360364435077045/288230376151711744",
+            "removed": "2147332667829631093/288230376151711744",
+            "status": "erasable",
+            "survives": 12,
+            "threshold": "2108139787733839/4503599627370496",
+            "total": "4458165466158115008210471/604462909807314587353088",
+            "witness_sha256": "33baf3a064ba7238ab55da039e1176205913b38ba8939f088f885385028b0d98"
+          },
+          "regime": "baseline",
+          "theorem": "StudyMargins.causal_discovery_primary_stress"
+        }
+      },
+      "question": "When does conditioning on an imperfect compliance audit improve graph recovery?",
+      "recovery": "Brier loss for the posterior probability of a fork.",
+      "study": "08.primary",
+      "unit": "graph misclassification loss per campaign"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 289,
+            "excess": "947576045014631186013607/302231454903657293676544",
+            "removed": "1138481302610716720274855/302231454903657293676544",
+            "status": "erasable",
+            "survives": 288,
+            "threshold": "10079526147338737/4611686018427387904",
+            "total": "1137971457371364965422103/302231454903657293676544",
+            "witness_sha256": "87d461bba9439d74f96f36372c406852d05b56864daeeea50134ebfe16495319"
+          },
+          "gain": "-1137971457371364965422103/154742504910672534362390528",
+          "recovery": "1758194496636940019/36893488147419103232",
+          "recovery_deletion": {
+            "count": 294,
+            "excess": "1119098819102089431/72057594037927936",
+            "removed": "1760344364722455495/72057594037927936",
+            "status": "erasable",
+            "survives": 293,
+            "threshold": "272638412253557/9007199254740992",
+            "total": "1758194496636940019/72057594037927936",
+            "witness_sha256": "e5ee8942cd0ca4c1186bcb2a2e07ffc38ed0af88372976255a5623b3a314cfc1"
+          },
+          "regime": "baseline",
+          "theorem": "StudyMargins.causal_discovery_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 434,
+            "excess": "474312281979763061981236415/19342813113834066795298816",
+            "removed": "495573651576075135955029183/19342813113834066795298816",
+            "status": "erasable",
+            "survives": 433,
+            "threshold": "23359933312930351/9223372036854775808",
+            "total": "495565102079764872647331007/19342813113834066795298816",
+            "witness_sha256": "6440712d622c1ee5a8956a13596cf21990dae3a3546a1659425441bdef747a92"
+          },
+          "gain": "-495565102079764872647331007/9903520314283042199192993792",
+          "recovery": "2951988911738701841/18446744073709551616",
+          "recovery_deletion": {
+            "count": 434,
+            "excess": "1203616024467643359/18014398509481984",
+            "removed": "46141408910305175/562949953421312",
+            "status": "erasable",
+            "survives": 433,
+            "threshold": "1257645440839273/36028797018963968",
+            "total": "2951988911738701841/36028797018963968",
+            "witness_sha256": "48aded75985acb0ac8b67d61fca7f358ac3a4297ffdd8efcf66c0c9012b31a2b"
+          },
+          "regime": "baseline",
+          "theorem": "StudyMargins.causal_discovery_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 494,
+            "excess": "24768709149631872318825/295147905179352825856",
+            "removed": "38009217844219776843113/295147905179352825856",
+            "status": "erasable",
+            "survives": 493,
+            "threshold": "1635903880574203/18014398509481984",
+            "total": "37997820884396188450153/295147905179352825856",
+            "witness_sha256": "cdf0814d48186e85fb0357e542d1fb1d91d9bffac9de034b7bdf35b3c76f3867"
+          },
+          "gain": "37997820884396188450153/151115727451828646838272",
+          "recovery": "-3362858506754323405/9223372036854775808",
+          "recovery_deletion": {
+            "count": 495,
+            "excess": "1288536525039061097/9007199254740992",
+            "removed": "3363401545017009919/18014398509481984",
+            "status": "erasable",
+            "survives": 494,
+            "threshold": "1588542414017955/18014398509481984",
+            "total": "3362858506754323405/18014398509481984",
+            "witness_sha256": "2014974f72d8566494db9a8066becfa5df4a02c87a3bbdb90d193ebdfbad2279"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.causal_discovery_second_stress"
+        }
+      },
+      "question": "When does randomized encouragement recover a causal effect more accurately than treatment association?",
+      "recovery": "Absolute error in the homogeneous treatment effect.",
+      "study": "08.second",
+      "unit": "squared effect error per sample"
+    }
+  },
+  "gnn-domain-music": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 283,
+            "excess": "48478804560170929/562949953421312",
+            "removed": "179187144523090663/1125899906842624",
+            "status": "erasable",
+            "survives": 282,
+            "threshold": "290563729338335/1125899906842624",
+            "total": "178938118491392687/1125899906842624",
+            "witness_sha256": "1233b1f5a3fdde23b18944bd605f9c4a0df5370c630336fda4d7c492df246592"
+          },
+          "gain": "178938118491392687/576460752303423488",
+          "recovery": "-424399162504367827/288230376151711744",
+          "recovery_deletion": {
+            "count": 446,
+            "excess": "306034349191954113/562949953421312",
+            "removed": "424623161055499057/562949953421312",
+            "status": "erasable",
+            "survives": 445,
+            "threshold": "33236774625433/70368744177664",
+            "total": "424399162504367827/562949953421312",
+            "witness_sha256": "d4818ff3b9de38593e18052f99f5193539f07184eb602af63b3b08289a8b5177"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.music_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 415,
+            "excess": "309471358383050459/1125899906842624",
+            "removed": "453531676425500739/1125899906842624",
+            "status": "erasable",
+            "survives": 414,
+            "threshold": "43391662060979/140737488355328",
+            "total": "453494262357489975/1125899906842624",
+            "witness_sha256": "ae74c3050bb55212b7b9d740c5cd7eab7e9ca54bc0feedef94756239b8c56c7e"
+          },
+          "gain": "453494262357489975/576460752303423488",
+          "recovery": "-90336525224166499/36028797018963968",
+          "recovery_deletion": {
+            "count": 464,
+            "excess": "67772041747951289/70368744177664",
+            "removed": "90356820445656661/70368744177664",
+            "status": "erasable",
+            "survives": 463,
+            "threshold": "194696368083667/281474976710656",
+            "total": "90336525224166499/70368744177664",
+            "witness_sha256": "7c41cfe641737922e14f040434c561b68a65bc52f3a0b7566dc5990adce50b2d"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.music_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 394,
+            "excess": "298814190986954917/1125899906842624",
+            "removed": "425469204371609229/1125899906842624",
+            "status": "erasable",
+            "survives": 393,
+            "threshold": "80364856208537/281474976710656",
+            "total": "212597884972268223/562949953421312",
+            "witness_sha256": "048fb5d0bae0cda3f8f7f1d7bbe48d06fbd308b2298cf6d348292854986581f9"
+          },
+          "gain": "212597884972268223/288230376151711744",
+          "recovery": "-41288935707257597/18014398509481984",
+          "recovery_deletion": {
+            "count": 454,
+            "excess": "247587094430871567/281474976710656",
+            "removed": "330463527147585863/281474976710656",
+            "status": "erasable",
+            "survives": 453,
+            "threshold": "45636802156781/70368744177664",
+            "total": "41288935707257597/35184372088832",
+            "witness_sha256": "4221d5d20cfa05be8c8303666a1f67fd2cdf01a198051aaccd032531c4aaaef1"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.music_primary_stress"
+        }
+      },
+      "question": "Does emission-aware cue weighting improve period forecasts across delay, cue loss and tempo shocks?",
+      "recovery": "Mean absolute next-period error for six forecasts targeting the post-checkpoint beats.",
+      "study": "04.primary",
+      "unit": "milliseconds of next beat period error"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 402,
+            "excess": "702061141911200473/9007199254740992",
+            "removed": "1104382708622964961/9007199254740992",
+            "status": "erasable",
+            "survives": 401,
+            "threshold": "250199979298361/2251799813685248",
+            "total": "551941154332184121/4503599627370496",
+            "witness_sha256": "15c1d5b38812b7ff8b35302dd817023634ddf54cfda89d32aa8e4c2668c4ae9e"
+          },
+          "gain": "551941154332184121/2305843009213693952",
+          "recovery": "-1047/2048",
+          "recovery_deletion": {
+            "count": 446,
+            "excess": "206",
+            "removed": "1047/4",
+            "status": "erasable",
+            "survives": 445,
+            "threshold": "1/8",
+            "total": "1047/4",
+            "witness_sha256": "b7d3eadbc0573f91693b05e6aca2b64054d70fc687a966d79164874d7bd4b0b4"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.music_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 332,
+            "excess": "476380760584079283/9007199254740992",
+            "removed": "891712726219358211/9007199254740992",
+            "status": "erasable",
+            "survives": 331,
+            "threshold": "312749974122951/2251799813685248",
+            "total": "890962126281463129/9007199254740992",
+            "witness_sha256": "1d0ecc3481ce68f8c5763336de6a332b1d8f13b4d67a35d800eaf60a97bc313c"
+          },
+          "gain": "890962126281463129/4611686018427387904",
+          "recovery": "-1911/4096",
+          "recovery_deletion": {
+            "count": 381,
+            "excess": "575/4",
+            "removed": "239",
+            "status": "erasable",
+            "survives": 380,
+            "threshold": "1/4",
+            "total": "1911/8",
+            "witness_sha256": "f1802b59718144cc383995ac5f8f0d83a168809a19eb8541bda77800b85bfdec"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.music_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 162,
+            "excess": "139861788427783919/9007199254740992",
+            "removed": "464120961598459451/9007199254740992",
+            "status": "erasable",
+            "survives": 161,
+            "threshold": "1000799917193443/4503599627370496",
+            "total": "231184780871685467/4503599627370496",
+            "witness_sha256": "5a5b613bbb68680eb3b025a479dbf23408483e47e921b4bcc9cbb49a8b32a747"
+          },
+          "gain": "231184780871685467/2305843009213693952",
+          "recovery": "-675/2048",
+          "recovery_deletion": {
+            "count": 280,
+            "excess": "395/4",
+            "removed": "675/4",
+            "status": "erasable",
+            "survives": 279,
+            "threshold": "1/4",
+            "total": "675/4",
+            "witness_sha256": "1cd1aa92bd84f64f8edf81639b75b6c4527d136b28ffdd7937374be7bf85eb74"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.music_second_stress"
+        }
+      },
+      "question": "Can discounting old pitch-class evidence improve tonal-center estimates after unannounced modulation?",
+      "recovery": "Key misclassification fraction during the first eight chords after the modulation.",
+      "study": "04.second",
+      "unit": "fraction of chord events assigned the wrong tonal center"
+    }
+  },
+  "gnn-domain-proof-repair": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 416,
+            "excess": "72417882008117573/1125899906842624",
+            "removed": "128622805357701361/1125899906842624",
+            "status": "erasable",
+            "survives": 415,
+            "threshold": "1080863910568919/9007199254740992",
+            "total": "128622805357701361/1125899906842624",
+            "witness_sha256": "2439b6e96522771755d74dcb51fb41f7c95422f72bc39926a8cff77283609fee"
+          },
+          "gain": "128622805357701361/576460752303423488",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.proof_repair_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 490,
+            "excess": "426941244674723005/4503599627370496",
+            "removed": "5404319552844595/35184372088832",
+            "status": "erasable",
+            "survives": 489,
+            "threshold": "1080863910568919/9007199254740992",
+            "total": "5404319552844595/35184372088832",
+            "witness_sha256": "117c55d3d79eb13fc933e437b1bf72fca4e41d54e21799b7acd85d1cd93caab8"
+          },
+          "gain": "5404319552844595/18014398509481984",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.proof_repair_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 490,
+            "excess": "290482175965396985/2251799813685248",
+            "removed": "845776010020179125/4503599627370496",
+            "status": "erasable",
+            "survives": 489,
+            "threshold": "1080863910568919/9007199254740992",
+            "total": "845776010020179125/4503599627370496",
+            "witness_sha256": "5d4f1c652cc726788583109eb824b90a3e52e4ed4c20d10b68e09e4c428b6b18"
+          },
+          "gain": "845776010020179125/2305843009213693952",
+          "recovery": "-45/512",
+          "recovery_deletion": {
+            "count": 45,
+            "excess": "0",
+            "removed": "45",
+            "status": "erasable",
+            "survives": 44,
+            "threshold": "1",
+            "total": "45",
+            "witness_sha256": "77ae3ba5f94d43eb38c60c6f25512415c5bf16a1ae9e03b4df724646f3e0ffbe"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.proof_repair_primary_stress"
+        }
+      },
+      "question": "How do scope checks and abstention affect repair when a cached diagnostic is stale?",
+      "recovery": "Incidence of a missed attainable repair across all tasks, counting unattainable tasks as zero.",
+      "study": "03.primary",
+      "unit": "net audited repair units per task"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 188,
+            "excess": "1124979170918805873/18014398509481984",
+            "removed": "1757164462611560421/18014398509481984",
+            "status": "erasable",
+            "survives": 187,
+            "threshold": "3362687721769971/18014398509481984",
+            "total": "7024814778764218841/72057594037927936",
+            "witness_sha256": "b695d927b805fd8767363ae19fdd8b837900de0232770ea7b35d4125cf2c7a9e"
+          },
+          "gain": "7024814778764218841/36893488147419103232",
+          "recovery": "-2319854208054402113/18446744073709551616",
+          "recovery_deletion": {
+            "count": 270,
+            "excess": "1779422252769942623/36028797018963968",
+            "removed": "2319854208054402113/36028797018963968",
+            "status": "erasable",
+            "survives": 269,
+            "threshold": "2001599834386887/36028797018963968",
+            "total": "2319854208054402113/36028797018963968",
+            "witness_sha256": "3eae1ee7b12ccdd454fe1cb98e205bce4ff7c72205f65b4bc03f8ea76f237d58"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.proof_repair_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 248,
+            "excess": "1867092325516088337/36028797018963968",
+            "removed": "2701038880515040897/36028797018963968",
+            "status": "erasable",
+            "survives": 247,
+            "threshold": "1681343860884985/18014398509481984",
+            "total": "5398554945321560811/72057594037927936",
+            "witness_sha256": "905732b4a9a996c6be9e7f219971cbe8b7bd0418de56348fd211d4c5da09fd07"
+          },
+          "gain": "5398554945321560811/36893488147419103232",
+          "recovery": "-845675930028459775/9223372036854775808",
+          "recovery_deletion": {
+            "count": 285,
+            "excess": "1120895907256656755/36028797018963968",
+            "removed": "845675930028459775/18014398509481984",
+            "status": "erasable",
+            "survives": 284,
+            "threshold": "2001599834386887/36028797018963968",
+            "total": "845675930028459775/18014398509481984",
+            "witness_sha256": "71409585d734786441bef6b39bf30b5449d1662449bbf8e852fde90c8c56318a"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.proof_repair_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 245,
+            "excess": "545756210843928807/9007199254740992",
+            "removed": "751720833802339347/9007199254740992",
+            "status": "erasable",
+            "survives": 244,
+            "threshold": "210167982610623/2251799813685248",
+            "total": "6013446414445212859/72057594037927936",
+            "witness_sha256": "b4e550c83b09a31d015cc29c699bfff17055c35ed9845ca829d271de1d06ce36"
+          },
+          "gain": "6013446414445212859/36893488147419103232",
+          "recovery": "-1843473447470323021/18446744073709551616",
+          "recovery_deletion": {
+            "count": 262,
+            "excess": "1319054290860958889/36028797018963968",
+            "removed": "1843473447470323021/36028797018963968",
+            "status": "erasable",
+            "survives": 261,
+            "threshold": "1000799917193443/18014398509481984",
+            "total": "1843473447470323021/36028797018963968",
+            "witness_sha256": "ae3b91a26a532d917f76f582b37ed3fe25573e1b9d332c36b8b5d67b5227a28f"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.proof_repair_second_stress"
+        }
+      },
+      "question": "Does following declared dependencies reduce invalid cached proofs after revisions?",
+      "recovery": "Fraction of proof nodes left with invalid cached receipts.",
+      "study": "03.second",
+      "unit": "recheck charge plus invalidity penalty per proof"
+    }
+  },
+  "gnn-domain-replication-design": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 3,
+            "excess": "0",
+            "removed": "34857861115847637/9007199254740992",
+            "status": "erasable",
+            "survives": 2,
+            "threshold": "11619287038615879/9007199254740992",
+            "total": "775339711848104865/288230376151711744",
+            "witness_sha256": "95752d9b3e60b2c13057196a41dd85ab38e19e15d971113b1bc99d7e3f1592d0"
+          },
+          "gain": "-775339711848104865/147573952589676412928",
+          "recovery": "71029024727468331/9223372036854775808",
+          "recovery_deletion": {
+            "count": 11,
+            "excess": "0",
+            "removed": "148703613496098859/36028797018963968",
+            "status": "erasable",
+            "survives": 10,
+            "threshold": "13518510317827169/36028797018963968",
+            "total": "71029024727468331/18014398509481984",
+            "witness_sha256": "dbfbe4107844234381a1211440109cda66a40d5f06342172390d723f8230c4fd"
+          },
+          "regime": "baseline",
+          "theorem": "StudyMargins.replication_design_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.replication_design_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.replication_design_primary_stress"
+        }
+      },
+      "question": "When is an overlap audit worth buying before selecting a replication source?",
+      "recovery": "Brier loss on the sign of the true deployment effect.",
+      "study": "02.primary",
+      "unit": "net deployment utility per funding decision"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "-442699837/309485009821345068724781056",
+          "recovery_deletion": {
+            "count": 3,
+            "excess": "3/18014398509481984",
+            "removed": "15/18014398509481984",
+            "status": "erasable",
+            "survives": 2,
+            "threshold": "1/4503599627370496",
+            "total": "442699837/604462909807314587353088",
+            "witness_sha256": "fbdda339a031d2f553a850045e36b2e1d589ce0a9541631718bce7a5beec2fb0"
+          },
+          "regime": "recovery-only",
+          "theorem": "StudyMargins.replication_design_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 13,
+            "excess": "0",
+            "removed": "99529551764887959/9007199254740992",
+            "status": "erasable",
+            "survives": 12,
+            "threshold": "7656119366529843/9007199254740992",
+            "total": "98178471876676815/9007199254740992",
+            "witness_sha256": "125f218b456f77910be3932e9d30d9e970eb46122852f7caeaf74ede8d7202a1"
+          },
+          "gain": "-98178471876676815/4611686018427387904",
+          "recovery": "6786005319847857856662727/618970019642690137449562112",
+          "recovery_deletion": {
+            "count": 16,
+            "excess": "1969697804933588647/1152921504606846976",
+            "removed": "6741360864642371239/1152921504606846976",
+            "status": "erasable",
+            "survives": 15,
+            "threshold": "2329913603373429/9007199254740992",
+            "total": "6786005319847857856662727/1208925819614629174706176",
+            "witness_sha256": "22ac4988c53b5a17efd53379b5f48735889c75fe1e96e6738b870e7218e0ff7b"
+          },
+          "regime": "baseline",
+          "theorem": "StudyMargins.replication_design_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 201,
+            "excess": "0",
+            "removed": "520503526933345035/2251799813685248",
+            "status": "erasable",
+            "survives": 200,
+            "threshold": "2589569785738035/2251799813685248",
+            "total": "2077060148143272585/9007199254740992",
+            "witness_sha256": "cb40b368f2703617bb8b25b050f9d61f0f31f2ead71f8b2389b1ae6979cda2c5"
+          },
+          "gain": "2077060148143272585/4611686018427387904",
+          "recovery": "-175475412552143696893273593/618970019642690137449562112",
+          "recovery_deletion": {
+            "count": 206,
+            "excess": "82276107060802158029225/1180591620717411303424",
+            "removed": "171459582614974626646233/1180591620717411303424",
+            "status": "erasable",
+            "survives": 205,
+            "threshold": "54116186622677468821/147573952589676412928",
+            "total": "175475412552143696893273593/1208925819614629174706176",
+            "witness_sha256": "4af4635c2fe3176abdc1696b158fd41e050e90a48882211164d295837f1e7065"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.replication_design_second_stress"
+        }
+      },
+      "question": "Does modeling the disclosure pattern of registered sites improve generalization decisions?",
+      "recovery": "Brier loss for the sign of the population effect.",
+      "study": "02.second",
+      "unit": "net deployment utility per multisite replication"
+    }
+  },
+  "gnn-domain-supply-chains": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 19,
+            "excess": "0",
+            "removed": "361",
+            "status": "erasable",
+            "survives": 18,
+            "threshold": "19",
+            "total": "358",
+            "witness_sha256": "8e6327e4f7441bb6a4b1f02b8a900fa089c354aa1b723c54eb02aef5913fdbc3"
+          },
+          "gain": "179/256",
+          "recovery": "-435/256",
+          "recovery_deletion": {
+            "count": 87,
+            "excess": "0",
+            "removed": "870",
+            "status": "erasable",
+            "survives": 86,
+            "threshold": "10",
+            "total": "870",
+            "witness_sha256": "41c349c6f822e4257c33e79da14ab985d0cd8a0026bcd6f4b161201ef7b451ed"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.supply_chains_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.supply_chains_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.supply_chains_primary_stress"
+        }
+      },
+      "question": "Does buying a report at the latest actionable snapshot reduce stock imbalance?",
+      "recovery": "Absolute unit mismatch at the service deadline.",
+      "study": "05.primary",
+      "unit": "inventory and report cost per replenishment episode"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 179,
+            "excess": "18679383141960899/8796093022208",
+            "removed": "196898783083521635/35184372088832",
+            "status": "erasable",
+            "survives": 178,
+            "threshold": "682576818523341/35184372088832",
+            "total": "392713887506707223/70368744177664",
+            "witness_sha256": "19f9641c104d30e2bbb51380a60642f2c6e3644d7a572e07f4abfdfb59ad3b66"
+          },
+          "gain": "392713887506707223/36028797018963968",
+          "recovery": "-221/64",
+          "recovery_deletion": {
+            "count": 281,
+            "excess": "927",
+            "removed": "1770",
+            "status": "erasable",
+            "survives": 280,
+            "threshold": "3",
+            "total": "1768",
+            "witness_sha256": "1d47c433425ecd8e20477acaefee67caa78c366a5c0d4ecde5078888de60bd49"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.supply_chains_second_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.supply_chains_second_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "gain": "0",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "tie",
+          "theorem": "StudyMargins.supply_chains_second_stress"
+        }
+      },
+      "question": "Can stocking a flexible substitute reduce lost sales without increasing expiry costs?",
+      "recovery": "Units left unserved after actual substitution.",
+      "study": "05.second",
+      "unit": "lost-sales and waste cost per shop episode"
+    }
+  },
+  "gnn-domain-transit": {
+    "primary": {
+      "phases": {
+        "mechanism": {
+          "break_even": null,
+          "deletion": {
+            "count": 27,
+            "excess": "565",
+            "removed": "5425",
+            "status": "erasable",
+            "survives": 26,
+            "threshold": "180",
+            "total": "5415",
+            "witness_sha256": "070648a1252399bc316fd90f298c1efab5a990258a95227e056a0ebf3e54c1d9"
+          },
+          "gain": "5415/512",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.transit_primary_mechanism"
+        },
+        "restored": {
+          "break_even": null,
+          "deletion": {
+            "count": 44,
+            "excess": "640",
+            "removed": "5920",
+            "status": "erasable",
+            "survives": 43,
+            "threshold": "120",
+            "total": "5825",
+            "witness_sha256": "0e189c3041557bad8cbf632c8cf2373879500f207e1f43844fdbf5ea60f4cae0"
+          },
+          "gain": "5825/512",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.transit_primary_restored"
+        },
+        "stress": {
+          "break_even": null,
+          "deletion": {
+            "count": 17,
+            "excess": "250",
+            "removed": "2290",
+            "status": "erasable",
+            "survives": 16,
+            "threshold": "120",
+            "total": "2220",
+            "witness_sha256": "4d6ca27d89b1d238bcf0ca79f4893748a7747e3ffa34351fca886f5400e58472"
+          },
+          "gain": "555/128",
+          "recovery": "0",
+          "recovery_deletion": {
+            "count": 0,
+            "status": "tied"
+          },
+          "regime": "proposal",
+          "theorem": "StudyMargins.transit_primary_stress"
+        }
+      },
+      "question": "When does a noisy successor forecast improve holds across a recurring capacity-constrained queue?",
+      "recovery": "Additional passenger-seconds needed to clear the terminal queue.",
+      "study": "09.primary",
+      "unit": "accrued passenger-seconds per interchange episode"
+    },
+    "second": {
+      "phases": {
+        "mechanism": {
+          "break_even": "12223977434247565803520/387297558354856330683",
+          "deletion": {
+            "count": 197,
+            "excess": "73922167846542941/274877906944",
+            "removed": "186974184311913157/274877906944",
+            "status": "erasable",
+            "survives": 196,
+            "threshold": "71733512985641/34359738368",
+            "total": "93261546586971785/137438953472",
+            "witness_sha256": "8a1ff5da054989b4e705eee4fe13d8d1fb237c876bf249e63e68fc878933d7b9"
+          },
+          "gain": "-93261546586971785/70368744177664",
+          "recovery": "-387297558354856330683/9223372036854775808",
+          "recovery_deletion": {
+            "count": 490,
+            "excess": "335376058650860475387/18014398509481984",
+            "removed": "387357606349887937147/18014398509481984",
+            "status": "erasable",
+            "survives": 489,
+            "threshold": "1657574862851641/281474976710656",
+            "total": "387297558354856330683/18014398509481984",
+            "witness_sha256": "585d5ecaa7dc35e31bcf7d684ecb461ad0fc585e19b6d22412ed8bf9b0fa0a8a"
+          },
+          "regime": "crossover",
+          "theorem": "StudyMargins.transit_second_mechanism"
+        },
+        "restored": {
+          "break_even": "1703349289336247304192/77010302628138990065",
+          "deletion": {
+            "count": 135,
+            "excess": "3886732372502129/17179869184",
+            "removed": "26113885631990983/34359738368",
+            "status": "erasable",
+            "survives": 134,
+            "threshold": "135854969533235/34359738368",
+            "total": "103964190022964313/137438953472",
+            "witness_sha256": "45b3189e579e4debbe6ed6565fa2bd271a5050f5a91f4924aadae7bf693b1837"
+          },
+          "gain": "-103964190022964313/70368744177664",
+          "recovery": "-77010302628138990065/1152921504606846976",
+          "recovery_deletion": {
+            "count": 497,
+            "excess": "65886786848502806289/2251799813685248",
+            "removed": "77016057227662852353/2251799813685248",
+            "status": "erasable",
+            "survives": 496,
+            "threshold": "1399556134200207/140737488355328",
+            "total": "77010302628138990065/2251799813685248",
+            "witness_sha256": "7cbacc36013998993e60d351994dffbda1f128c923ae952dc4eea74af8e1fefc"
+          },
+          "regime": "crossover",
+          "theorem": "StudyMargins.transit_second_restored"
+        },
+        "stress": {
+          "break_even": "466441241771978612736/24345552610639944781",
+          "deletion": {
+            "count": 115,
+            "excess": "14118003834953449/68719476736",
+            "removed": "57193072660127419/68719476736",
+            "status": "erasable",
+            "survives": 114,
+            "threshold": "187282907935539/34359738368",
+            "total": "56938628145993483/68719476736",
+            "witness_sha256": "f057e8e44541302ac51bc147d5da3dcaa33393194b655d515a374307c3d96e14"
+          },
+          "gain": "-56938628145993483/35184372088832",
+          "recovery": "-24345552610639944781/288230376151711744",
+          "recovery_deletion": {
+            "count": 507,
+            "excess": "19637602150177512525/562949953421312",
+            "removed": "24346959985523498061/562949953421312",
+            "status": "erasable",
+            "survives": 506,
+            "threshold": "33/2",
+            "total": "24345552610639944781/562949953421312",
+            "witness_sha256": "5e680f84bade4da386fed945007f63e179a52c7db8fb1fcf77e31a5fdc287127"
+          },
+          "regime": "crossover",
+          "theorem": "StudyMargins.transit_second_stress"
+        }
+      },
+      "question": "Does headway regulation offset the arrival-load dwell feedback after a running-time shock?",
+      "recovery": "Mean absolute deviation of internal departure gaps from the nominal headway.",
+      "study": "09.second",
+      "unit": "platform and holding passenger-seconds per corridor"
+    }
+  }
+}
