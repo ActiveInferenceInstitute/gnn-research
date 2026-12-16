@@ -24,10 +24,14 @@ The validation summary records the study identifiers and content digests of the 
 
 ## Public protocol and evidence
 
-Access the [public repository](https://github.com/ActiveInferenceInstitute/gnn-research). The paper uses simulated observations. The original controls, independent validation and prospective replication have different draw records and must be analyzed separately. Results include ties and adverse comparisons. The DOI on the cover is reserved.
+Access the [public repository](https://github.com/ActiveInferenceInstitute/gnn-research). The paper uses simulated observations. The original controls, independent validation and prospective replication have different draw records and must be analyzed separately. Results include ties and adverse comparisons. The DOI on the cover identifies this preprint. The public repository retains a dated copy of the original reservation.
 
 The registration index links the twenty protocols to their public commits. Use the independent public checker in the benchmark repository to recompute the summaries from the domain ledgers. Keep recovery differences in their original units and use the common seed order when computing uncertainty.
 
-## AI assistance and review status
+## Sensitivity analysis and source access
 
-Daniel Ari Friedman is the proposed author. OpenAI Codex and Sol agents assisted with implementation, testing, analysis, figures and drafting. This working manuscript awaits author and subject-matter review. Its reserved identifier refers to an unpublished draft.
+Use [the versioned source](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.16) to reproduce the figures. The `exploratory` directory records the additional analysis. The [formal checks](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.16/formal/recovery-check) separate calculations on recorded scores from conditional statements proved in Lean. The earlier experiments retain their own labels, protocols and numerical checks.
+
+## Authorship and AI assistance
+
+Daniel Ari Friedman is the named author. Codex and Sol assisted with code, numerical analysis, formalization, literature review, figures and writing. This is a preprint. The computational checks do not constitute independent peer review.
