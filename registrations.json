@@ -1,0 +1,142 @@
+{
+  "01.primary": {
+    "commit": "0cdc9b9859dafc9e378ee175272365c464363d1d",
+    "factor": "hesitation",
+    "protocol": "265ee1809552582b04ca795e644f3a979ff71fe14cdedb97a11a3e1107e46be1",
+    "question": "Will faster departures restore the value of counting independent inspections when access constrains the quorum?",
+    "repository": "gnn-domain-bees"
+  },
+  "01.second": {
+    "commit": "0cdc9b9859dafc9e378ee175272365c464363d1d",
+    "factor": "sampling",
+    "protocol": "5c8f4c51823bc71131c9630bbf61f898900336f9be7d7a6745b95f28d28238df",
+    "question": "Does a higher chance of fresh sampling shorten the loss after a patch change?",
+    "repository": "gnn-domain-bees"
+  },
+  "02.primary": {
+    "commit": "f21352b7209b25cf91e3cee13b689bf44a4ce964",
+    "factor": "audit_delay",
+    "protocol": "d754d5e02fdfd8f3cbecb8cd559a950583dbd0d69e59108681a9b713647f86ba",
+    "question": "Can quicker audit delivery alter the allocation even with audit fees fixed?",
+    "repository": "gnn-domain-replication-design"
+  },
+  "02.second": {
+    "commit": "f21352b7209b25cf91e3cee13b689bf44a4ce964",
+    "factor": "publish_negative",
+    "protocol": "00259a7618e005f663eccc8d0536c7bcb344b2617cb46de999d70dd5a6bfd683",
+    "question": "Does visibility of negative findings improve recovery when the decision rule still expects selective disclosure?",
+    "repository": "gnn-domain-replication-design"
+  },
+  "03.primary": {
+    "commit": "4b3cf909b9df332388bc24f528bad6dd2f1bd495",
+    "factor": "budget",
+    "protocol": "6fd9429faeb440c4969b0b3c27283d80148c5ddcf84e029f55ab2757d5c0482d",
+    "question": "Does the value of abstention depend on how many repairs can be attempted?",
+    "repository": "gnn-domain-proof-repair"
+  },
+  "03.second": {
+    "commit": "4b3cf909b9df332388bc24f528bad6dd2f1bd495",
+    "factor": "omission_rate",
+    "protocol": "53562cfabfb8beb67ef03da8dd9e4546fcdbc4fe70413a085697e1ced656f4a6",
+    "question": "How much invalid cache reuse can be attributed to missing dependency links?",
+    "repository": "gnn-domain-proof-repair"
+  },
+  "04.primary": {
+    "commit": "1ead0fabe0277023c367a506633330f7583f801e",
+    "factor": "cue_loss",
+    "protocol": "f9d3d178afce7b5f12019dc97a4853648cf1d5a3d23d1738d19884a6d0bc496c",
+    "question": "Can recovering dropped cues compensate for delayed evidence under a tempo shock?",
+    "repository": "gnn-domain-music"
+  },
+  "04.second": {
+    "commit": "1ead0fabe0277023c367a506633330f7583f801e",
+    "factor": "note_error",
+    "protocol": "b41dedb58d5ebd3e3874ccf300271a91118eaa2a35f2ea2bdd9b6b2f0494b402",
+    "question": "Does cleaner pitch evidence change the benefit of discounting older notes?",
+    "repository": "gnn-domain-music"
+  },
+  "05.primary": {
+    "commit": "13619cf92b11042439da862f84ee8a174b370926",
+    "factor": "lead",
+    "protocol": "e516588a3003fd27361ad0f9cb59c03b0333898b2a5b5b980a50ce4f0f3ea77b",
+    "question": "Is replenishment lead time alone sufficient to reopen the ordering decision?",
+    "repository": "gnn-domain-supply-chains"
+  },
+  "05.second": {
+    "commit": "13619cf92b11042439da862f84ee8a174b370926",
+    "factor": "acceptance",
+    "protocol": "915a94b882a1c8fc74009a07a36a5f2fd1dacbb3c7c44d98d700c75d33884aea",
+    "question": "Does higher substitution acceptance restore the tradeoff between shortages and disposal?",
+    "repository": "gnn-domain-supply-chains"
+  },
+  "06.primary": {
+    "commit": "bc7709a9b252a0ebb955f55c6bd5281f529f4c76",
+    "factor": "release_delay",
+    "protocol": "dc738a48603db44b39707055c02e10e872eac3b4101dc6d953bdd65b4df268c4",
+    "question": "Can earlier release restore the contingent scheduling advantage when observation deadlines are tight?",
+    "repository": "gnn-domain-astronomy"
+  },
+  "06.second": {
+    "commit": "bc7709a9b252a0ebb955f55c6bd5281f529f4c76",
+    "factor": "faint_follow",
+    "protocol": "fe09f4c693893fd593a4b3313474df4aa1510637f799d1e8457ebe9100772103",
+    "question": "How sensitive is population recovery to sparse follow-up of faint events?",
+    "repository": "gnn-domain-astronomy"
+  },
+  "07.primary": {
+    "commit": "c61eca1a7e117a92ab82aafc009e1199a947c4c8",
+    "factor": "sparse",
+    "protocol": "71667c6a8ed4a366d81ad7887241f3795091d5abc8863c014396d21d5405d327",
+    "question": "Does restoring the sparse encounter rate improve reserve allocation under worker loss?",
+    "repository": "gnn-domain-ants"
+  },
+  "07.second": {
+    "commit": "c61eca1a7e117a92ab82aafc009e1199a947c4c8",
+    "factor": "retention",
+    "protocol": "a29595e5cab1dd4c48446031df1c4aac16ff693500831bde34671154c3db7d4c",
+    "question": "Does faster decay of obsolete evidence reduce the value of paid inspection?",
+    "repository": "gnn-domain-ants"
+  },
+  "08.primary": {
+    "commit": "0d5d68986b1535f08346aa4aa3e68b1db8894ece",
+    "factor": "accuracy",
+    "protocol": "7b088e0e2a4ce870d027163e33bef79cab4bd82fa45efc5383796b1f1a0550f8",
+    "question": "Does improving the compliance audit alter posterior recovery before graph decisions change?",
+    "repository": "gnn-domain-causal-discovery"
+  },
+  "08.second": {
+    "commit": "0d5d68986b1535f08346aa4aa3e68b1db8894ece",
+    "factor": "outcome_confounding",
+    "protocol": "8cd555ad1a6320fb8fe4d36e4920dae0e64abe5953b2eae75a2b50c891d69289",
+    "question": "Does removing outcome confounding eliminate the benefit of encouragement when the first stage remains weak?",
+    "repository": "gnn-domain-causal-discovery"
+  },
+  "09.primary": {
+    "commit": "d07f6734d84f229a51964ff8cdd0792767e321f3",
+    "factor": "successor_capacity",
+    "protocol": "fd380c89c5d9c3add8912c0c3ac2b14f6feb2aa9c515c0cf2aef952e88a0de86",
+    "question": "How much does capacity on the next service determine the value of holding this one?",
+    "repository": "gnn-domain-transit"
+  },
+  "09.second": {
+    "commit": "d07f6734d84f229a51964ff8cdd0792767e321f3",
+    "factor": "demand",
+    "protocol": "6664c287044ac3a2b9e994428ae3d309a33fe1cc00812f1eb78dddaca9b82901",
+    "question": "Does restoring demand alone change the ranking once riders already aboard pay for holding?",
+    "repository": "gnn-domain-transit"
+  },
+  "10.primary": {
+    "commit": "e013ac63b98aeb8aa76fc8a6d3d2bbcd95bf9acd",
+    "factor": "clue_accuracy",
+    "protocol": "b060c96727e70bc149b963485f6cafb550c87fef10f8fb99bb7fead30f7e6aa7",
+    "question": "Can better opened clues compensate for an expanded vocabulary of competing query families?",
+    "repository": "gnn-domain-case-law"
+  },
+  "10.second": {
+    "commit": "e013ac63b98aeb8aa76fc8a6d3d2bbcd95bf9acd",
+    "factor": "lag",
+    "protocol": "cfd4c185fcd5ed3e08fdbc132c7740f460c0660e465974da309084bd35faf933",
+    "question": "How much temporal error persists after removing reporting delay while some updates remain withheld?",
+    "repository": "gnn-domain-case-law"
+  }
+}
