@@ -1,92 +1,65 @@
 # What a reproducible experiment can establish about independent evidence
 
-**gnn-research** · 10.5281/zenodo.25247794 (reserved) · daniel@activeinference.institute
+[Read the paper](paper/gnn-research.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Contribute](docs/HANDOFF.md) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-research/tree/main)
 
-[Manuscript source](docs/manuscript/) · [Reproduction](docs/release.md) · [Evidence](evidence/) · [Methods hub](https://github.com/ActiveInferenceInstitute/gnn-research)
+Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-This public baseline preserves the earlier synthetic experiments. Use `PYTHON=python3.15 sh run.sh check` from this directory. The same checks support Python 3.14. Numerical replay and full Lean verification have separate dependency requirements.
+**Public research draft.** The manuscript DOI `10.5281/zenodo.25247794` is reserved. The identifier may remain inactive until publication on Zenodo. Cite the software revision separately using [CITATION.cff](CITATION.cff).
 
-## Historical results and design notes
+This repository coordinates twenty paired simulation studies across ten domains. It also asks how much a successful replay reveals about the independence of the checks. The [methods](docs/methods.md) explain the audit model. The [independent benchmarks](https://github.com/ActiveInferenceInstitute/gnn-benchmarks) reconstruct results from the underlying records.
 
-Earlier names and branch identifiers describe the original controls. Current work uses [main](https://github.com/ActiveInferenceInstitute/gnn-research) and the [contribution guide](docs/HANDOFF.md).
+## Study directory
 
-
-## Independent validation
-
-Edition 9 retains the earlier studies and adds independent generation and evaluation. The [summary](evidence/validation-summary.json) lists every new estimate and the source ledgers. Each stress observation shares a random label with its mechanism observation. All evidence is synthetic. The PDF identifiers remain reserved and unpublished.
-
-Use `python3.15 edition/release.py --help` to inspect the portable release controls.
-
-
-## Inference edition
-
-[Posterior and shift estimates](evidence/inference.json) · [Shared method](packages/gnn_research/METHODS.md)
-
-The paired model estimates win, tie and loss probabilities and jointly reweights score and recovery. Mechanism and stress share random seeds. The separate inference distribution contains JAX and RxInfer adapters, retained receipts and audits. The reference replay remains independent of either numerical runtime.
-
-## Domain edition
-
-[Registry](registry-v2.json) · [Paired methods](docs/paired.md) · [Manuscript](docs/manuscript/README.md)
-
-Run `PYTHON=python3.15 sh run.sh check`. The v1 registry and prompts are preserved for historical receipt verification.
-
-Run `python3.15 locate.py 07 second` to resolve a study. The edition directory contains authoring tools. Export shared methods with `scripts/export_methods.py`. Use the v2 registry for checkout identities.
-
-## Earlier controls and provenance
-
-The following historical descriptions retain initial study identifiers and proposals. No publication or remote deployment is implied.
-
-GNN research program
-
-## Generative edition
-
-Read the [study protocol](docs/generative.md) and [shared methods](packages/gnn_research/METHODS.md). Run `sh run.sh quick` for a local integrity check and two replays. Use `sh run.sh evidence` for the full experiment and tests on Python 3.14 or 3.15. The independent study, reserved DOI and synthetic evidence are unpublished. The earlier controls below remain available.
-
-
-Ten applications of [Generalized Notation Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation), one standards and coordination project, and one independent benchmark. The application teams can begin concurrently. Each owns a synthetic numerical control and a proposed domain study.
-
-**[Copy the twelve Codex prompts](docs/HANDOFF.md)** · [Standards](STANDARDS.md) · [Program handoff](docs/HANDOFF.md) · [Deferred studies 11–30](BACKLOG.md)
-
-| ID | Owner repository | Assignment | Details |
+| ID | Repository | Primary study | Second study |
 |---|---|---|---|
-| H | gnn-research | Research coordination, model standards and parallel Codex work plans for ten GNN applications | Brief |
-| B | gnn-benchmarks | Independent numerical checks for Active Inference Institute GNN research models | Brief |
-| 01 | gnn-swarm-choice | Honeybee nest choice under correlated recruitment signals | Brief |
-| 02 | gnn-replication | Replication design with overlapping samples and finite budgets | Brief |
-| 03 | gnn-proof-repair | Cost-aware sequential diagnosis and verified Lean proof repair | Brief |
-| 04 | gnn-ensemble-music | Tempo, delayed cues and changing leadership in musical ensembles | Brief |
-| 05 | gnn-supply-chains | Order amplification and information sharing across supply chains | Brief |
-| 06 | gnn-transients | Budgeted astronomical follow-up of fading transient sources | Brief |
-| 07 | gnn-ant-labor | Task switching and reserve labor in ant colonies | Brief |
-| 08 | gnn-causal-discovery | Causal graph discovery under a finite intervention budget | Brief |
-| 09 | gnn-transit | Bus holding and passenger transfers with delayed arrival information | Brief |
-| 10 | gnn-precedent | Time-locked retrieval of legal precedent with partial evidence | Brief |
+| 01 | [gnn-domain-bees](https://github.com/ActiveInferenceInstitute/gnn-domain-bees) | [Copied recruitment and physical quorum](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/blob/main/studies/primary/discussion.md) | [Adaptive foraging under patch turnover](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/blob/main/studies/second/discussion.md) |
+| 02 | [gnn-domain-replication-design](https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design) | [Priced and delayed overlap audits](https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/blob/main/studies/primary/discussion.md) | [Registry-aware multisite replication](https://github.com/ActiveInferenceInstitute/gnn-domain-replication-design/blob/main/studies/second/discussion.md) |
+| 03 | [gnn-domain-proof-repair](https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair) | [Stale probes and repair abstention](https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/blob/main/studies/primary/discussion.md) | [Transitive proof maintenance](https://github.com/ActiveInferenceInstitute/gnn-domain-proof-repair/blob/main/studies/second/discussion.md) |
+| 04 | [gnn-domain-music](https://github.com/ActiveInferenceInstitute/gnn-domain-music) | [Tempo forecasting under delayed and missing cues](https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/studies/primary/discussion.md) | [Harmonic inference after modulation](https://github.com/ActiveInferenceInstitute/gnn-domain-music/blob/main/studies/second/discussion.md) |
+| 05 | [gnn-domain-supply-chains](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains) | [Report timing against the replenishment clock](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/blob/main/studies/primary/discussion.md) | [Expiry and substitution in replenishment](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/blob/main/studies/second/discussion.md) |
+| 06 | [gnn-domain-astronomy](https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy) | [Scheduling with delayed photometry](https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/blob/main/studies/primary/discussion.md) | [Transient prevalence under spectroscopic selection](https://github.com/ActiveInferenceInstitute/gnn-domain-astronomy/blob/main/studies/second/discussion.md) |
+| 07 | [gnn-domain-ants](https://github.com/ActiveInferenceInstitute/gnn-domain-ants) | [Encounter quality and reserve activation](https://github.com/ActiveInferenceInstitute/gnn-domain-ants/blob/main/studies/primary/discussion.md) | [Trail allocation after route disruption](https://github.com/ActiveInferenceInstitute/gnn-domain-ants/blob/main/studies/second/discussion.md) |
+| 08 | [gnn-domain-causal-discovery](https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery) | [Audit-conditioned causal discovery](https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/blob/main/studies/primary/discussion.md) | [Encouragement under latent confounding](https://github.com/ActiveInferenceInstitute/gnn-domain-causal-discovery/blob/main/studies/second/discussion.md) |
+| 09 | [gnn-domain-transit](https://github.com/ActiveInferenceInstitute/gnn-domain-transit) | [Transfer holding with successor uncertainty](https://github.com/ActiveInferenceInstitute/gnn-domain-transit/blob/main/studies/primary/discussion.md) | [Headway holding against demand-induced bunching](https://github.com/ActiveInferenceInstitute/gnn-domain-transit/blob/main/studies/second/discussion.md) |
+| 10 | [gnn-domain-case-law](https://github.com/ActiveInferenceInstitute/gnn-domain-case-law) | [Time-locked retrieval across query families](https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/blob/main/studies/primary/discussion.md) | [Historical validity under supersession](https://github.com/ActiveInferenceInstitute/gnn-domain-case-law/blob/main/studies/second/discussion.md) |
 
-## Dispatch from this checkout
+Use the current repository names for checkouts. Earlier aliases in the [registry](registry-v2.json) identify archived records. Each domain runs on its own. Keep sibling directories side by side for a cross-repository audit.
 
-```sh
-sh run.sh
-python3 dispatch.py --export output/tasks
-```
+The [shared package](packages/gnn_research/) contains the reference methods and their tests. To check an offline consumer, run `python3.15 scripts/export_public.py ../gnn-domain-bees`. The [exporter](scripts/export_public.py) checks 58 locked files, including the shared [public runner](packages/gnn_round/), executor, native inference specifications and Lean sources. Apply changes to an unregistered successor with `--apply`. The exporter rejects source drift, conflicting local edits and modifications to frozen studies. The earlier `export_methods.py` command delegates to the same checks.
 
-Use Python 3.14 or later. The export writes task files to a new directory. It never starts a worker, edits siblings or sends a message. With sibling checkouts, use `python3 dispatch.py --siblings ..` and run the benchmark separately. The program coordinates research work. gnn-orchestrate remains the runtime for routed model experiments.
+[Formal verification](formal/decision-check/) covers the conditional decision results. The [independent audit](https://github.com/ActiveInferenceInstitute/gnn-benchmarks/blob/main/scripts/independent_public.py) checks recorded observations and paired estimates separately.
 
-## Audit reference receipts
 
-Give `dispatch.py` a directory containing one `<repository>.json` file per domain. The JSON matrix reports an observation date and distinguishes missing files, rejected envelopes, structurally valid receipts awaiting evidence, and independently verified receipts.
+## Run the offline checks
+
+Use Python 3.14 or 3.15, Git and a POSIX shell. Run the commands from the repository root. Only execute trusted local study components.
 
 ```sh
-python3 dispatch.py --check-receipts output/receipts
-python3 scripts/paper_data.py
+export PYTHON=python3.15
+sh run.sh quick
+sh run.sh check
+PYTHON=python3.14 sh run.sh check
 ```
 
-The audit exits 1 until all ten rows have qualifying benchmark evidence. The second command reproduces the [fixture-only status matrix](evidence/fixture-status.json) dated 2026-12-15. The matrix contains three absent, three invalid and four unverified fixture receipts. For a checkout-grounded audit, supply a pinned report produced by the independent benchmark in combined mode. [Audit and replay instructions](docs/methods.md) · [Reference JSON Schema](schemas/reference-v1.schema.json)
+## Inspect and compare existing records
 
-## Integration order
+```sh
+python3.15 locate.py 07 second
+python3.15 dispatch.py --siblings ..
+python3.15 dispatch.py --export output/tasks
+```
 
-All assignments start with their local fixture. H owns compatibility and B owns independent numerical checks. First collect the ten reference receipts, then review domain experiments individually. Preserve negative results, unsupported cases and the difference between simulation and measurement. No large-scale study has been completed by these starter controls.
+The first command resolves a study. The second needs all sibling checkouts. The last writes local task records to a new directory. It launches no worker. Use `dispatch.py --check-receipts` with independently produced benchmark evidence for the historical controls. An audit of fixture files alone cannot establish independent reproduction.
 
-## Model analysis
+[Validation summary](evidence/validation-summary.json) · [Receipt standards](STANDARDS.md) · [Paired methods](docs/paired.md) · [Developer guide](docs/README.md)
+
+## Earlier controls and reproduction notes
+
+[Study protocol](docs/generative.md) · [Shared methodology](packages/gnn_research/METHODS.md) · [Claims](docs/claims.md) · [Build the paper](docs/manuscript/README.md) · [License](LICENSE)
+
+The original controls retain their historical model names and file identifiers. The new study protocols use separate records. The [developer guide](docs/README.md) covers the original fixtures.
+
+### Model analysis
 
 Can receipt availability and report integrity be inferred from one completion flag?
 
@@ -94,7 +67,7 @@ Across 160 audit runs, 10 were complete. In 110 incomplete runs the other nine r
 
 Regenerate the [crossed conditions](evidence/model-study.json) with `python3.15 scripts/model_study.py`. [Compare the status truth table](tests/test_model_study.py).
 
-## Follow-up analysis
+### Follow-up analysis
 
 How far does one defect in a linked benchmark report propagate?
 
@@ -102,53 +75,4 @@ All 10 constructed rows passed intact and 10 passed at tolerance. Expectation dr
 
 Regenerate just this [analysis](evidence/robustness.json) with `sh run.sh robustness`. The [calculation](scripts/robustness.py) and [tests](tests/test_robustness.py) accompany the results. Run `sh run.sh evidence` for both the original pilot and the follow-up. Use `git diff --exit-code -- evidence` to check the regenerated records.
 
-## Independent research edition
-
-**Auditing Synthetic Reference Receipts Across Ten GNN Studies**
-
-The offline audit accepted all ten intact envelopes, rejected all eleven mutations and promoted zero fixture receipts. These constructed controls exercise evidence classification, with checkout certification and scientific validity outside their scope.
-
-[Methods](docs/methods.md) · [Read or build the manuscript](docs/manuscript/README.md) · [Measured inputs](evidence/pilot.json) · [Future deposit](docs/release.md)
-
-```sh
-mkdir -p output
-sh run.sh check
-sh run.sh evaluate
-sh run.sh evidence
-# After setting up the pinned renderer
-sh run.sh paper
-```
-
-This is a local draft. Organization links to planned projects describe destinations. No sibling checkout is required for the local study.
-
-## Publication review
-
-[Manuscript source and build](docs/manuscript/README.md) · [Model experiment](scripts/model_study.py) · [Detailed results](evidence/model-study.json)
-
-Can receipt availability and report integrity be inferred from one completion flag?
-
-Across 160 audit runs, 10 were complete. In 110 incomplete runs the other nine rows remained verified. In 40 runs none of those nine retained verification. Rotating the affected case repeats some identical controls. Cell counts describe design coverage.
-
-Regenerate the model analysis with `sh run.sh model`. Run `sh run.sh evidence` to rebuild the study records and `sh run.sh check` for the independent checks. Both reading editions use the same numbered displays. See [release notes](docs/release.md) before citing this unreleased draft.
-
-## Publication edition and independent checks
-
-The additional experiment is **Pinned report replay by age**. [Read the claim register](docs/claims.md) alongside the [machine-readable measurements](evidence/extension.json). The sixth figure displays this comparison. Use the following commands from the repository root with Python 3.14 or 3.15.
-
-```sh
-python3 scripts/extension.py
-python3 -I -S scripts/integration.py
-PYTHON=python3 sh run.sh check
-```
-
-[Integration evidence](evidence/integration.json) is derived from the [locked extracts](integration/sources.json). The included sources and licenses permit the numerical checks without a network connection. The original v1 measurements continue to use their frozen reader. The publication checks apply a separate, explicit annotation overlay. Unmapped local roles stay visible. The program’s separate Lean package documents the exact statements, dependency setup and proof audit.
-
-Equations use stable labels, and the renderer assigns numbers to labeled definitions, propositions and examples. Refer to their labels in prose. The PDF and portable HTML are checked together before delivery. All images originate from the study's drawing code on white canvases.
-
-### Rebuilding the validated renderer
-
-Use a dedicated checkout of docxology/template at `12312ca8697d00a375b902d3e7a8867c4e3e3781`. Before running the render commands, apply `scripts/validation.patch` from this repository with `git apply --index` in that checkout and commit the staged changes locally. The paper builder checks for source tree `a926c272c2ecc1e93a66f886ad8de2033c505ce7`. The patch adds exact numbered-block lookup and retains the sign of typographical minus characters during evidence checks. This copy is sufficient regardless of upstream acceptance. Never apply this patch to the study itself.
-
-## Domain assumptions and independent checks
-
-Run `python3 scripts/domain_check.py` to regenerate [the domain study](evidence/domain-check.json). Read [the proof notes](formal/README.md) with [the claim register](docs/claims.md). Run `sh run.sh evidence` to recompute the full set of reports, run the tests and compare the working tree with the stored evidence using `git diff --exit-code -- evidence`.
+Reproduce the model comparison with `sh run.sh model`. Use `sh run.sh robustness` for sensitivity analysis. The [extension](evidence/extension.json), [integration checks](evidence/integration.json) and [assumption checks](evidence/domain-check.json) record different parts of the audit. Read the [public baseline and citation notes](docs/release.md) before interpreting them.

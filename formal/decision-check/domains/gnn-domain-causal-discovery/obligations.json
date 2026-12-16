@@ -1,0 +1,41 @@
+{
+  "module": "86f254f2c0410c23ce05d43f63ac408fb57f4bd32a7cafbfcf1c1d62ec28eb88",
+  "repository": "gnn-domain-causal-discovery",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "Under a fixed fork probability, the excess expected Brier loss is the squared distance from that probability. Forecasts on the same side of the decision threshold can give identical classifications and different Brier losses.",
+      "sources": {
+        "settings/primary.json": "f6b479aecc8875b9e65c1877a490bd0316fcdc8709459c01556e848e32ea3f55",
+        "studies/primary/design.json": "81ff722f3ed80cb83c5d17ac449eabf5cb6cb51b11846db4d1db952d648a553f",
+        "studies/primary/intervention.json": "b39aa1f00b74526cb0493a4bf1fd875267c82180b32357a2d211b2fd5151019d",
+        "studies/primary/jax_policy.py": "b852f63a7da107817b727345cf8a1d065a5cf57d6c002c6767dbba3bd3715cac",
+        "studies/primary/model.gnn.md": "957798d7f16e261fca674945516604306145565cce53a41c46b358d19ec349a7",
+        "studies/primary/operators.py": "4ed89557594dd3dc1b21c3e4d77b924864395c6332c04077dadd7f3592989d12",
+        "studies/primary/validation.py": "b6a506d80eeceea7df9dc2cd98cca24c33d3e39104b6df0eeee6357d313eda32"
+      },
+      "theorems": [
+        "Integrated.Causal.primary_regret",
+        "Integrated.Causal.primary_same_class"
+      ]
+    },
+    "second": {
+      "claim": "With 450 observations per arm, a receipt-count gap of 45 reaches the one-tenth first-stage cutoff exactly. When the ratio is admitted and unclipped, it beats the zero fallback in squared error exactly when it has the same strict sign as the effect and less than twice its magnitude.",
+      "sources": {
+        "settings/second.json": "3999797062763530131dce06055d1b6fc160463308877679edd1e6d0d09fee8b",
+        "studies/second/design.json": "3d05148bed59d26e9920f6fda39ba4abbc07a54117184743091a9aa20f97d330",
+        "studies/second/intervention.json": "d0b0718dbdc2bddc61450a308e5bc0cfbfe3ed853c7a256277806c2667b95a30",
+        "studies/second/jax_policy.py": "58fda614578c7ca63904142edb81fb1972020498b1417c934e4e4862d1094126",
+        "studies/second/model.gnn.md": "7a9055888d36f88a72e5199ecb6950c7a98a623020b6f9f9057097bcd40e7766",
+        "studies/second/operators.py": "e2b37aac1e5c148d163155b76081f61801a53bcbafe41033a8b123625c5b2d42",
+        "studies/second/validation.py": "c82d6854a718c89ec7eb0843e5c9a6e752a5a077d828be3a92ac3044908a303d"
+      },
+      "theorems": [
+        "Integrated.Causal.second_boundary",
+        "Integrated.Causal.second_improvement",
+        "Integrated.Causal.second_reversal"
+      ]
+    }
+  }
+}

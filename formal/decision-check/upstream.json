@@ -1,0 +1,7 @@
+{
+  "commit": "be32b8e6daf0eeed1972381a26e863d8ae6eb629",
+  "repository": "https://github.com/ActiveInferenceInstitute/fep_formal",
+  "retained": "Exact source paths under upstream/",
+  "source_edition": "CC BY 4.0",
+  "toolchain": "leanprover/lean4:v4.37.0"
+}

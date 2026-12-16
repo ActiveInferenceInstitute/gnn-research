@@ -1,0 +1,42 @@
+{
+  "gnn-domain-ants": {
+    "primary": "At a single queue update, assigning reserve capacity to a queue removes the smaller of its positive unmet load and the reserve. A switch pays at that tick only if this relief exceeds the relief forgone at the other queue plus the switching charge.",
+    "second": "Moving foragers from the poorer route to the richer one reduces one-interval regret by the number moved times the yield gap. Equal yields make different allocations score identically."
+  },
+  "gnn-domain-astronomy": {
+    "primary": "For one target with equal prior odds and a timely symmetric reading, classifying from that reading beats abstention exactly when the reading error probability plus the exposure cost falls below the abstention loss. This comparison assumes a free exposure slot.",
+    "second": "For two ordered prevalence estimates, the larger has lower squared error when population prevalence exceeds their midpoint. Absolute error against the realized field uses the field fraction at that same boundary, so the two criteria can rank estimates differently."
+  },
+  "gnn-domain-bees": {
+    "primary": "With scout times and dispatch held fixed, lowering the quorum changes success exactly when dispatch is correct and peak occupancy reaches the lower threshold but falls short of the higher one.",
+    "second": "For one interval, shifting a positive share toward a patch reduces regret exactly when its reward exceeds the other patch’s reward. After a reward reversal the same shift increases regret."
+  },
+  "gnn-domain-case-law": {
+    "primary": "Within the remaining read budget, additional eligible reads raise utility exactly when the reward for newly discovered relevant records exceeds the number of added reads. At equality, recall can improve while utility stays fixed.",
+    "second": "For one visible successor of the active rule with no later change, the latest publication incurs the wrong-rule penalty whenever its effective date is at or beyond the cutoff. An effective but withheld notice can instead make the disclosed chain select the obsolete rule."
+  },
+  "gnn-domain-causal-discovery": {
+    "primary": "Under a fixed fork probability, the excess expected Brier loss is the squared distance from that probability. Forecasts on the same side of the decision threshold can give identical classifications and different Brier losses.",
+    "second": "With 450 observations per arm, a receipt-count gap of 45 reaches the one-tenth first-stage cutoff exactly. When the ratio is admitted and unclipped, it beats the zero fallback in squared error exactly when it has the same strict sign as the effect and less than twice its magnitude."
+  },
+  "gnn-domain-music": {
+    "primary": "For two ordered period forecasts, the longer forecast reduces absolute error exactly when the realized next period exceeds their midpoint. Opposite signed errors can cancel in the bias while absolute loss remains positive.",
+    "second": "For tonics encoded from zero through eleven, circular distance vanishes exactly on a correct label. One-semitone and six-semitone errors incur the same classification loss despite their different pitch distances."
+  },
+  "gnn-domain-proof-repair": {
+    "primary": "For an admissible trace extension, the expected reward from the increase in success probability must exceed the charge for added expected work to improve net utility. Paying for a probe that cannot change success strictly reduces utility.",
+    "second": "For nested sets of checked nodes on the same broken graph, widening the check set lowers cost exactly when the penalty avoided on newly covered broken nodes exceeds the price of all additional checks."
+  },
+  "gnn-domain-replication-design": {
+    "primary": "For a fixed source and a feasible final audit with two deployment actions, buying the audit strictly improves optimal expected utility exactly when each fixed action’s total regret across reports exceeds the audit fee. This comparison holds later purchase options fixed.",
+    "second": "Within one disclosure track, a missing result is more likely under a negative effect than a positive effect if positive findings are more common under the positive effect and more likely to be published. Equal reporting rates erase this evidence."
+  },
+  "gnn-domain-supply-chains": {
+    "primary": "For equal prior odds, a symmetric report on terminal demand and on-time orders restricted to four or fourteen units, a report costing one unit pays exactly above 64 percent accuracy. This threshold assumes holding and shortage costs of two and three per unit.",
+    "second": "At fixed demand, fewer lost requests lower total cost only if the shortage saving net of ordering costs exceeds extra carrying costs and the combined purchase and disposal costs of additional waste, including terminal stock."
+  },
+  "gnn-domain-transit": {
+    "primary": "With enough seats and no residual queue, a hold that catches a transfer group reduces passenger time exactly when the group’s saved waiting time exceeds the delay imposed on through riders.",
+    "second": "For two adjacent platform intervals with fixed outer endpoints, shifting the middle departure later reduces total local cost only if the platform saving exceeds the onboard holding cost. Even perfect local spacing can increase total cost."
+  }
+}

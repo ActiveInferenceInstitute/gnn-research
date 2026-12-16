@@ -1,0 +1,41 @@
+{
+  "module": "4f7cc1cc16d76dd060ba744c352101d0e519f5a9589807546467be8e03db87ee",
+  "repository": "gnn-domain-bees",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "With scout times and dispatch held fixed, lowering the quorum changes success exactly when dispatch is correct and peak occupancy reaches the lower threshold but falls short of the higher one.",
+      "sources": {
+        "settings/primary.json": "5a34f73c6c0c9eb9d1306678f46fe56c23aa095ac686f342455262db1cc76f49",
+        "studies/primary/design.json": "9720c1525faff073f8e0a6c6330be1b2096a44dfdd46a1182690b153c4be1599",
+        "studies/primary/intervention.json": "7b759382095da7014504a4156793e467ceee71b63d13728d253d09a046eacd4b",
+        "studies/primary/jax_policy.py": "1605ebaf6e73b830a763ad919c3319b73e290b9471c47d09e3d2eb5763691808",
+        "studies/primary/model.gnn.md": "49305623f5b69df9bd8336eff49fcee7f0dbf1cc8164f3cb997b57a5a74d1af7",
+        "studies/primary/operators.py": "1e5a78aa90014780762cc267187c4f8fb1231138816ed68382f297dc8c17cb68",
+        "studies/primary/validation.py": "a61fa82829484e745d90d71996bcf9bff148c7e651798f562c0502ff971ccf71"
+      },
+      "theorems": [
+        "Integrated.Bees.primary_incorrect_even_at_peak",
+        "Integrated.Bees.primary_quorum_gain"
+      ]
+    },
+    "second": {
+      "claim": "For one interval, shifting a positive share toward a patch reduces regret exactly when its reward exceeds the other patch’s reward. After a reward reversal the same shift increases regret.",
+      "sources": {
+        "settings/second.json": "4674f0bc47d96fbae1d4d2e2d6ca1c2c874814b16ae1fad01da21c96cb59041f",
+        "studies/second/design.json": "0136d306413093f62cd822a85ff9b0eed6452010c02f563543bb4ffc7e98e004",
+        "studies/second/intervention.json": "9dc37bd70fca1cddf171ae61151420f5fcb77bb5d2ff9020067314dfe6ef0311",
+        "studies/second/jax_policy.py": "05792693a02c318f0f796c69c6ee1222bfc06c13589d16609f7adb78d864555d",
+        "studies/second/model.gnn.md": "bf6331bbb5c334267a57ab5ae48c44c647494da83d0da8f2f1662e177af0b6d4",
+        "studies/second/operators.py": "afd54a9cc8b6b60f3e920ee4af9dfdf7f86e8a932f59288091da90b36a896661",
+        "studies/second/validation.py": "bf51be1dfb845ef321178d404ca4383da3176b36439b18f62d3895dd91607103"
+      },
+      "theorems": [
+        "Integrated.Bees.second_regret_delta",
+        "Integrated.Bees.second_reversal",
+        "Integrated.Bees.second_shift"
+      ]
+    }
+  }
+}

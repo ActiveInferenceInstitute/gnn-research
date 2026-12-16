@@ -1,0 +1,41 @@
+{
+  "module": "a372b29f4fedbe711746968a7dac8c6856f2f2cdcb4c3ebf64a66e93f47fd897",
+  "repository": "gnn-domain-replication-design",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "For a fixed source and a feasible final audit with two deployment actions, buying the audit strictly improves optimal expected utility exactly when each fixed action’s total regret across reports exceeds the audit fee. This comparison holds later purchase options fixed.",
+      "sources": {
+        "settings/primary.json": "048cc6955dd945f35777aa81a876f43834370550bc817d751f0221e0f7341718",
+        "studies/primary/design.json": "b61a098bd82e7ed4f6bf7f9a30f318333d2f19aab2ba1565828527dddc58d664",
+        "studies/primary/intervention.json": "58e3982f3ad41b3831b65516be1e7045d1f0cc5f226f81ccbab3446d41e82fc0",
+        "studies/primary/jax_policy.py": "4e75ed57315aa1228ac506a2396d3297bf7eeba3a5ba4ad505aea7681be784aa",
+        "studies/primary/model.gnn.md": "077ebb4bf7136e6884a46aac87bd4df2aea9ba318b8fde8bb0c8d468c6503713",
+        "studies/primary/operators.py": "010f35c7d5ce577ae49c791eaf83806565b94c67ddd6f4983bbb1896849d5bda",
+        "studies/primary/validation.py": "69a5040cab54bce9d3752ee3c99292e6f9ac95fc6f5f957a2b53b92ccf6305a6"
+      },
+      "theorems": [
+        "Integrated.Replication.primary_audit",
+        "Integrated.Replication.primary_fixed_action"
+      ]
+    },
+    "second": {
+      "claim": "Within one disclosure track, a missing result is more likely under a negative effect than a positive effect if positive findings are more common under the positive effect and more likely to be published. Equal reporting rates erase this evidence.",
+      "sources": {
+        "settings/second.json": "fcec4be428024a6e90fa3ba5e81d35a3829319204c5e42621028383813419c2d",
+        "studies/second/design.json": "6d90c34313bd9d0cbf22f61cba7141e0b7243bb0384a21816b825e36e01c7348",
+        "studies/second/intervention.json": "8bec9bc0560eb75cf7674f7d09846d34fa2b394e2dc84f31cfaf459b677ab281",
+        "studies/second/jax_policy.py": "836d601ab90473369fda16a485f212d4437e9d2b883bc1407d4bf755ef54c98a",
+        "studies/second/model.gnn.md": "9f7d24d5f5e967ecc7166548cf4c7cdec93b0a2bf798700de39b6c6e5e4a14bf",
+        "studies/second/operators.py": "73ab080650df5d81ecb3772955186c20feccc3160df392a33c608c2d89ce635e",
+        "studies/second/validation.py": "6958410a8bbbf53545ae09588bf354c6ae975a0f061a394c552258182152bbe1"
+      },
+      "theorems": [
+        "Integrated.Replication.second_evidence",
+        "Integrated.Replication.second_ignorable",
+        "Integrated.Replication.second_omission"
+      ]
+    }
+  }
+}

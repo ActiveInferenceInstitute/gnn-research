@@ -70,3 +70,52 @@ The release records the graph, assumptions and two executable implementations in
 Each entry counts score ties among 512 matched pairs. I and II denote distinct studies within the same domain. Comparing raw effect magnitudes between domains would mix incompatible units. In the scheduling example the two arms agree across all 16,384 stress histories. A numerical tie in one sample carries a weaker interpretation.
 
 The perishable inventory model illustrates a consequence of endpoint selection. Substitution reduced shortage in the original sample by 4.156 units per shop and ordinary expiry by 0.602 units. Additional terminal disposal of 1.391 units reversed the combined waste contrast. A cheaper policy therefore failed a joint requirement on shortage and total disposal.
+
+# Prospective replication and sensitivity
+
+We committed each protocol and the executable scoring rules to the public repository before drawing any labels for this replication. We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value. It shares that label and contributes no extra independent observation.
+
+The primary estimate is the mean gain under stress. A positive gain favors the proposed policy in the study’s own units. Write $g_i(s)$ for the signed gain on label $i$ in setting $s$. If $r$ restores a single factor of the stress setting $s$, the paired sensitivity estimate and its Monte Carlo standard error are
+
+$$
+d_i = g_i(r)-g_i(s), \qquad
+\bar d=\frac{1}{n}\sum_i d_i, \qquad
+\mathrm{SE}(\bar d)=\sqrt{\frac{\sum_i(d_i-\bar d)^2}{n(n-1)}}.
+$$ {#eq:pairedrestore}
+
+The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses below give paired standard errors. A tie means equal utility on one label. The last column counts ties on which the full reference outputs differ, including differences in reported probabilities.
+
+## What changed when we withheld the labels
+
+The baseline imports earlier ledgers whose original development history remains offline. For the new experiment, a reader can inspect the public ancestor that contains the protocol, verify the absence of draw and outcome files there, and reconstruct the label roster. This guards against accidental reuse of an earlier sample. It cannot establish what an investigator privately anticipated or whether every relevant simulator was registered.
+
+Among 20,480 primary pairs, 7,918 had equal scores. Of these, 2,340 had different recorded outputs. Across the 40 main settings, 6 yielded ties throughout. Restoring one factor reversed the sign of the estimated stress gain in 4 studies. This count is descriptive. It gives the same weight to a small uncertain crossing and a large change.
+
+The table gives the primary stress gain and the change after restoring one factor. The two rows for each domain follow the order of its two protocols. Values have domain-specific units and cannot be added across rows.
+
+| Domain | Study | Stress (SE) | Change (SE) | Ties |
+|:--|:--|--:|--:|--:|
+| Bees | I | 0.02563 (0.00703) | 0.00708 (0.002885) | 419 |
+| Bees | II | 0.4573 (0.01499) | 0.02953 (0.01182) | 10 |
+| Replication design | I | 0 (0) | 0 (0) | 512 |
+| Replication design | II | 0.4504 (0.02791) | −0.4717 (0.02776) | 268 |
+| Proof repair | I | 0.3668 (0.01143) | −0.0668 (0.009519) | 22 |
+| Proof repair | II | 0.163 (0.01075) | −0.01667 (0.009029) | 231 |
+| Music | I | 0.7376 (0.02539) | 0.04909 (0.01107) | 0 |
+| Music | II | 0.1003 (0.008685) | 0.09294 (0.007281) | 19 |
+| Supply chains | I | 0 (0) | 0 (0) | 512 |
+| Supply chains | II | 0 (0) | 0 (0) | 512 |
+| Astronomy | I | 0 (0) | 0 (0) | 512 |
+| Astronomy | II | 0.006412 (0.0009172) | 0.005858 (0.0008402) | 4 |
+| Ants | I | 0.06072 (0.00752) | 0.009565 (0.00625) | 5 |
+| Ants | II | 0.5837 (0.00095) | −0.2116 (0.0006262) | 0 |
+| Causal discovery | I | −0.01758 (0.01691) | 0.1074 (0.02557) | 437 |
+| Causal discovery | II | 0.2514 (0.00306) | −0.3015 (0.004412) | 0 |
+| Transit | I | 4.336 (1.164) | 7.041 (2.04) | 493 |
+| Transit | II | −1618 (225.1) | 140.9 (168.6) | 0 |
+| Case law | I | 1.465 (0.1439) | 0.8965 (0.08403) | 245 |
+| Case law | II | 0.1523 (0.06377) | −1.664 (0.0566) | 243 |
+
+## Interpreting reversals
+
+In the encouragement model, removing outcome confounding makes the direct comparison more competitive while the instrument remains weak. In the legal archive, clearing delays leaves missing records untouched. The observed graph then favors a different policy than the full history might support. In transit, a narrower headway distribution still comes with longer total passenger time. These examples motivate separate audits of observation access, decisions and final utility.

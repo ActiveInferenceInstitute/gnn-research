@@ -1,0 +1,41 @@
+{
+  "module": "702c8d0dda75230cd4f4c5c7bebd2661fe4d816153c15f9cf856db8e4d2e9e2d",
+  "repository": "gnn-domain-astronomy",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "For one target with equal prior odds and a timely symmetric reading, classifying from that reading beats abstention exactly when the reading error probability plus the exposure cost falls below the abstention loss. This comparison assumes a free exposure slot.",
+      "sources": {
+        "settings/primary.json": "db9e718e7b632941b4ad5693ee47a5161743f8bced4d533d63b8c1c0c0641a9f",
+        "studies/primary/design.json": "104dd0f3bb58e4d94c206e9be5f757f29c46d3cf01ad19d633c677278c6aa382",
+        "studies/primary/intervention.json": "ce73a84b615e301c3683dd4bf7e2e70eb25b499d35759bb84de93da938199d29",
+        "studies/primary/jax_policy.py": "13cd935b0e8f133f7b48192b8314c1f2094079a9399243342b43ebceadcc03fd",
+        "studies/primary/model.gnn.md": "4fd73283b81a66f3abebc8564ca8a9254cdc9c0feb8f588860e58b3e1f9cf3dd",
+        "studies/primary/operators.py": "46301f9f977642d98af9ec275f400f0e4af9719cc6d9e721504893d502a17896",
+        "studies/primary/validation.py": "7353b8035188ac6b653b348608e766b08d3e98d52879315ce185dd36c7ae32e9"
+      },
+      "theorems": [
+        "Integrated.Astronomy.primary_break_even",
+        "Integrated.Astronomy.primary_terminal"
+      ]
+    },
+    "second": {
+      "claim": "For two ordered prevalence estimates, the larger has lower squared error when population prevalence exceeds their midpoint. Absolute error against the realized field uses the field fraction at that same boundary, so the two criteria can rank estimates differently.",
+      "sources": {
+        "settings/second.json": "c794905f5ca5b7e2ebc0254c2416079988c7e26807a1a9abde5b5bba09367e55",
+        "studies/second/design.json": "84d69d21c6d3fa03fdf5e95f4183db4b639bb1b6a24c4b859c1c152af05c9b33",
+        "studies/second/intervention.json": "4afe7debec021e1ef0a974b085096a04ff59038e01cbc0627dc05ef146aa19a9",
+        "studies/second/jax_policy.py": "0a212159206e2d028ba2e1af5df7ae9555eaf5817f7ea02c2b97e42b5a748d59",
+        "studies/second/model.gnn.md": "3b0a4fba2a7bc984f63c4e85427c3308662539a4413904d72811c64fd78242e4",
+        "studies/second/operators.py": "72b32a98ed9009f8809761696b4e3a3adc05e58521a39bc7aefe620d49189671",
+        "studies/second/validation.py": "27eb10b5b2729672a6462c1ec7ececc7c7365339e7e4c382ded00df81db3c4f9"
+      },
+      "theorems": [
+        "Integrated.Astronomy.second_field",
+        "Integrated.Astronomy.second_population",
+        "Integrated.Astronomy.second_reversal"
+      ]
+    }
+  }
+}

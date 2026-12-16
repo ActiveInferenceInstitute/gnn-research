@@ -1,3 +1,7 @@
+# Historical build utilities
+
+These sources document the earlier local release. They require its original directory layout and publication receipts. Use [the current research guide](../README.md) for the public studies. The full public restart archive carries its own checksum manifest and restart.py at the archive root.
+
 # Edition 9 release tooling
 
 From the unpacked release root, use Python 3.15 or 3.14 with the restored repositories.

@@ -1,0 +1,40 @@
+{
+  "module": "73e67d4adcece08f4b01d7c9837a08eb1bfc922fa3511739f77fd5336ef44d69",
+  "repository": "gnn-domain-supply-chains",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "For equal prior odds, a symmetric report on terminal demand and on-time orders restricted to four or fourteen units, a report costing one unit pays exactly above 64 percent accuracy. This threshold assumes holding and shortage costs of two and three per unit.",
+      "sources": {
+        "settings/primary.json": "2abf7a47d1fad13a780d8d215aacfd4c6b4f4411cd817df6742965d73e61edfe",
+        "studies/primary/design.json": "6f28a9a5ad1c3019f5fde34f0258ad03291127cadaf26fc7150c87e19c2fb956",
+        "studies/primary/intervention.json": "2fa5612dd7bb3522bf44f1223b29acebbfa7b0aeb04b5b3688c3781b8285293c",
+        "studies/primary/jax_policy.py": "e3a2ca14ca17ecb4f04b8079b20a5748e9e0c204123ae965faf42a0e1e36fdb2",
+        "studies/primary/model.gnn.md": "651ab15d295d15f1ef8658ad691bdb4c089045337efea348cd335b1b31c4222c",
+        "studies/primary/operators.py": "80686e219c1c95b8414d7eab22dbc0f8b0d63ae423fae275cf2747dbeddbe667",
+        "studies/primary/validation.py": "44d338177ef793a402a459ba2aef7bd9581daf2b94165d472ae91548654500a3"
+      },
+      "theorems": [
+        "Integrated.Supply.primary_exact_fee",
+        "Integrated.Supply.primary_report"
+      ]
+    },
+    "second": {
+      "claim": "At fixed demand, fewer lost requests lower total cost only if the shortage saving net of ordering costs exceeds extra carrying costs and the combined purchase and disposal costs of additional waste, including terminal stock.",
+      "sources": {
+        "settings/second.json": "898ae2a6b04cfa38bd78bcbf1ba41a97741a2238ac407bf5f13aaf3dd48b0ddb",
+        "studies/second/design.json": "630ce2f432ba69cbe27bfb4e27500590ed8b6d2499c7664701f029f4dfe853a6",
+        "studies/second/intervention.json": "54745efba18e97f504f9573f13b45f2302813b2b6c83d696d52d9aff06fcfb5b",
+        "studies/second/jax_policy.py": "84a520f6fe1c3b8436f440536a5d7016a5972d101217a5dd0d031acb6e81c140",
+        "studies/second/model.gnn.md": "0215a55d88c43bbef5d03f3deea97a7135703093987c521f96e1e0421b1707f6",
+        "studies/second/operators.py": "031affb85dcdd74e74d3245bac4fd67444306f3e5a6ed9cb44ac634d989089d2",
+        "studies/second/validation.py": "fe5fc40d446ae3b6c88d7de1f3e18adbd5a413cf929583fc662d95e9ac460cc2"
+      },
+      "theorems": [
+        "Integrated.Supply.second_balance",
+        "Integrated.Supply.second_extra_waste"
+      ]
+    }
+  }
+}

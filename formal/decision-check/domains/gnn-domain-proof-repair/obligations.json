@@ -1,0 +1,40 @@
+{
+  "module": "5cee91ea4e427a6094973087275090c8ac1779b538569bf6bc4580528d35a7d2",
+  "repository": "gnn-domain-proof-repair",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "For an admissible trace extension, the expected reward from the increase in success probability must exceed the charge for added expected work to improve net utility. Paying for a probe that cannot change success strictly reduces utility.",
+      "sources": {
+        "settings/primary.json": "00196cf841ddfd2b95887eb118befda7ec63f586cdf91ae428de880510b0d4b1",
+        "studies/primary/design.json": "f0a6b1873396879397547c062a32557b066595ca351ac85214f86b06bba4d83b",
+        "studies/primary/intervention.json": "b1f435a67ce71eafd11aeaeb0b1cde2d44a43e2621a99be646b36e75d785781f",
+        "studies/primary/jax_policy.py": "a9fa8ca6b16c3c667b0c514d963ba2fc174d3f1130271a56252e635296b6b7ef",
+        "studies/primary/model.gnn.md": "f3e0a167e0dd5f6b0444738b45de5719b790735cb4d6bb5faa7637f5b7bf0eb4",
+        "studies/primary/operators.py": "1cb7706f4ffe7aece809cbbb164cc659f692154fc45998146ad926fb99abd15f",
+        "studies/primary/validation.py": "ed1bf46667e7912a3f5029c4c1651b51b12a4e3c4a653022afbbeddfe84ac0c0"
+      },
+      "theorems": [
+        "Integrated.Repair.primary_uninformative",
+        "Integrated.Repair.primary_work"
+      ]
+    },
+    "second": {
+      "claim": "For nested sets of checked nodes on the same broken graph, widening the check set lowers cost exactly when the penalty avoided on newly covered broken nodes exceeds the price of all additional checks.",
+      "sources": {
+        "settings/second.json": "6a616359a8c71d94329f01ca615315a9b89d09a84e8c1ced5ced84c4e338f283",
+        "studies/second/design.json": "c5b10702699c35e10072850ed13ff4b31300ae747072b62be174eb5d7b9ca67d",
+        "studies/second/intervention.json": "df02ffe056e27839b0efa618e3f0ff723aca70917173a5313e602811c9e7c6cf",
+        "studies/second/jax_policy.py": "08451dab1a3e6f65ab55ce225e5005f643d86895ef6f4c579798356523148bb2",
+        "studies/second/model.gnn.md": "1c064652cc95c87af7e0d8df2c8e95374438bc2769fcdf1da193568ba9522688",
+        "studies/second/operators.py": "4c7b31078d39490e2fa0acca6bc482284d2fd77b88009060d0c1bb76928e356f",
+        "studies/second/validation.py": "a1d76b5d67d1939ae41b3edf077704b511be095a0ddc98746b2989d92570a4ba"
+      },
+      "theorems": [
+        "Integrated.Repair.second_extra_valid",
+        "Integrated.Repair.second_widen"
+      ]
+    }
+  }
+}

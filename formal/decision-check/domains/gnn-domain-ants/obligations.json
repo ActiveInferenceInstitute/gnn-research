@@ -1,0 +1,42 @@
+{
+  "module": "9d9e687c799a40e303a05228387d1d7c26c3780a7a3f519824477f9dc4b4ae18",
+  "repository": "gnn-domain-ants",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "At a single queue update, assigning reserve capacity to a queue removes the smaller of its positive unmet load and the reserve. A switch pays at that tick only if this relief exceeds the relief forgone at the other queue plus the switching charge.",
+      "sources": {
+        "settings/primary.json": "3bbd68eefe528c812d8fe1b5e23773c5f980c05562411d863e17df033110bf34",
+        "studies/primary/design.json": "f8b80e943f0f88dedd9ee7a8af4bf68cc86fbf1734a9a79874ce841183a1a147",
+        "studies/primary/intervention.json": "baf51687ec7165a9e8a49f3c0f45d791717abcb04c4bee8e265c792f7634738f",
+        "studies/primary/jax_policy.py": "3f85c19f5e1f384f6a4e0585ec51a6525aebf296360a7197d9b417bb81122d33",
+        "studies/primary/model.gnn.md": "e35daff050ec696de9079be6b450997771dec38d26ff145450f86f35ca9ca8df",
+        "studies/primary/operators.py": "9bb7a2854bbceabd3aff06174d966ec8cf481e045f35fd6cb6f82a9a8dff3987",
+        "studies/primary/validation.py": "0b1bc4d0c2943990f078707aa5cf18d47cf24e7ee965b67a9f5871a46f39062f"
+      },
+      "theorems": [
+        "Integrated.Ants.primary_reflection",
+        "Integrated.Ants.primary_relief",
+        "Integrated.Ants.primary_saturated",
+        "Integrated.Ants.primary_switch"
+      ]
+    },
+    "second": {
+      "claim": "Moving foragers from the poorer route to the richer one reduces one-interval regret by the number moved times the yield gap. Equal yields make different allocations score identically.",
+      "sources": {
+        "settings/second.json": "64581859ceed5da32a8ed673d6a5facb3b2a939f972b14b9520ed1e976ea7b61",
+        "studies/second/design.json": "2427ef958f2a9d78137e31e14dced1df30435cbd9f620ef31882d847a64336ce",
+        "studies/second/intervention.json": "ff5c6e69c48307c7cb76e9f9d1d27236754a2ca6a95dd327dc3bab17cc368469",
+        "studies/second/jax_policy.py": "e0d88f80f1e48fca3a8e7268b86189a302db7b73fa5bf012955b3ccdc8158eba",
+        "studies/second/model.gnn.md": "1197a75f91b30bf48cde1fa69d620da08ebb376f763656308580a7b85c59e25e",
+        "studies/second/operators.py": "9a4f474b681db52cf17c88b73190bddf9555afbe177decf4b7ebaa75ac7b5704",
+        "studies/second/validation.py": "80559c06c6c6e5fa9ef3874bfe9e7efd1f18b5934d03248b559f99a02bff80fb"
+      },
+      "theorems": [
+        "Integrated.Ants.second_reallocation",
+        "Integrated.Ants.second_yield_tie"
+      ]
+    }
+  }
+}

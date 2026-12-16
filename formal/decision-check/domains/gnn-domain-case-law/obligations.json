@@ -1,0 +1,40 @@
+{
+  "module": "24a3875b33d4e7a79f42a050fd9c824e3e1deecb7e5101e178e88f82574d6c87",
+  "repository": "gnn-domain-case-law",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "Within the remaining read budget, additional eligible reads raise utility exactly when the reward for newly discovered relevant records exceeds the number of added reads. At equality, recall can improve while utility stays fixed.",
+      "sources": {
+        "settings/primary.json": "d3c21455e8d682b52f417ffd1fa1608f0c7755d71bbde5881464e2dd981e57fb",
+        "studies/primary/design.json": "b13dcd12c99afe792e00929e13579f6b9a29ad6e4cfec17f5044c77a3cd8308b",
+        "studies/primary/intervention.json": "93e8ab71b8e2cea2db7e0f321d63d0bfb463053eb7b6024285220baa1aa6c479",
+        "studies/primary/jax_policy.py": "b0cecb8594fbcb424edd12e2f3d504bbf3e1763926ebe208837eee4e8012696e",
+        "studies/primary/model.gnn.md": "fc0e6665f30a259ddaf986de4d7ac831affc00da36561367149636eeb1a3a126",
+        "studies/primary/operators.py": "aabe695f6a18e3d8189c54f88306a122a2dde815295a6cc9a81dbd0f3e0de594",
+        "studies/primary/validation.py": "feeecb3639beeee27b063096eb9e3f22f9dd1d700ca9651262bdec8e549c1837"
+      },
+      "theorems": [
+        "Integrated.Archive.primary_add",
+        "Integrated.Archive.primary_recall_tie"
+      ]
+    },
+    "second": {
+      "claim": "For one visible successor of the active rule with no later change, the latest publication incurs the wrong-rule penalty whenever its effective date is at or beyond the cutoff. An effective but withheld notice can instead make the disclosed chain select the obsolete rule.",
+      "sources": {
+        "settings/second.json": "09749dbc5db2ee5795b7b822f9865a3527d01e41891bab2e956a1cc8b76f2ff1",
+        "studies/second/design.json": "aa0150c0daccfa23ae2886bd47dd04b78760668229fdd39535f9c385b8deecae",
+        "studies/second/intervention.json": "74baf8098b320a1fd0431f52bc434a1e18062c41176d5216b0debd71dd3224c6",
+        "studies/second/jax_policy.py": "e4f86fd6b9b11a4792bcf1e63589f69be9f0e8b928b7fa63c02f6bca9e3b19b3",
+        "studies/second/model.gnn.md": "95cdd183a1b96c54fef82c1f10e848707e033dc3a17c7d87dd8c5e1c20437e8c",
+        "studies/second/operators.py": "4cb2b2f23ee206f94079754112adce191bd22466579429420c1b9f8286e076f8",
+        "studies/second/validation.py": "62d2e2b4983986cc73fe93df3b07463b42b4f5b5dcf707ad0af908ab2b1f022c"
+      },
+      "theorems": [
+        "Integrated.Archive.second_latest",
+        "Integrated.Archive.second_withheld"
+      ]
+    }
+  }
+}

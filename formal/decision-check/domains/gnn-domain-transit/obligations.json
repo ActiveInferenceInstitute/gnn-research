@@ -1,0 +1,41 @@
+{
+  "module": "58ee0056411ab8fee3576078a900466f9245a08cbd38647aec7c69d050535694",
+  "repository": "gnn-domain-transit",
+  "schema": "gnn-lean-decision/v1",
+  "scope": "Conditional theorems about the displayed decision problem. Source bindings and executable examples do not establish full implementation correctness or empirical validity.",
+  "studies": {
+    "primary": {
+      "claim": "With enough seats and no residual queue, a hold that catches a transfer group reduces passenger time exactly when the group’s saved waiting time exceeds the delay imposed on through riders.",
+      "sources": {
+        "settings/primary.json": "ee8ff0f191bba862f526d1794c98e0819efe69d3b3dfad604a891d273a457af8",
+        "studies/primary/design.json": "489c8685c461c964fd624201e61188d4713dc68f9b85b1c6c630217c0bfa5083",
+        "studies/primary/intervention.json": "93e453fbfcb4aa08081d966b29a52024bcaf032806bafac05b291416194f9fb1",
+        "studies/primary/jax_policy.py": "58f95dec04e1b71893dacb469c85bdd825bee17d481bba2f5c6ec8539a8678ff",
+        "studies/primary/model.gnn.md": "756b0b30bbba3be63341df0fb05ab54b12fde13b9291b1bee955e0683a3ca492",
+        "studies/primary/operators.py": "6a8b4a0efe29766d51e924e04f8126cbd72cd84c7fdfae8ef17095ea35279bd7",
+        "studies/primary/validation.py": "999aceeda7b4eb866b2147566a3478958ad8c9c3836901c8d9eb55e729811c66"
+      },
+      "theorems": [
+        "Integrated.Transit.primary_caught_but_worse",
+        "Integrated.Transit.primary_hold"
+      ]
+    },
+    "second": {
+      "claim": "For two adjacent platform intervals with fixed outer endpoints, shifting the middle departure later reduces total local cost only if the platform saving exceeds the onboard holding cost. Even perfect local spacing can increase total cost.",
+      "sources": {
+        "settings/second.json": "d7a66abeb27a3eed3775f423a8121eb861f131d2b032b1110d6f6bc5ea60e46d",
+        "studies/second/design.json": "290c30bd3ea28fa0f9952ee0b2191407fc03af1441aa94b98fb64e87b7afe152",
+        "studies/second/intervention.json": "b3bf88451ce55d64f8f9f7b2cf83f5ac6f404084ab021d9eba66e65100c1e533",
+        "studies/second/jax_policy.py": "f2f66d5569cd4d110f31b63af21968dd6d5d8d1a537c85e14ff180b923e00717",
+        "studies/second/model.gnn.md": "35a6a8ddbd405909294380f92bd78f3b507f0f8754cf99a091317e947d82c7d5",
+        "studies/second/operators.py": "fee3c3c306be86a15bcc40c036718e97af2b42cf0d8267bc4331e1a0598191c4",
+        "studies/second/validation.py": "219082889c461cb3a88abbdfbc55643a7bebfa8a0812369eb31ed2498d2b1658"
+      },
+      "theorems": [
+        "Integrated.Transit.second_clipped",
+        "Integrated.Transit.second_even_but_worse",
+        "Integrated.Transit.second_shift"
+      ]
+    }
+  }
+}

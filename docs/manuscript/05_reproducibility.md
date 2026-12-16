@@ -22,6 +22,12 @@ The paired inference record (`evidence/inference.json`) preserves the arm order,
 
 The validation summary records the study identifiers and content digests of the underlying ledgers. Run the independent benchmark script against the restored sibling repositories to check the signed gains, shifts, tie counts and posterior summaries. The evidence archive includes the source of each validator.
 
+## Public protocol and evidence
+
+Access the [public repository](https://github.com/ActiveInferenceInstitute/gnn-research). The paper uses simulated observations. The original controls, independent validation and prospective replication have different draw records and must be analyzed separately. Results include ties and adverse comparisons. The DOI on the cover is reserved.
+
+The registration index links the twenty protocols to their public commits. Use the independent public checker in the benchmark repository to recompute the summaries from the domain ledgers. Keep recovery differences in their original units and use the common seed order when computing uncertainty.
+
 ## AI assistance and review status
 
 Daniel Ari Friedman is the proposed author. OpenAI Codex and Sol agents assisted with implementation, testing, analysis, figures and drafting. This working manuscript awaits author and subject-matter review. Its reserved identifier refers to an unpublished draft.
