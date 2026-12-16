@@ -1,0 +1,395 @@
+{
+  "files": {
+    "README.md": "15a93a70adf75aedc117284fcfcb313f8cd433f2d15ab0951c9d381b3a1c2f33",
+    "REVIEW.md": "36f73a47d685d9825e2472de85599be9c60f7748d3be05a9ac21a47c7269411e",
+    "RecoveryMargins.lean": "c5fb6a207162f49ba509187b5a765f12eb28d3049a42dd28ccd1fc30dea22434",
+    "StudyMargins.lean": "d6b7d7b35229d2ea4bcf3863a72545fe82f734856415651258f8f548c6643c28",
+    "baseline.json": "632ca099e78cc2f4692bd8a484867aa04702e05aed55c663117fa83166bb096f",
+    "cells.json": "090b2d873ad95b189900b6fb1d7ca9d00dc6e86ad9073b3bb600c188e8e5ccb7",
+    "check.py": "84ee0aaf063e986509005cf944fe83cdf1d926c537936fa4ae505e87345ed24f",
+    "interpretations.json": "29fed7003fa83656c139d05107dc7bc86153af7126ae0a7894763a2139f4cc74",
+    "sensitivity.py": "489138e097260f35645e00a42d04f6cdf2356ae1104b37767d6f9e64317d63ab",
+    "test_sensitivity.py": "6d6336b4581216583dbb27e35a3b3f0fb5e7d6ebda304dbba0843d1fa52d6c4b",
+    "upstream/lean/FepSketches/decision_risk.lean": "0e7d1b306be7328b90245cabf0ce273b7a4208128ac81a61d1146b9ee3841530",
+    "upstream/lean/FepSketches/finite_information.lean": "91bbd43b29d34f3db4a8e979a41a8a6f17ba39af75e58f1b3ac4c90c699207ec",
+    "upstream/lean/FepSketches/finite_probability.lean": "5e56d40d623ac93653c89f0fa9e2502ecd7207f0dfc06a4afe97ed999eea45b2",
+    "upstream/lean/FepSketches/markov_blanket.lean": "6e214ee37ba6525d1ca5b44130ceaf4b410e03a0bb18d9b3070c4f8b90280011",
+    "upstream/lean/FepSketches/native_blanket.lean": "75390e5966d433782ef1e6dd150a7079bcefac7208f0c0003dcc172a2ecc8860",
+    "upstream/lean/lake-manifest.json": "a8a5970d08416e6bfc416c01498a751249b1bbc2facee3346c09a75be243d59a",
+    "upstream/lean/lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "upstream/specs/mathematical-foundations/BinaryObservation.lean": "43087d35a45131f1de5299b1d3fed6e75d15202e15a90ea1a5737d6c7a46c6bd",
+    "upstream/specs/mathematical-foundations/JointRiskMargins.lean": "a0426e17c33951db37e52226219f11e23a62d18eb7b1cffe5d835b0216853386"
+  },
+  "proof": {
+    "declarations": {
+      "FEP.JointRiskMargins.value_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.adverse": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.all_prices": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.cap_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.corner": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.deletion_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.opposed_perturb": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.paid_stability": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.report_stability": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.robust_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RecoveryMargins.tradeoff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.ants_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.ants_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.ants_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.ants_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.ants_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.ants_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.astronomy_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.astronomy_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.astronomy_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.astronomy_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.astronomy_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.astronomy_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.bees_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.bees_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.bees_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.bees_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.bees_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.bees_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.case_law_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.case_law_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.case_law_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.case_law_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.case_law_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.case_law_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.causal_discovery_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.causal_discovery_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.causal_discovery_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.causal_discovery_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.causal_discovery_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.causal_discovery_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.music_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.music_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.music_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.music_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.music_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.music_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.proof_repair_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.proof_repair_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.proof_repair_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.proof_repair_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.proof_repair_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.proof_repair_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.replication_design_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.replication_design_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.replication_design_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.replication_design_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.replication_design_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.replication_design_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.supply_chains_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.supply_chains_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.supply_chains_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.supply_chains_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.supply_chains_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.supply_chains_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.transit_primary_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.transit_primary_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.transit_primary_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.transit_second_mechanism": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.transit_second_restored": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "StudyMargins.transit_second_stress": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "fep": "be32b8e6daf0eeed1972381a26e863d8ae6eb629",
+    "packages": {
+      "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+      "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+      "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+      "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+      "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+      "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+      "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+      "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+      "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+    },
+    "toolchain": "leanprover/lean4:v4.37.0"
+  }
+}
