@@ -1,0 +1,42 @@
+{
+  "source_sha256": "703dcf76451a48c4f1544e19e0b07c24c8356d19b4ed72d2e834c2b1a9ea1f7c",
+  "formal_blocks": {
+    "def:eligible": "Definition 1",
+    "prop:history-collision": "Proposition 1",
+    "def:report-age": "Definition 2",
+    "prop:receipt-replay": "Proposition 2",
+    "prop:receipt-independence": "Proposition 3",
+    "ex:end-of-day-replay": "Example 1"
+  },
+  "extension_sha256": "a1a206a493f8584f3224f35917f8df45aeefb0aa02d49f1d40831c7183047bbd",
+  "generative_sha256": "16f1da18edcf372854af1b8270d59236036f10a75f365e786e69e56a779d8017",
+  "domain_check_sha256": "5b9c7082ff930ac529af0089801ad19a2d9f0f749c922872992c13e656acd82e",
+  "domain_proof_sha256": "8cfe6c8c9a0bea3c8fe1baf6a898181022b88b5ff8dde7371ef2498b08a2a22b",
+  "market_sha256": null,
+  "integration_sha256": "ae7cfaa01e350e8ca408ece6cbf370cee2577e90b6405598a5079860e2fafeaf",
+  "offline_sha256": "910062b308f95fb7f926b2c2eeb7736535845287116066a71d6fb359abbef229",
+  "figures": 8,
+  "mathml": 82,
+  "numbered_equations": {
+    "ancestry": "1",
+    "collision": "2",
+    "m72809c283e40": "3",
+    "m46c63e61c40c": "4",
+    "mfcc0985ee717": "5",
+    "receipt-temporal-gate": "6",
+    "m5e24285ad9e2": "7",
+    "m4cbc4d17361a": "8",
+    "md71fe039209f": "9",
+    "pairedrestore": "10"
+  },
+  "contact": "daniel@activeinference.institute",
+  "doi_status": "10.5281/zenodo.25247794 (reserved)",
+  "reserved_doi": "10.5281/zenodo.25247794",
+  "model_study_sha256": "1bbf224c68bc9004867ed281391da987c6d134c7aad039b0aee3301561d9b69e",
+  "acquisition_sha256": null,
+  "internal_links": 63,
+  "commit": "5e2098042286ce5fae0232e6992fad9b407991c2",
+  "pdf_sha256": "d552e8fb69ba4dbe99354ea2a74f7cb178d2386917c9853131547dee07ffe14a",
+  "pilot_sha256": "203e196a98b312e33966f72ccbbca081bfd0439f4f10ab8c30271e2d6eef1814",
+  "robustness_sha256": "8943d95a22e2702ce73a08efc893b7319e19aa3d36ee5f533a38137624046ed3"
+}
