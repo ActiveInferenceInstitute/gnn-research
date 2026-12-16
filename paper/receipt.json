@@ -1,5 +1,5 @@
 {
-  "source_sha256": "703dcf76451a48c4f1544e19e0b07c24c8356d19b4ed72d2e834c2b1a9ea1f7c",
+  "source_sha256": "348b26c9bbbbdca3915c24c539c333d17cd5f56b4275b9588d8a58d46801104c",
   "formal_blocks": {
     "def:eligible": "Definition 1",
     "prop:history-collision": "Proposition 1",
@@ -14,9 +14,9 @@
   "domain_proof_sha256": "8cfe6c8c9a0bea3c8fe1baf6a898181022b88b5ff8dde7371ef2498b08a2a22b",
   "market_sha256": null,
   "integration_sha256": "ae7cfaa01e350e8ca408ece6cbf370cee2577e90b6405598a5079860e2fafeaf",
-  "offline_sha256": "910062b308f95fb7f926b2c2eeb7736535845287116066a71d6fb359abbef229",
+  "offline_sha256": "62337d306234efc866f0be665c858ed981273d1561cacf9192341b5471f88938",
   "figures": 8,
-  "mathml": 82,
+  "mathml": 99,
   "numbered_equations": {
     "ancestry": "1",
     "collision": "2",
@@ -27,16 +27,19 @@
     "m5e24285ad9e2": "7",
     "m4cbc4d17361a": "8",
     "md71fe039209f": "9",
-    "pairedrestore": "10"
+    "pairedrestore": "10",
+    "twofactors": "11",
+    "recoverysign": "12",
+    "omitpairs": "13"
   },
   "contact": "daniel@activeinference.institute",
-  "doi_status": "10.5281/zenodo.25247794 (reserved)",
-  "reserved_doi": "10.5281/zenodo.25247794",
+  "doi_status": "10.5281/zenodo.25247794",
+  "manuscript_doi": "10.5281/zenodo.25247794",
   "model_study_sha256": "1bbf224c68bc9004867ed281391da987c6d134c7aad039b0aee3301561d9b69e",
   "acquisition_sha256": null,
-  "internal_links": 63,
-  "commit": "5e2098042286ce5fae0232e6992fad9b407991c2",
-  "pdf_sha256": "d552e8fb69ba4dbe99354ea2a74f7cb178d2386917c9853131547dee07ffe14a",
+  "internal_links": 73,
+  "commit": "7db80c784403010533ef9c16d524738233f18597",
+  "pdf_sha256": "bc8c4245d51b24c1f331a2d90d6c27d42731fc3535caeec0362bb7e5eee5f63b",
   "pilot_sha256": "203e196a98b312e33966f72ccbbca081bfd0439f4f10ab8c30271e2d6eef1814",
   "robustness_sha256": "8943d95a22e2702ce73a08efc893b7319e19aa3d36ee5f533a38137624046ed3"
 }
