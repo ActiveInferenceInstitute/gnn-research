@@ -67,7 +67,7 @@ def payload(root):
         if path.suffix not in {".bundle", ".pdf", ".png"}:
             require(all(t not in path.read_bytes() for t in
                         (b"-----BEGIN " + b"PRIVATE KEY-----", b"/Users/",
-                         b"/Volumes/"+b"GitVault/",b"-----BEGIN OPENSSH "+b"PRIVATE KEY-----")),name)
+                         b"/Volumes/", b"-----BEGIN OPENSSH "+b"PRIVATE KEY-----")),name)
         files[name] = sha(path)
     return files
 
