@@ -6,7 +6,7 @@
       "caption": "Four receipts passed structure checks and zero had checkout evidence.",
       "label": "fig:panel1",
       "metadata": {
-        "alt_text": "receipts. Absent 3, Invalid 3, Unverified 4, Verified 0."
+        "alt_text": "receipts in the mixed fixture inventory, out of 10: Absent 3, Invalid 3, Unverified 4, Verified 0. 4 structurally valid but unverified and 0 externally verified; fixture audit disallows promotion."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -15,7 +15,7 @@
       "caption": "The structural validator accepted all ten intact fixtures in two families.",
       "label": "fig:panel2",
       "metadata": {
-        "alt_text": "receipts. Information value 3, Bayesian filter 7."
+        "alt_text": "Intact reference shapes accepted by structural validation, out of 10: Information value 3, Bayesian filter 7."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -24,7 +24,7 @@
       "caption": "Each decoding, identity or metric defect produced an invalid row.",
       "label": "fig:panel3",
       "metadata": {
-        "alt_text": "mutations. JSON decoding 3, Envelope identity 4, Metric fields 4."
+        "alt_text": "Single-input mutations producing invalid rows, out of 11: JSON decoding 3, Envelope identity 4, Metric fields 4. Every targeted mutation was rejected."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -33,7 +33,7 @@
       "caption": "The audit rejected a link to identical bytes outside the directory.",
       "label": "fig:panel4",
       "metadata": {
-        "alt_text": "receipts. Regular file 1, Inside link 1, Outside link 0."
+        "alt_text": "Receipts accepted as structurally valid by file location, out of 3: Regular file 1, Inside link 1, Outside link 0; the outside link was rejected despite identical bytes and accepted receipts remain unverified."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -42,7 +42,7 @@
       "caption": "Layer-level defects affect the selected case while duplicate identity and stale report pins invalidate the whole constructed report.",
       "label": "fig:panel5",
       "metadata": {
-        "alt_text": "verified fixture rows. Intact 10, Expectation drift 9, At tolerance 10, Above tolerance 9, Duplicate case 0, Stale report pin 0."
+        "alt_text": "Verified fixture rows out of 10 by constructed report condition: Intact 10, Expectation drift 9, At tolerance 10, Above tolerance 9, Duplicate case 0, Stale report pin 0; deterministic constructed join under assumed pins."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -51,7 +51,7 @@
       "caption": "Correctly pinned reports first pass on the audit day. With all other evidence held fixed, reports still pass at 365 days.",
       "label": "fig:panel6",
       "metadata": {
-        "alt_text": "verified fixture rows. -1 d 0, 0 d 10, 1 d 10, 30 d 10, 31 d 10, 365 d 10."
+        "alt_text": "Verified fixture rows out of 10 by report age in UTC days: -1 d 0, 0 d 10, 1 d 10, 30 d 10, 31 d 10, 365 d 10. Matching pins verify all 10 rows from age 0 through 365 days at both 00:00:00 and 23:59:59 UTC, fail at age −1, mismatched pins verify 0 rows in all 12 runs, and a 30-day cap withholds ages 31 and 365 days."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -60,7 +60,34 @@
       "caption": "Mean incorrect decisions per audit across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
       "label": "fig:panel7",
       "metadata": {
-        "alt_text": "incorrect decisions per audit. pinned 0.64062, ancestry 0.50781, agreement 0.70312."
+        "alt_text": "Mean incorrect decisions per audit across 128 held-out worlds, with ±1 standard error: pinned 0.64062 (82 of 128, SE 0.04258); ancestry 0.50781 (65 of 128, SE 0.04436); agreement 0.70312 (90 of 128, SE 0.04054). Paired ancestry-minus-pinned difference −0.13281 errors per audit (SE 0.030114; 17 favourable, 111 tied, 0 adverse worlds)."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "design.png",
+      "caption": "Design and evidence flow for the provenance-gate simulation and the prospective paired replication.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Two-panel design and evidence-flow schematic. Left: provenance-gate simulation over 64 development and 128 held-out worlds with producer accuracy 0.86, recheck accuracy 0.93 and dependence probability 0.6; held-out errors are agreement 90 of 128, pinned 82 of 128 and ancestry 65 of 128, with all 65 ancestry errors concealed and paired ancestry-minus-pinned difference −0.13281 errors per audit (SE 0.030114). Right: prospective paired design with 20 studies across 10 domains, 512 matched labels per study across mechanism, stress and restoration, 20,480 primary pairs across 40 settings, 7,918 tied scores, 2,340 changed tied-score pairs, 6 all-tie settings and 4 sign reversals; exploratory grid has 180 cells and 92,160 paired evaluations."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "ties.png",
+      "caption": "Score ties and changed recorded outputs across the twenty prospective studies and three phases. Each cell counts pairs out of 512 matched labels; changed ties count tied-score pairs whose full recorded outputs differed.",
+      "label": "fig:ties",
+      "metadata": {
+        "alt_text": "Two-block heatmap for 20 paired studies across mechanism, stress and restored phases, each cell out of 512 paired labels. The left block shows tied scores and the right block shows tied-score pairs whose complete recorded outputs differed. Across mechanism and stress, 7,918 of 20,480 primary pairs tied and 2,340 tied-score pairs changed outputs; 6 of 40 settings produced ties throughout and 4 of 40 reversed sign under restoration."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "margins.png",
+      "caption": "Smallest targeted omission that erases a strict score lead across the twenty paired comparisons and three phases. Each cell is one study with 512 paired labels; 0 marks an initial tie, an orange dot marks a tied-zero cell (0 of 512 pairs differ), and 'all' marks a comparison in which every pair favours the same arm.",
+      "label": "fig:margins",
+      "metadata": {
+        "alt_text": "Heatmap of the smallest targeted omission that erases a strict score lead across 20 paired comparisons and three phases (60 cells, 512 paired labels each); each tied-zero cell (0 of 512 pairs differ) is marked with an orange dot. Across all phases 47 cells are erasable, 10 are tied at 0 and 3 are marked all; under stress 4 cells tie and 1 is marked all, with a largest deletion prefix of 494 of 512 pairs."
       },
       "generated_by": "scripts/illustrate.py"
     }
