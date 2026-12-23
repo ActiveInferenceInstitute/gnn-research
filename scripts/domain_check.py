@@ -24,7 +24,9 @@ def build():
     recipient = envelopes[0]["repository"] + ".json"
     baseline = envelopes[0]["metrics"][METRIC]
     rows = []
-    with TemporaryDirectory(dir=ROOT / "evidence") as directory:
+    # The system temp dir keeps the tracked evidence/ tree untouched when the
+    # gate runs this probe (tests/test_domain_check.py calls build()).
+    with TemporaryDirectory() as directory:
         root = Path(directory)
         path = root / "benchmark.json"
         for envelope in envelopes[1:]:
