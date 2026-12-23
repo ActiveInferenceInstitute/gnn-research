@@ -4,12 +4,13 @@ The hub keeps the assignment registry and the numerical interface for ten GNN co
 
 ## Offline audit
 
-Run from the repository root with Python 3.14 or 3.15.
+Run from the repository root with Python 3.14 or 3.15; `run.sh` refuses older
+interpreters and `pyproject.toml` declares `requires-python = ">=3.14"`.
 
 ```sh
 PYTHON=python3.14 sh run.sh
 PYTHON=python3.15 sh run.sh
-python3.14 scripts/paper_data.py
+python3.15 scripts/paper_data.py
 ```
 
 The gate validates the twelve assignments (H, B and 01–10) and the exact ordered deferred set 11–30. It tests malformed inputs, receipt state transitions and the combination of B evidence with local envelopes without importing or running domain code. The hub uses canonical repository slugs from the registry as filenames. Path resolution rejects inputs whose links escape the selected directory. The decoder rejects duplicate keys at all depths, even where text decoders might otherwise overwrite the earlier value.
