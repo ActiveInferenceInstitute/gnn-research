@@ -2,7 +2,7 @@ import unittest
 from copy import deepcopy
 
 from contract import load_json, verify_reference, verify_registry
-from dispatch import DEFERRED, PLAN
+from dispatch import FUTURE_STUDIES, PLAN
 
 
 class ContractTests(unittest.TestCase):
@@ -10,7 +10,7 @@ class ContractTests(unittest.TestCase):
         plan = deepcopy(PLAN)
         plan[-1]["id"] = "09"
         with self.assertRaisesRegex(ValueError, "Duplicate id"):
-            verify_registry(plan, DEFERRED)
+            verify_registry(plan, FUTURE_STUDIES)
 
     def test_shared_scope_and_owner_are_canonical(self):
         for field, value in (
@@ -21,15 +21,15 @@ class ContractTests(unittest.TestCase):
                 plan = deepcopy(PLAN)
                 plan[0][field] = value
                 with self.assertRaises(ValueError):
-                    verify_registry(plan, DEFERRED)
+                    verify_registry(plan, FUTURE_STUDIES)
 
-    def test_deferred_assignment_cannot_enter_launch(self):
+    def test_future_study_assignment_cannot_enter_launch(self):
         plan = deepcopy(PLAN)
         plan[-1]["id"] = "11"
         with self.assertRaisesRegex(ValueError, "assignment set"):
-            verify_registry(plan, DEFERRED)
-        with self.assertRaisesRegex(ValueError, "Deferred set"):
-            verify_registry(PLAN, DEFERRED[:-1])
+            verify_registry(plan, FUTURE_STUDIES)
+        with self.assertRaisesRegex(ValueError, "Future-study set"):
+            verify_registry(PLAN, FUTURE_STUDIES[:-1])
 
     def test_registry_rejects_traversal(self):
         for field, value in (("repo", "../gnn-precedent"), ("branch", "codex/../10-precedent")):
@@ -37,7 +37,7 @@ class ContractTests(unittest.TestCase):
                 plan = deepcopy(PLAN)
                 plan[-1][field] = value
                 with self.assertRaises(ValueError):
-                    verify_registry(plan, DEFERRED)
+                    verify_registry(plan, FUTURE_STUDIES)
 
     def test_duplicate_json_keys_at_any_level(self):
         with self.assertRaisesRegex(ValueError, "Duplicate JSON key"):

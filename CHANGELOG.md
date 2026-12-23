@@ -1,6 +1,6 @@
-# 2026.12.23 · Upgraded manuscript and published release
+# 2026.12.23.1 · Upgraded manuscript and published release
 
-Publishes the upgraded manuscript, formalisms, figures and graphical abstract as the 2026.12.23 preprint with version DOI 10.5281/zenodo.25579761 (concept DOI 10.5281/zenodo.25247793). The GitHub source release is v2026.12.23 and the Zenodo record is 25579761. The prior 2026.12.16 release and its DOI 10.5281/zenodo.25247794 remain available at tag v2026.12.16.
+Publishes the upgraded manuscript, formalisms, figures and graphical abstract as the 2026.12.23.1 preprint with version DOI 10.5281/zenodo.25579761 (concept DOI 10.5281/zenodo.25247793). The GitHub source release is v2026.12.23.1 and the Zenodo record is 25579761. The prior 2026.12.16 release and its DOI 10.5281/zenodo.25247794 remain available at tag v2026.12.16. This release also applies a repository-wide terminology cleanup and re-renders the manuscript.
 
 # 2026.12.16 · Public preprint
 

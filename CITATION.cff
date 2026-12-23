@@ -5,7 +5,7 @@ type: software
 authors:
 - name: Active Inference Institute
 license: Apache-2.0
-version: 2026.12.23
+version: 2026.12.23.1
 abstract: When do two simulations agree for the wrong reason? We separated the production of observations, the rules for acting on them and the scoring of outcomes in twenty paired synthetic studies across ten domains. After preserving the earlier simulations and their validation sample, we registered a replication using 512 fresh labels per study. Each label defined a mechanism setting, a stress setting and a diagnostic that restored one parameter under stress. Six of the forty mechanism and stress settings produced only ties. Of 7,918 equal scores, 2,340 concealed differences in the recorded outputs. Changing one stress parameter reversed the sign of the estimated advantage in four studies. These results identify where to check information access, decision thresholds and scoring separately. An independent implementation can reproduce the arithmetic while sharing an error in what the decision maker was allowed to observe.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-research
 date-released: '2026-12-23'
@@ -19,5 +19,5 @@ preferred-citation:
     orcid: https://orcid.org/0000-0001-6232-9096
   doi: 10.5281/zenodo.25579761
   year: 2026
-  version: 2026.12.23
+  version: 2026.12.23.1
   url: https://doi.org/10.5281/zenodo.25579761
