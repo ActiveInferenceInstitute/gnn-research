@@ -5,3 +5,5 @@ The first public commit is a reviewed source snapshot. The preceding development
 Run `PYTHON=python3.15 sh run.sh check` from the repository root. [Manuscript build instructions](manuscript/README.md) describe the additional rendering dependencies. The preprint is identified by [DOI 10.5281/zenodo.25579761](https://doi.org/10.5281/zenodo.25579761). The 2026.12.23.1 source release is [v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.23.1) and the archived source is [Zenodo record 25579761](https://zenodo.org/records/25579761); the concept DOI is [10.5281/zenodo.25247793](https://doi.org/10.5281/zenodo.25247793). For the current title and contact see [the manuscript configuration](manuscript/config.yaml).
 
 All results concern controlled simulations. State the study, parameter setting, direction of improvement, observation timing and sample with every estimate.
+
+The alphaXiv AI Track discussion page is https://www.alphaxiv.org/abs/2612.reproducible-experiment-independent-evidence.
