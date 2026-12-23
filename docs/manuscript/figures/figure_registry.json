@@ -84,10 +84,10 @@
     },
     {
       "filename": "margins.png",
-      "caption": "Smallest targeted omission that erases a strict score lead across the twenty paired comparisons and three phases. Each cell is one study with 512 paired labels; 0 marks an initial tie and 'all' marks a comparison in which every pair favours the same arm.",
+      "caption": "Smallest targeted omission that erases a strict score lead across the twenty paired comparisons and three phases. Each cell is one study with 512 paired labels; 0 marks an initial tie, an orange dot marks a tied-zero cell (0 of 512 pairs differ), and 'all' marks a comparison in which every pair favours the same arm.",
       "label": "fig:margins",
       "metadata": {
-        "alt_text": "Heatmap of the smallest targeted omission that erases a strict score lead across 20 paired comparisons and three phases (60 cells, 512 paired labels each). Across all phases 47 cells are erasable, 10 are tied at 0 and 3 are marked all; under stress 4 cells tie and 1 is marked all, with a largest deletion prefix of 494 of 512 pairs."
+        "alt_text": "Heatmap of the smallest targeted omission that erases a strict score lead across 20 paired comparisons and three phases (60 cells, 512 paired labels each); each tied-zero cell (0 of 512 pairs differ) is marked with an orange dot. Across all phases 47 cells are erasable, 10 are tied at 0 and 3 are marked all; under stress 4 cells tie and 1 is marked all, with a largest deletion prefix of 494 of 512 pairs."
       },
       "generated_by": "scripts/illustrate.py"
     }

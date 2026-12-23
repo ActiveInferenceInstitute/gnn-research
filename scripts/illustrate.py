@@ -372,19 +372,24 @@ def plate_four(data):
     b.text(76, 184, f"{unit.capitalize()} accepted as structurally valid by file location  ·  n = {total}  ·  containment required", 23, TEAL, width=1600)
     b.rect(430, 310, 690, 650, face=PALE_TEAL, edge=TEAL, lw=4, radius=26)
     b.text(460, 330, "SELECTED RECEIPT DIRECTORY", 17, TEAL, bold=True, mono=True)
+    accepted_pill = "unverified · accepted"
+    accepted_pill_w = b.measure(accepted_pill, 16, bold=True) + 40
+    accepted_pill_cx = 510 + accepted_pill_w / 2
+    rejected_pill = "invalid · rejected"
+    rejected_pill_w = b.measure(rejected_pill, 16, bold=True) + 40
     # regular file card
     b.rect(480, 400, 590, 180, face=WHITE, edge=RULE, lw=2, radius=18)
     b.text(510, 416, "Regular file", 26, INK, bold=True)
     b.text(510, 456, "receipt json inside the selected folder", 16, MUTED, width=420, max_lines=2)
-    b.rect(510, 516, 190, 44, face=TEAL, edge=TEAL, lw=1, radius=8)
-    b.text(605, 527, "unverified · accepted", 16, WHITE, bold=True, ha="center")
+    b.rect(510, 516, accepted_pill_w, 44, face=TEAL, edge=TEAL, lw=1, radius=8)
+    b.text(accepted_pill_cx, 527, accepted_pill, 16, WHITE, bold=True, ha="center")
     b.text(1038, 408, f"{values[0]} / {total}", 30, TEAL, bold=True, mono=True, ha="right")
     # inside link
     b.rect(480, 620, 590, 180, face=WHITE, edge=RULE, lw=2, radius=18)
     b.text(510, 636, "Inside link", 26, INK, bold=True)
     b.text(510, 676, "link resolves to a copy inside the same folder", 16, MUTED, width=420, max_lines=2)
-    b.rect(510, 736, 260, 44, face=TEAL, edge=TEAL, lw=1, radius=8)
-    b.text(640, 747, "unverified · accepted", 16, WHITE, bold=True, ha="center")
+    b.rect(510, 736, accepted_pill_w, 44, face=TEAL, edge=TEAL, lw=1, radius=8)
+    b.text(accepted_pill_cx, 747, accepted_pill, 16, WHITE, bold=True, ha="center")
     b.text(1038, 628, f"{values[1]} / {total}", 30, TEAL, bold=True, mono=True, ha="right")
     # external destination
     b.rect(1240, 430, 500, 420, face=PALE_ORANGE, edge=ORANGE, lw=4, radius=26)
@@ -392,8 +397,8 @@ def plate_four(data):
     b.rect(1290, 510, 400, 220, face=WHITE, edge="#E8B9A7", lw=2, radius=18)
     b.text(1320, 534, "Outside link", 26, INK, bold=True)
     b.text(1320, 580, "destination holds identical bytes", 18, MUTED, width=330, max_lines=2)
-    b.rect(1320, 660, 260, 44, face=ORANGE, edge=ORANGE, lw=1, radius=8)
-    b.text(1450, 671, "invalid · rejected", 16, WHITE, bold=True, ha="center")
+    b.rect(1320, 660, rejected_pill_w, 44, face=ORANGE, edge=ORANGE, lw=1, radius=8)
+    b.text(1320 + rejected_pill_w / 2, 671, rejected_pill, 16, WHITE, bold=True, ha="center")
     b.text(1490, 752, f"{values[2]} / {total}", 38, ORANGE, bold=True, mono=True, ha="center")
     b.text(1240, 350, "Reader resolves links before reading bytes.", 19, MUTED, width=480, max_lines=2)
     b.arrow(1190, 700, 1260, 700, color=ORANGE, lw=4, ls="--", scale=22)
@@ -692,6 +697,8 @@ def figure_margins(data):
         b.rect(lx + k * 12, ly, 12, 22, face=blend("#F1F8F6", "#00524D", 0.12 + 0.78 * k / 23), edge=WHITE, lw=0)
     b.text(lx, ly + 30, "0", 15, MUTED, mono=True)
     b.text(lx + 288, ly + 30, str(n), 15, MUTED, mono=True, ha="right")
+    b.circle(lx + 420, ly + 11, 5, face=ORANGE, edge=INK, lw=1)
+    b.text(lx + 436, ly - 1, f"orange dot = tied-zero cell (0 of {n} pairs differ)", 15, MUTED)
     sx, sy, sw, sh = 1290, 255, 446, 760
     b.rect(sx, sy, sw, sh, face=PALE_TEAL, edge=TEAL_LIGHT, lw=2, radius=22)
     b.text(sx + 28, sy + 28, "ACROSS ALL 60 CELLS", 16, TEAL, bold=True, mono=True)
@@ -999,7 +1006,7 @@ def alt_new(data):
             f"Two-panel design and evidence-flow schematic. Left: provenance-gate simulation over {gen['phases']['development']['n']} development and {n} held-out worlds with producer accuracy {fmt(gen['spec']['parameters']['correct_probability'], 3)}, recheck accuracy {fmt(gen['spec']['parameters']['unbiased_recheck'], 3)} and dependence probability {fmt(gen['spec']['parameters']['common_probability'], 3)}; held-out errors are agreement {errors['agreement']} of {n}, pinned {errors['pinned']} of {n} and ancestry {errors['ancestry']} of {n}, with all {concealed} ancestry errors concealed and paired ancestry-minus-pinned difference {fmt(contrast['mean'], 5)} errors per audit (SE {fmt(contrast['se'], 5)}). Right: prospective paired design with {len(public['studies'])} studies across {len(domains)} domains, {n_labels} matched labels per study across mechanism, stress and restoration, {public['pairs']:,} primary pairs across {public['settings']} settings, {public['ties']:,} tied scores, {public['changed_ties']:,} changed tied-score pairs, {public['all_tie_settings']} all-tie settings and {public['reversals']} sign reversals; exploratory grid has {exploratory_cells} cells and {exploratory_evals:,} paired evaluations."
         ),
         "margins.png": (
-            f"Heatmap of the smallest targeted omission that erases a strict score lead across 20 paired comparisons and three phases (60 cells, {n_labels} paired labels each). Across all phases {status_counts['erasable']} cells are erasable, {status_counts['tied']} are tied at 0 and {status_counts['uniform']} are marked all; under stress {sum(c == 0 for c in stress_values)} cells tie and {sum(c is None for c in stress_values)} is marked all, with a largest deletion prefix of {max(c for c in stress_values if c is not None)} of {n_labels} pairs."
+            f"Heatmap of the smallest targeted omission that erases a strict score lead across 20 paired comparisons and three phases (60 cells, {n_labels} paired labels each); each tied-zero cell (0 of {n_labels} pairs differ) is marked with an orange dot. Across all phases {status_counts['erasable']} cells are erasable, {status_counts['tied']} are tied at 0 and {status_counts['uniform']} are marked all; under stress {sum(c == 0 for c in stress_values)} cells tie and {sum(c is None for c in stress_values)} is marked all, with a largest deletion prefix of {max(c for c in stress_values if c is not None)} of {n_labels} pairs."
         ),
         "ties.png": (
             f"Two-block heatmap for 20 paired studies across mechanism, stress and restored phases, each cell out of {n_labels} paired labels. The left block shows tied scores and the right block shows tied-score pairs whose complete recorded outputs differed. Across mechanism and stress, {public['ties']:,} of {public['pairs']:,} primary pairs tied and {public['changed_ties']:,} tied-score pairs changed outputs; {public['all_tie_settings']} of {public['settings']} settings produced ties throughout and {public['reversals']} of {public['settings']} reversed sign under restoration."
@@ -1087,7 +1094,7 @@ def main():
         replace_chapter_line(PAPER / chapter, filename, chapter_image_line(filename, label, caption, alt))
     new_captions = {
         "design.png": "Design and evidence flow for the provenance-gate simulation and the prospective paired replication.",
-        "margins.png": "Smallest targeted omission that erases a strict score lead across the twenty paired comparisons and three phases. Each cell is one study with 512 paired labels; 0 marks an initial tie and 'all' marks a comparison in which every pair favours the same arm.",
+        "margins.png": "Smallest targeted omission that erases a strict score lead across the twenty paired comparisons and three phases. Each cell is one study with 512 paired labels; 0 marks an initial tie, an orange dot marks a tied-zero cell (0 of 512 pairs differ), and 'all' marks a comparison in which every pair favours the same arm.",
         "ties.png": "Score ties and changed recorded outputs across the twenty prospective studies and three phases. Each cell counts pairs out of 512 matched labels; changed ties count tied-score pairs whose full recorded outputs differed.",
     }
     new_specs = [
