@@ -1,5 +1,5 @@
 {
-  "source_sha256": "cb4518588da279d74a3a6687602dee178b640d85301e9499d09b2e969939aab0",
+  "source_sha256": "d8a9d16c141f6affd2780f8fead44c5e3f5599b690b002a89a290f0bf66220f6",
   "formal_blocks": {
     "def:eligible": "Definition 1",
     "def:gate-errors": "Definition 2",
@@ -17,7 +17,7 @@
   "domain_proof_sha256": "8cfe6c8c9a0bea3c8fe1baf6a898181022b88b5ff8dde7371ef2498b08a2a22b",
   "market_sha256": null,
   "integration_sha256": "ae7cfaa01e350e8ca408ece6cbf370cee2577e90b6405598a5079860e2fafeaf",
-  "offline_sha256": "7a37b8fa05293591f430db872af1530c2b041af4f8f34988cbd86626e5026b8a",
+  "offline_sha256": "c3c94135b7765866ae16b98ea1eee18ed7cb6d931e2b4fc1cec29f795310bda1",
   "figures": 11,
   "pages": 33,
   "mathml": 118,
@@ -42,8 +42,8 @@
   "model_study_sha256": "1bbf224c68bc9004867ed281391da987c6d134c7aad039b0aee3301561d9b69e",
   "acquisition_sha256": null,
   "internal_links": 111,
-  "commit": "12269b973e6d5389f8375de148e8b3001eda1505",
-  "pdf_sha256": "ffdb2bbabe2206fe24645556b45822f131e83082939b22d0c6b6ec4f15963e51",
+  "commit": "8018189f45f7251511dc1d2033fc15f7f34cc457",
+  "pdf_sha256": "20a98209857ec556dd81df0cebb4ad9b0905d60ac4a89b28078500d3f7c12c36",
   "pilot_sha256": "203e196a98b312e33966f72ccbbca081bfd0439f4f10ab8c30271e2d6eef1814",
   "robustness_sha256": "8943d95a22e2702ce73a08efc893b7319e19aa3d36ee5f533a38137624046ed3"
 }
