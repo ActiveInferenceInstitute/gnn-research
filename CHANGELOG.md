@@ -1,3 +1,7 @@
+# 2026.12.23 · Upgraded manuscript and published release
+
+Publishes the upgraded manuscript, formalisms, figures and graphical abstract as the 2026.12.23 preprint with version DOI 10.5281/zenodo.25579761 (concept DOI 10.5281/zenodo.25247793). The GitHub source release is v2026.12.23 and the Zenodo record is 25579761. The prior 2026.12.16 release and its DOI 10.5281/zenodo.25247794 remain available at tag v2026.12.16.
+
 # 2026.12.16 · Public preprint
 
 This release adds the two-factor sensitivity study, formal bounds for recovery weights and selective omission, primary-source comparisons, a cover based on the reported evidence and a versioned citation. The registered simulations and all earlier evidence remain unchanged. The new analysis reuses the public labels.
