@@ -8,7 +8,9 @@
     "scripts/offline.py": "d1a390b885b16d6bb22f6cc355aecb1edf588f66209d5b4fdf73e75d871ffc58",
     "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
   },
-  "doi": "10.5281/zenodo.25247794",
+  "concept_doi": "10.5281/zenodo.25247793",
+  "conceptrecid": "25247793",
+  "doi": "10.5281/zenodo.25579761",
   "domains": [
     "Bees",
     "Replication",
@@ -21,9 +23,15 @@
     "Transit",
     "Case law"
   ],
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-research/releases/tag/v2026.12.23",
   "heading": "When does agreement establish independent evidence?",
   "phase": "stress",
   "previous": "1cde2f2d6cdbfb6e7097d3abc32f4c557f66fbc1",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "title": "What a reproducible experiment can establish about independent evidence",
-  "version": "2026.12.16"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25579761",
+  "zenodo_record_url": "https://zenodo.org/records/25579761"
 }
