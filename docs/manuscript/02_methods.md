@@ -55,7 +55,7 @@ We report three structural controls. First, ten intact envelopes spanning two re
 
 ## Registry and reference envelope
 
-The ordered launch registry defines twelve unique assignments: the hub, the benchmark and ten domain studies. The two shared projects have distinct owners in the sense of repository scope. Domain identifiers run from 01 through 10 and determine the prefix of their branch and case labels. Twenty deferred proposals occupy identifiers 11 through 30. The two sets are checked independently, so a proposed study cannot silently add a receipt obligation by entering the active registry.
+The ordered launch registry defines twelve unique assignments: the hub, the benchmark and ten domain studies. The two shared projects have distinct owners in the sense of repository scope. Domain identifiers run from 01 through 10 and determine the prefix of their branch and case labels. Twenty future-study proposals occupy identifiers 11 through 30. The two sets are checked independently, so a proposed study cannot silently add a receipt obligation by entering the active registry.
 
 The envelope is described in JSON Schema Draft 2020-12 and verified offline by a standard-library reader. It contains an interface version, repository, branch-derived case, synthetic stage, SHA-256 of the GNN bytes and a map of declared metric names to numbers. JSON duplicate members are rejected during decoding; RFC 8259 highlights the interoperability problem when object members share a name [@hutton2022schema; @bray2017json]. Registry membership and the resolution of filesystem links are additional runtime checks.
 

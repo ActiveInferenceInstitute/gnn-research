@@ -10,11 +10,11 @@ from receipts import BenchmarkPin, check_receipts
 
 ROOT = Path(__file__).resolve().parent
 PLAN = load_json((ROOT / "registry.json").read_bytes())
-DEFERRED = load_json((ROOT / "later.json").read_bytes())
+FUTURE_STUDIES = load_json((ROOT / "later.json").read_bytes())
 
 
 def verify(plan: list[dict[str, str]]) -> None:
-    verify_registry(plan, DEFERRED)
+    verify_registry(plan, FUTURE_STUDIES)
 
 
 def inspect_siblings(root: Path, task: dict[str, str]) -> None:
