@@ -552,6 +552,8 @@ def figure_design(data):
     errors = {name: count_of(held["scores"][name]["mean"], n_held) for name in ("agreement", "pinned", "ancestry")}
     contrast = held["contrast"]
     concealed_count = count_of(held["recovery"]["concealed"]["mean"], n_held)
+    if concealed_count != errors["ancestry"]:
+        raise ValueError("Concealed-history count differs from the ancestry error count")
     public = data["public"]
     study_count = len(public["studies"])
     domain_count = len(data["publication"]["domains"])
@@ -586,8 +588,8 @@ def figure_design(data):
     b.rect(lx + 200, ly + 302, 420, 124, face=PALE_ORANGE, edge=ORANGE, lw=2, hatch="//", radius=14)
     b.text(lx + 410, ly + 320, "Hidden common source", 16, ORANGE, bold=True, ha="center")
     b.text(lx + 410, ly + 352, f"concealed in {fmt(conceal, 3)} of dependent histories", 12.5, MUTED, ha="center", width=380, max_lines=1)
-    b.arrow(lx + 205, ly + 254, lx + 330, ly + 298, color=ORANGE, lw=2, ls="--", scale=16)
-    b.arrow(lx + 615, ly + 254, lx + 490, ly + 298, color=ORANGE, lw=2, ls="--", scale=16)
+    b.arrow(lx + 290, ly + 298, lx + 230, ly + 258, color=ORANGE, lw=2, ls="--", scale=16)
+    b.arrow(lx + 530, ly + 298, lx + 590, ly + 258, color=ORANGE, lw=2, ls="--", scale=16)
     gate_y = ly + 480
     for i, (display, key) in enumerate((("Agreement", "agreement"), ("Pinned", "pinned"), ("Ancestry", "ancestry"))):
         gx = lx + 36 + i * 258
@@ -641,6 +643,7 @@ def figure_design(data):
 def figure_margins(data):
     margins = data["margins"]
     domains = data["publication"]["domains"]
+    n = int(data["measurements"]["design_counts"][0])
     pairs = []
     for key, value in margins.items():
         study = value["primary"]["study"]
@@ -657,7 +660,7 @@ def figure_margins(data):
     b = Board(1800, 1220)
     b.header("EXPLORATORY  /  DELETION MARGINS")
     b.text(64, 92, "Smallest targeted omission that erases a strict score lead", 34, INK, bold=True, width=1700)
-    b.text(64, 148, "Each cell is one study and phase over 512 paired labels; 0 marks a tie and “all” marks every pair favouring one arm. Deeper colour tracks resistance to omission.", 17, TEAL, width=1700, max_lines=2)
+    b.text(64, 148, f"Each cell is one study and phase over {n} paired labels; 0 marks a tie and “all” marks every pair favouring one arm. Deeper colour tracks resistance to omission.", 17, TEAL, width=1700, max_lines=2)
     left, top = 430, 290
     cell_w, cell_h = 250, 35
     for j, phase in enumerate(phases):
@@ -675,7 +678,7 @@ def figure_margins(data):
                 label = "all"
                 tval = 0.35
             else:
-                tval = count / 512
+                tval = count / n
                 face = blend("#F1F8F6", "#00524D", min(1.0, 0.12 + 0.78 * tval))
                 label = str(count)
             b.rect(x, y, cell_w - 6, cell_h - 3, face=face, edge=WHITE, lw=1.5)
@@ -684,11 +687,11 @@ def figure_margins(data):
             if status == "tied" and count == 0:
                 b.circle(x + 18, y + cell_h / 2 - 1.5, 4, face=ORANGE, edge=WHITE, lw=1)
     lx, ly = 64, 1075
-    b.text(lx, ly - 34, "omissions (of 512 pairs)", 15, MUTED, mono=True)
+    b.text(lx, ly - 34, f"omissions (of {n} pairs)", 15, MUTED, mono=True)
     for k in range(24):
         b.rect(lx + k * 12, ly, 12, 22, face=blend("#F1F8F6", "#00524D", 0.12 + 0.78 * k / 23), edge=WHITE, lw=0)
     b.text(lx, ly + 30, "0", 15, MUTED, mono=True)
-    b.text(lx + 288, ly + 30, "512", 15, MUTED, mono=True, ha="right")
+    b.text(lx + 288, ly + 30, str(n), 15, MUTED, mono=True, ha="right")
     sx, sy, sw, sh = 1290, 255, 446, 760
     b.rect(sx, sy, sw, sh, face=PALE_TEAL, edge=TEAL_LIGHT, lw=2, radius=22)
     b.text(sx + 28, sy + 28, "ACROSS ALL 60 CELLS", 16, TEAL, bold=True, mono=True)
@@ -708,11 +711,11 @@ def figure_margins(data):
     b.line(sx + 28, sy + 220, sx + sw - 28, sy + 220, color=RULE, lw=2)
     b.text(sx + 28, sy + 244, "UNDER STRESS", 16, ORANGE, bold=True, mono=True)
     b.text(sx + 28, sy + 284, f"{sum(c == 0 for c in stress_counts)} ties · {sum(c is None for c in stress_counts)} all", 30, INK, bold=True, mono=True)
-    b.text(sx + 28, sy + 340, f"largest stress omission: {max(c for c in stress_counts if c is not None)} of 512 pairs", 16, MUTED, width=sw - 56, max_lines=2)
+    b.text(sx + 28, sy + 340, f"largest stress omission: {max(c for c in stress_counts if c is not None)} of {n} pairs", 16, MUTED, width=sw - 56, max_lines=2)
     b.line(sx + 28, sy + 410, sx + sw - 28, sy + 410, color=RULE, lw=2)
     b.text(sx + 28, sy + 434, "ALL PHASES", 16, TEAL, bold=True, mono=True)
     b.text(sx + 28, sy + 474, f"{status_counts['tied']} tied · {status_counts['uniform']} all", 30, INK, bold=True, mono=True)
-    b.text(sx + 28, sy + 530, f"largest deletion prefix: {max(values)} of 512 pairs", 16, MUTED, width=sw - 56, max_lines=2)
+    b.text(sx + 28, sy + 530, f"largest deletion prefix: {max(values)} of {n} pairs", 16, MUTED, width=sw - 56, max_lines=2)
     b.text(sx + 28, sy + 610, "These are post hoc diagnostics of the recorded ledgers, not independent draws or failure probabilities.", 15, MUTED, width=sw - 56, max_lines=4)
     b.save(FIG / "margins.png")
 
@@ -733,15 +736,17 @@ def figure_ties(data):
     b = Board(1800, 1220)
     b.header("PROSPECTIVE  /  TIES AND CHANGED OUTPUTS")
     b.text(64, 92, "Score ties can conceal different recorded outputs", 36, INK, bold=True, width=1700)
-    b.text(64, 148, "Left block: tied scores out of 512 paired labels. Right block: tied-score pairs whose full recorded outputs differed. Counts are shown in every cell.", 17, TEAL, width=1700, max_lines=2)
+    b.text(64, 148, f"Left block: tied scores out of {n} paired labels. Right block: tied-score pairs whose full recorded outputs differed. Counts are shown in every cell.", 17, TEAL, width=1700, max_lines=2)
     left, top = 430, 310
     cell_w, cell_h = 128, 35
     block_gap = 46
-    for j, phase in enumerate(phases):
-        b.text(left + cell_w * (j + 0.5), top - 66, f"Ties\\n{phase}", 13, INK, bold=True, ha="center", va="top", linespacing=1.1)
+    block_w = 3 * cell_w - 4
+    b.text(left + block_w / 2, top - 106, f"TIED SCORES (out of {n})", 15, INK, bold=True, mono=True, ha="center")
     right_block = left + 3 * cell_w + block_gap
+    b.text(right_block + block_w / 2, top - 106, "CHANGED TIED-SCORE PAIRS", 15, ORANGE, bold=True, mono=True, ha="center")
     for j, phase in enumerate(phases):
-        b.text(right_block + cell_w * (j + 0.5), top - 66, f"Changed\\n{phase}", 13, ORANGE, bold=True, ha="center", va="top", linespacing=1.1)
+        b.text(left + cell_w * (j + 0.5), top - 58, phase.capitalize(), 16, INK, bold=True, ha="center")
+        b.text(right_block + cell_w * (j + 0.5), top - 58, phase.capitalize(), 16, ORANGE, bold=True, ha="center")
     for i, (row_label, study) in enumerate(rows):
         y = top + i * cell_h
         b.text(64, y + 7, row_label, 17, INK, bold=(i % 2 == 0))
@@ -749,11 +754,11 @@ def figure_ties(data):
             phase_data = study["phases"][phase]
             ties = phase_data["ties"]
             changed_ties = phase_data["changed_ties"]
-            t1 = ties / 512
+            t1 = ties / n
             x1 = left + j * cell_w
             face1 = blend("#F1F8F6", "#00524D", 0.10 + 0.80 * t1)
             b.rect(x1, y, cell_w - 4, cell_h - 3, face=face1, edge=WHITE, lw=1.5)
-            b.text(x1 + (cell_w - 4) / 2, y + 7, str(ties), 15, WHITE if t1 > 0.45 else INK, bold=ties > 256, mono=True, ha="center")
+            b.text(x1 + (cell_w - 4) / 2, y + 7, str(ties), 15, WHITE if t1 > 0.45 else INK, bold=ties > n / 2, mono=True, ha="center")
             t2 = changed_ties / max(1, max_changed)
             x2 = right_block + j * cell_w
             face2 = blend("#FFF7F1", "#A33F12", 0.08 + 0.82 * t2)
@@ -790,6 +795,8 @@ def cover(record):
     errors = {name: count_of(held["scores"][name]["mean"], n) for name in ("agreement", "pinned", "ancestry")}
     contrast = held["contrast"]
     concealed_count = count_of(held["recovery"]["concealed"]["mean"], n)
+    if concealed_count != errors["ancestry"]:
+        raise ValueError("Concealed-history count differs from the ancestry error count")
     public = load("evidence/public-summary.json")
     model = load("evidence/model-study.json")
     extension = load("evidence/extension.json")
@@ -799,7 +806,7 @@ def cover(record):
     b.header()
     b.text(1900, 48, f"EDITION {SPEC['id']}  ·  {record['version']}", 22, INK, mono=True, ha="right")
     b.text(72, 102, record.get("heading", "When does agreement establish independent evidence?"), 50, INK, bold=True, width=2250, max_lines=1)
-    b.text(72, 178, f"{record['category']}  ·  paired synthetic worlds  ·  twenty studies across {len(domains)} domains  ·  synthetic evidence only", 23, TEAL, width=2250, max_lines=1)
+    b.text(72, 178, f"{record['category']}  ·  synthetic simulations and constructed fixtures  ·  twenty studies across {len(domains)} domains", 23, TEAL, width=2250, max_lines=1)
     lx, ly, lw, lh = 72, 290, 1110, 820
     b.rect(lx, ly, lw, lh, face=WHITE, edge=RULE, lw=2, radius=28)
     b.text(lx + 30, ly + 24, "A  ·  A COMPLETE TRACE CAN STILL SHARE A HIDDEN SOURCE", 20, TEAL, bold=True, mono=True)
@@ -812,8 +819,8 @@ def cover(record):
     b.rect(lx + 355, ly + 286, 400, 124, face=PALE_ORANGE, edge=ORANGE, lw=2, hatch="//", radius=16)
     b.text(lx + 555, ly + 306, "Hidden common source", 17, ORANGE, bold=True, ha="center")
     b.text(lx + 555, ly + 342, "not named in either record", 14, MUTED, ha="center", width=360, max_lines=1)
-    b.arrow(lx + 256, ly + 226, lx + 430, ly + 284, color=ORANGE, lw=2.5, ls="--", scale=20)
-    b.arrow(lx + 854, ly + 226, lx + 680, ly + 284, color=ORANGE, lw=2.5, ls="--", scale=20)
+    b.arrow(lx + 430, ly + 282, lx + 340, ly + 228, color=ORANGE, lw=2.5, ls="--", scale=20)
+    b.arrow(lx + 680, ly + 282, lx + 770, ly + 228, color=ORANGE, lw=2.5, ls="--", scale=20)
     gate_y = ly + 490
     for i, (display, key) in enumerate((("Agreement", "agreement"), ("Pinned", "pinned"), ("Ancestry", "ancestry"))):
         gx = lx + 38 + i * 352
@@ -825,7 +832,7 @@ def cover(record):
             b.arrow(gx + 326, gate_y + 75, gx + 346, gate_y + 75, color=MUTED, lw=2, scale=14)
     b.rect(lx + 38, ly + 672, 1034, 124, face=PALE_TEAL, edge=TEAL_LIGHT, lw=2, radius=18)
     b.text(lx + 66, ly + 688, "PAIRED CONTRAST  ancestry − pinned", 16, TEAL, bold=True, mono=True)
-    b.text(lx + 66, ly + 720, f"{fmt(contrast['mean'], 5)} errors/audit  ·  SE {fmt(contrast['se'], 4)}", 22, INK, bold=True, width=980, max_lines=1)
+    b.text(lx + 66, ly + 720, f"{fmt(contrast['mean'], 5)} errors/audit  ·  SE {fmt(contrast['se'], 5)}", 22, INK, bold=True, width=980, max_lines=1)
     b.text(lx + 66, ly + 756, f"{contrast['favorable']} favourable · {contrast['ties']} tied · {contrast['adverse']} adverse worlds", 18, MUTED, width=980, max_lines=1)
     sx, sy, sw, sh = 1234, 290, 1094, 190
     gap = 18
@@ -833,14 +840,14 @@ def cover(record):
         (
             f"{errors['ancestry']} / {n}",
             "held-out errors · ancestry gate",
-            f"pinned {errors['pinned']} / {n} → {fmt(contrast['mean'], 4)} errors/audit (SE {fmt(contrast['se'], 4)}); {concealed_count}/{concealed_count} remaining errors concealed",
+            f"pinned {errors['pinned']} / {n}; paired difference {fmt(contrast['mean'], 5)} errors/audit (SE {fmt(contrast['se'], 5)}); all {concealed_count} errors concealed",
             TEAL,
             PALE_TEAL,
         ),
         (
             f"{public['changed_ties']:,} / {public['ties']:,}",
             "tied scores with changed recorded outputs",
-            f"of {public['pairs']:,} primary pairs across {public['settings']} settings; {public['all_tie_settings']}/{public['settings']} settings tie throughout",
+            f"tied-score pairs among {public['pairs']:,} primary pairs across {public['settings']} settings; {public['all_tie_settings']}/{public['settings']} settings tie throughout",
             ORANGE,
             PALE_ORANGE,
         ),
@@ -972,6 +979,8 @@ def alt_new(data):
     concealed = count_of(held["recovery"]["concealed"]["mean"], n)
     public = data["public"]
     margins = data["margins"]
+    n_labels = int(data["measurements"]["design_counts"][0])
+    exploratory_cells, exploratory_evals = data["measurements"]["sensitivity_design"][:2]
     status_counts = {"erasable": 0, "tied": 0, "uniform": 0}
     all_values = []
     stress_values = []
@@ -987,13 +996,13 @@ def alt_new(data):
     domains = data["publication"]["domains"]
     return {
         "design.png": (
-            f"Two-panel design and evidence-flow schematic. Left: provenance-gate simulation over 64 development and 128 held-out worlds with producer accuracy {fmt(gen['spec']['parameters']['correct_probability'], 3)}, recheck accuracy {fmt(gen['spec']['parameters']['unbiased_recheck'], 3)} and dependence probability {fmt(gen['spec']['parameters']['common_probability'], 3)}; held-out errors are agreement {errors['agreement']} of {n}, pinned {errors['pinned']} of {n} and ancestry {errors['ancestry']} of {n}, with {concealed} of {concealed} ancestry errors concealed and paired ancestry-minus-pinned difference {fmt(contrast['mean'], 5)} errors per audit (SE {fmt(contrast['se'], 5)}). Right: prospective paired design with {len(public['studies'])} studies across {len(domains)} domains, 512 matched labels per study across mechanism, stress and restoration, {public['pairs']:,} primary pairs across {public['settings']} settings, {public['ties']:,} tied scores, {public['changed_ties']:,} changed tied-score pairs, {public['all_tie_settings']} all-tie settings and {public['reversals']} sign reversals; exploratory grid has 180 cells and 92,160 paired evaluations."
+            f"Two-panel design and evidence-flow schematic. Left: provenance-gate simulation over {gen['phases']['development']['n']} development and {n} held-out worlds with producer accuracy {fmt(gen['spec']['parameters']['correct_probability'], 3)}, recheck accuracy {fmt(gen['spec']['parameters']['unbiased_recheck'], 3)} and dependence probability {fmt(gen['spec']['parameters']['common_probability'], 3)}; held-out errors are agreement {errors['agreement']} of {n}, pinned {errors['pinned']} of {n} and ancestry {errors['ancestry']} of {n}, with all {concealed} ancestry errors concealed and paired ancestry-minus-pinned difference {fmt(contrast['mean'], 5)} errors per audit (SE {fmt(contrast['se'], 5)}). Right: prospective paired design with {len(public['studies'])} studies across {len(domains)} domains, {n_labels} matched labels per study across mechanism, stress and restoration, {public['pairs']:,} primary pairs across {public['settings']} settings, {public['ties']:,} tied scores, {public['changed_ties']:,} changed tied-score pairs, {public['all_tie_settings']} all-tie settings and {public['reversals']} sign reversals; exploratory grid has {exploratory_cells} cells and {exploratory_evals:,} paired evaluations."
         ),
         "margins.png": (
-            f"Heatmap of the smallest targeted omission that erases a strict score lead across 20 paired comparisons and three phases (60 cells, 512 paired labels each). Across all phases {status_counts['erasable']} cells are erasable, {status_counts['tied']} are tied at 0 and {status_counts['uniform']} are marked all; under stress {sum(c == 0 for c in stress_values)} cells tie and {sum(c is None for c in stress_values)} is marked all, with a largest deletion prefix of {max(c for c in stress_values if c is not None)} of 512 pairs."
+            f"Heatmap of the smallest targeted omission that erases a strict score lead across 20 paired comparisons and three phases (60 cells, {n_labels} paired labels each). Across all phases {status_counts['erasable']} cells are erasable, {status_counts['tied']} are tied at 0 and {status_counts['uniform']} are marked all; under stress {sum(c == 0 for c in stress_values)} cells tie and {sum(c is None for c in stress_values)} is marked all, with a largest deletion prefix of {max(c for c in stress_values if c is not None)} of {n_labels} pairs."
         ),
         "ties.png": (
-            f"Two-block heatmap for 20 paired studies across mechanism, stress and restored phases, each cell out of 512 paired labels. The left block shows tied scores and the right block shows tied-score pairs whose complete recorded outputs differed. Across mechanism and stress, {public['ties']:,} of {public['pairs']:,} primary pairs tied and {public['changed_ties']:,} tied-score pairs changed outputs; {public['all_tie_settings']} of {public['settings']} settings produced ties throughout and {public['reversals']} of {public['settings']} reversed sign under restoration."
+            f"Two-block heatmap for 20 paired studies across mechanism, stress and restored phases, each cell out of {n_labels} paired labels. The left block shows tied scores and the right block shows tied-score pairs whose complete recorded outputs differed. Across mechanism and stress, {public['ties']:,} of {public['pairs']:,} primary pairs tied and {public['changed_ties']:,} tied-score pairs changed outputs; {public['all_tie_settings']} of {public['settings']} settings produced ties throughout and {public['reversals']} of {public['settings']} reversed sign under restoration."
         ),
     }
 

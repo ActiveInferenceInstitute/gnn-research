@@ -69,7 +69,7 @@
       "caption": "Design and evidence flow for the provenance-gate simulation and the prospective paired replication.",
       "label": "fig:design",
       "metadata": {
-        "alt_text": "Two-panel design and evidence-flow schematic. Left: provenance-gate simulation over 64 development and 128 held-out worlds with producer accuracy 0.86, recheck accuracy 0.93 and dependence probability 0.6; held-out errors are agreement 90 of 128, pinned 82 of 128 and ancestry 65 of 128, with 65 of 65 ancestry errors concealed and paired ancestry-minus-pinned difference −0.13281 errors per audit (SE 0.030114). Right: prospective paired design with 20 studies across 10 domains, 512 matched labels per study across mechanism, stress and restoration, 20,480 primary pairs across 40 settings, 7,918 tied scores, 2,340 changed tied-score pairs, 6 all-tie settings and 4 sign reversals; exploratory grid has 180 cells and 92,160 paired evaluations."
+        "alt_text": "Two-panel design and evidence-flow schematic. Left: provenance-gate simulation over 64 development and 128 held-out worlds with producer accuracy 0.86, recheck accuracy 0.93 and dependence probability 0.6; held-out errors are agreement 90 of 128, pinned 82 of 128 and ancestry 65 of 128, with all 65 ancestry errors concealed and paired ancestry-minus-pinned difference −0.13281 errors per audit (SE 0.030114). Right: prospective paired design with 20 studies across 10 domains, 512 matched labels per study across mechanism, stress and restoration, 20,480 primary pairs across 40 settings, 7,918 tied scores, 2,340 changed tied-score pairs, 6 all-tie settings and 4 sign reversals; exploratory grid has 180 cells and 92,160 paired evaluations."
       },
       "generated_by": "scripts/illustrate.py"
     },

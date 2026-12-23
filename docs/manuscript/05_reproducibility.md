@@ -46,4 +46,4 @@ Use [the versioned source](https://github.com/ActiveInferenceInstitute/gnn-resea
 
 ## Authorship and AI assistance
 
-Daniel Ari Friedman is the named author. Codex and Sol assisted with code, numerical analysis, formalization, literature review, figures and writing. This is a preprint. The computational checks do not constitute independent peer review.
+Daniel Ari Friedman is the named author. Codex and Sol assisted with code, numerical analysis, formalisation, literature review, figures and writing. This is a preprint. The computational checks do not constitute independent peer review.

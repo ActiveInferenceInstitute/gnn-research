@@ -174,7 +174,14 @@ def create() -> None:
             numbers[key] = f"{kind} {counts[kind]}"
             if f'id="{key}"' not in body or numbers[key] not in " ".join(body.split()) or numbers[key] not in " ".join(printed.split()):
                 raise ValueError(("Unresolved formal block",key,numbers[key]))
-    if not numbers or "[?]" in printed or re.search(r"@(?:eq|def|prop|thm|lem|ex|fig):",printed):
+    unresolved = r"@(?:eq|def|prop|thm|lem|ex|fig|tbl):"
+    if (
+        not numbers
+        or "[?]" in printed
+        or re.search(unresolved, printed)
+        or "[?]" in body
+        or re.search(unresolved, body)
+    ):
         raise ValueError("Unresolved reference or absent formalisms")
     from PIL import Image
     for path in (PAPER / "figures").glob("*.png"):
