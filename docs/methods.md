@@ -13,7 +13,7 @@ PYTHON=python3.15 sh run.sh
 python3.15 scripts/paper_data.py
 ```
 
-The gate validates the twelve assignments (H, B and 01–10) and the exact ordered deferred set 11–30. It tests malformed inputs, receipt state transitions and the combination of B evidence with local envelopes without importing or running domain code. The hub uses canonical repository slugs from the registry as filenames. Path resolution rejects inputs whose links escape the selected directory. The decoder rejects duplicate keys at all depths, even where text decoders might otherwise overwrite the earlier value.
+The gate validates the twelve assignments (H, B and 01–10) and the exact ordered future-study set 11–30. It tests malformed inputs, receipt state transitions and the combination of B evidence with local envelopes without importing or running domain code. The hub uses canonical repository slugs from the registry as filenames. Path resolution rejects inputs whose links escape the selected directory. The decoder rejects duplicate keys at all depths, even where text decoders might otherwise overwrite the earlier value.
 
 The last command generates the [fixture matrix](../evidence/fixture-status.json) with observation date 2026-12-15. Its receipts use digests of ordinary fixture strings and dummy metric values for shape checks. The [pilot data](../evidence/pilot.json) include measurement counts for intact shapes, mixed completeness, single-mutation checks and path handling. Checkout revision fields are available only when qualifying checkout evidence exists. Use `--fixture-only` to enforce this boundary on a new fixture run.
 
