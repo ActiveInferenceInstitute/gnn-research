@@ -40,7 +40,7 @@ def load_json(raw: bytes) -> Any:
     )
 
 
-def verify_registry(plan: Any, deferred: Any) -> None:
+def verify_registry(plan: Any, future_studies: Any) -> None:
     fields = {"id", "repo", "branch", "brief", "prompt"}
     if not isinstance(plan, list):
         raise ValueError("Registry must be an array")
@@ -74,11 +74,11 @@ def verify_registry(plan: Any, deferred: Any) -> None:
         if not task["prompt"].startswith(f"Work only in {ORGANIZATION}/{repo}, on codex/{case} "):
             raise ValueError(f"Wrong scoped prompt for {assignment}")
     if (
-        not isinstance(deferred, list)
-        or any(not isinstance(item, dict) or type(item.get("rank")) is not int for item in deferred)
-        or [item["rank"] for item in deferred] != list(range(11, 31))
+        not isinstance(future_studies, list)
+        or any(not isinstance(item, dict) or type(item.get("rank")) is not int for item in future_studies)
+        or [item["rank"] for item in future_studies] != list(range(11, 31))
     ):
-        raise ValueError("Deferred set changed")
+        raise ValueError("Future-study set changed")
 
 
 def verify_reference(envelope: Any, task: dict[str, str]) -> None:
