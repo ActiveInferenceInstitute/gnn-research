@@ -1,5 +1,7 @@
 """Build a disposable consumer from the canonical reviewed inputs."""
 import json
+import subprocess
+import sys
 import tempfile
 import shutil
 from pathlib import Path
@@ -74,12 +76,79 @@ class Exports(TestCase):
         for rel in (method, Path("methods.lock.json"), Path("round.lock.json")):
             self.assertEqual((self.root / rel).read_bytes(), self.entries[rel][0].read_bytes())
 
+    def test_rxinfer_6_4_opt_in(self):
+        m.export(self.root, apply=True)
+        with self.assertRaisesRegex(ValueError, "export drift"):
+            m.export(self.root, rxinfer_6_4=True)
+
+        result = subprocess.run(
+            [sys.executable, str(m.HUB / "scripts/export_public.py"), str(self.root),
+             "--rxinfer-6-4", "--apply"],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        draft = m.HUB / "protocols/2026-12-26-rxinfer-6.4"
+        rx = Path("vendor/gnn_research/rx")
+        for rel, (src, _, _) in self.entries.items():
+            with self.subTest(path=rel):
+                if rel == Path("methods.lock.json"):
+                    src = draft / rel
+                elif rel.is_relative_to(rx):
+                    src = draft / "rx" / rel.relative_to(rx)
+                self.assertEqual((self.root / rel).read_bytes(), src.read_bytes())
+
+    def test_frozen_rxinfer_6_4_migration(self):
+        study = self.root / "studies/second"
+        study.mkdir(parents=True)
+        for draft_installed in (False, True):
+            m.export(self.root, apply=True, rxinfer_6_4=draft_installed)
+            for name in ("protocol.json", "freeze.json"):
+                with self.subTest(draft_installed=draft_installed, marker=name):
+                    marker = study / name
+                    marker.write_text("{}")
+                    try:
+                        with self.assertRaisesRegex(ValueError, "frozen protocol"):
+                            m.export(self.root, apply=True, rxinfer_6_4=not draft_installed)
+                        self.assertEqual(
+                            m.export(self.root, rxinfer_6_4=draft_installed), len(self.entries),
+                        )
+                    finally:
+                        marker.unlink()
+
     def test_frozen(self):
         p = self.root / "studies/second"
         p.mkdir(parents=True)
         (p / "protocol.json").write_text("{}")
         with self.assertRaisesRegex(ValueError, "frozen protocol"):
             m.export(self.root, apply=True)
+
+    def test_uninspectable_study_registrations(self):
+        m.export(self.root, apply=True)
+        methods_lock = self.root / "methods.lock.json"
+        before = methods_lock.read_bytes()
+        studies = self.root / "studies"
+        studies.write_text("not a directory")
+        for obstruction in ("regular file", "study symlink loop"):
+            with self.subTest(obstruction=obstruction):
+                if obstruction == "study symlink loop":
+                    studies.unlink()
+                    studies.mkdir()
+                    (studies / "loop").symlink_to("loop")
+                self.assertEqual(m.export(self.root), len(self.entries))
+                with self.assertRaisesRegex(ValueError, "cannot inspect study registrations"):
+                    m.export(self.root, apply=True, rxinfer_6_4=True)
+                self.assertEqual(methods_lock.read_bytes(), before)
+
+    def test_linked_study_marker_is_frozen(self):
+        study = self.root / "registration"
+        study.mkdir()
+        (study / "freeze.json").symlink_to("missing-freeze.json")
+        studies = self.root / "studies"
+        studies.mkdir()
+        (studies / "linked").symlink_to(study, target_is_directory=True)
+        with self.assertRaisesRegex(ValueError, "frozen protocol"):
+            m.export(self.root, apply=True, rxinfer_6_4=True)
 
     def test_rollback(self):
         original = m.os.replace
