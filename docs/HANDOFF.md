@@ -8,13 +8,13 @@ Use a new dated protocol for changes to a frozen input. Review code and paramete
 
 The [2026-12-26 draft lock](../protocols/2026-12-26-rxinfer-6.4/methods.lock.json) pins a successor Julia worker and environment while reusing the canonical non-RxInfer methods. It is not a published methods release and does not introduce scientific results. Existing registrations and their replay still use the original lock and worker.
 
-From the repository root with Julia **1.13.4** on `PATH` and the pinned dependencies already installed in the selected Julia depot, check those package sources and run the successor directly on a synthetic batch:
+From the repository root with Julia **1.13.4** on `PATH` and the pinned dependencies already installed in the selected Julia depot, verify those package sources before running the successor directly on a synthetic batch. The worker runs only if depot verification succeeds:
 
 ```sh
 rx="$PWD/protocols/2026-12-26-rxinfer-6.4/rx"
 export JULIA_LOAD_PATH='@:@stdlib' JULIA_PKG_OFFLINE=true JULIA_PKG_SERVER=''
-julia --startup-file=no --history-file=no --project="$rx" "$rx/verify_depot.jl"
-julia --startup-file=no --history-file=no --project="$rx" "$rx/worker.jl" <<'JSON'
+julia --startup-file=no --history-file=no --project="$rx" "$rx/verify_depot.jl" &&
+  julia --startup-file=no --history-file=no --project="$rx" "$rx/worker.jl" <<'JSON'
 {"rows":[{"study":"synthetic","phase":"example","wins":2,"losses":1,"ties":1,"shape":0.5}],"filters":[]}
 JSON
 ```
