@@ -4,6 +4,7 @@ from pathlib import Path
 import argparse, hashlib, json, os, shutil, tempfile
 
 HUB = Path(__file__).resolve().parents[1]
+LOCKFILES = (Path("methods.lock.json"), Path("round.lock.json"))
 
 
 def sha(p):
@@ -61,10 +62,12 @@ def export(target, apply=False):
             raise ValueError("source drift " + str(path))
         if f.resolve() != f or not f.is_relative_to(target) or ".." in path.parts:
             raise ValueError("unsafe destination")
-        if f.exists() and sha(f) == h:
-            continue
-        if f.exists() and prior is not None and sha(f) != prior:
-            raise ValueError("local edits " + str(path))
+        if f.exists():
+            actual = sha(f)
+            if actual == h:
+                continue
+            if actual != prior and path not in LOCKFILES:
+                raise ValueError("local edits " + str(path))
         changes.append(path)
     if not changes:
         return len(entries)

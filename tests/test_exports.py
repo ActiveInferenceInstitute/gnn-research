@@ -1,4 +1,5 @@
 """Build a disposable consumer from the canonical reviewed inputs."""
+import json
 import tempfile
 import shutil
 from pathlib import Path
@@ -27,6 +28,51 @@ class Exports(TestCase):
         with self.assertRaisesRegex(ValueError, "local edits"):
             m.export(self.root, apply=True)
         self.assertEqual(p.read_text(), "uncommitted")
+
+    def test_unrecorded_local_edits(self):
+        runner = "public_core/gnn_round/native.py"
+        lock = self.root / "round.lock.json"
+        old = json.loads(lock.read_text())
+        del old["files"][runner]
+        old_bytes = json.dumps(old)
+        lock.write_text(old_bytes)
+
+        for rel in ("run.sh", runner):
+            p = self.root / rel
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_text("uncommitted")
+            for apply in (False, True):
+                with self.subTest(path=rel, apply=apply):
+                    with self.assertRaisesRegex(ValueError, "local edits " + rel):
+                        m.export(self.root, apply=apply)
+                    self.assertEqual(p.read_text(), "uncommitted")
+                    self.assertEqual(lock.read_text(), old_bytes)
+            p.unlink(missing_ok=True)
+
+    def test_migration_accepts_matching_destinations(self):
+        methods_lock = self.root / "methods.lock.json"
+        methods = json.loads(methods_lock.read_text())
+        name = next(iter(methods["files"]))
+        method = Path("vendor/gnn_research") / name
+        installed = self.root / method
+        installed.parent.mkdir(parents=True)
+        installed.write_bytes(b"previous release\n")
+        methods["files"][name] = m.sha(installed)
+        methods_lock.write_text(json.dumps(methods))
+
+        runner = Path("public_core/gnn_round/native.py")
+        round_lock = self.root / "round.lock.json"
+        old_round = json.loads(round_lock.read_text())
+        del old_round["files"][runner.as_posix()]
+        round_lock.write_text(json.dumps(old_round))
+        for rel in (Path("run.sh"), runner):
+            dest = self.root / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(self.entries[rel][0], dest)
+
+        self.assertEqual(m.export(self.root, apply=True), len(self.entries))
+        for rel in (method, Path("methods.lock.json"), Path("round.lock.json")):
+            self.assertEqual((self.root / rel).read_bytes(), self.entries[rel][0].read_bytes())
 
     def test_frozen(self):
         p = self.root / "studies/second"
