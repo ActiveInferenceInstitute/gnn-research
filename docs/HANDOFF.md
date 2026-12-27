@@ -52,3 +52,26 @@ A MAP entry has no draw count. A quick entry records a single-chain screen.
 Only the diagnostic profile carries pointwise intervals and four-chain
 checks. These checks verify reported arithmetic. Independent replication
 still requires the input and draw files.
+
+### Stage a passive binary control
+
+The passive two-reading example declares five scalar probabilities. For a
+fresh local comparison, materialize its A, B, C and D arrays in a separate
+directory. The helper accepts the exact two-step equation block, preserves
+zero probabilities and never evaluates arbitrary equations.
+
+```sh
+python3.15 scripts/stage_passive_control.py ../gnn-domain-astronomy/models/reference.gnn.md /tmp/astronomy-control
+gnn survey /tmp/astronomy-control --frameworks jax,stan,thrml --stan-profile diagnostic --output-dir /tmp/astronomy-survey
+```
+
+Run the second command in a provisioned GNN environment. The derived file
+identifies the source by digest. Keep the two hashes and outputs separate
+from registered study evidence. The oracle enumerates all four latent paths
+for observations zero then one under the only action. It reports both
+filtered and smoothed state probabilities and negative log evidence in nats.
+The THRML option requests that episode when support is strictly positive.
+Other backends may simulate different observations or estimate parameters.
+Compare to the oracle only after checking the actual episode, parameter law
+and inference target. This projection excludes priced sensing and policy
+choice.
