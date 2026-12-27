@@ -28,3 +28,18 @@ python3.15 scripts/export_public.py "$consumer" --rxinfer-6-4
 ```
 
 Without `--rxinfer-6-4`, the exporter still selects the original locked methods. The exporter refuses to write to a checkout containing either `studies/*/protocol.json` or the legacy `studies/*/freeze.json`, including when switching back from the draft. Read-only checks remain available.
+
+## Check a GNN survey offline
+
+Run `python3.14 scripts/audit_backend_survey.py /path/to/report/survey.json`
+for one trusted `gnn.backend_survey/v1` receipt. The standard-library checker
+requires a complete grid, one source identity per model, consistent counts and
+aligned filter diagnostics. It checks both reported decompositions of observed
+F and the risk plus ambiguity identity for one-step G with absolute tolerance
+1e-8 nats. It includes every refusal in the counts. Elapsed-time medians cover
+only posterior cells with reported timings and include runtime startup.
+
+The checker audits arithmetic and bookkeeping. It cannot authenticate the input,
+validate raw emissions, reproduce inference or equate scores between models.
+Keep each survey and its SHA-256 audit separate. These exploratory checks do
+not enter registered scoring, methods exports, study assignments or paper results.
