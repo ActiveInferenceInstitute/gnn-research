@@ -43,3 +43,12 @@ The checker audits arithmetic and bookkeeping. It cannot authenticate the input,
 validate raw emissions, reproduce inference or equate scores between models.
 Keep each survey and its SHA-256 audit separate. These exploratory checks do
 not enter registered scoring, methods exports, study assignments or paper results.
+
+For a Stan cell with native conditional costs, the offline audit checks the
+observation horizon, the sum against the negated conditional log likelihood,
+the sampling schedule and the diagnostic thresholds. Read `stan_checks`
+separately from `filter_checks`. An empty list means no eligible receipt.
+A MAP entry has no draw count. A quick entry records a single-chain screen.
+Only the diagnostic profile carries pointwise intervals and four-chain
+checks. These checks verify reported arithmetic. Independent replication
+still requires the input and draw files.
