@@ -80,3 +80,115 @@ class SurveyTests(unittest.TestCase):
             data["rows"][0]["energy"][name] = value
             with self.subTest(name=name), self.assertRaises(ValueError):
                 audit(data)
+
+
+def stan_sample():
+    data = sample()
+    data["frameworks"][0] = "stan"
+    row = data["rows"][0]
+    row.update(
+        framework="stan",
+        validation=dict.fromkeys(
+            (
+                "all_valid",
+                "conditional_f_ok",
+                "rhat_ok",
+                "ebfmi_ok",
+                "ess_bulk_ok",
+                "ess_tail_ok",
+                "no_depth_hits",
+                "no_divergences",
+            ),
+            True,
+        ),
+        native={
+            "stan_conditional_f": {
+                "values": [1.4],
+                "index": "observation",
+                "convention": "cost (nats)",
+            }
+        },
+        stan_fit=dict(
+            num_a_est_parameters=4,
+            log_marginal_mean=-1.4,
+            rhat_max_A_est=1.002,
+            conditional_f_quantiles={"q05": [1.2], "q95": [1.7]},
+            diagnostics=dict(
+                profile="diagnostic",
+                chains=4,
+                warmup_per_chain=800,
+                draws_per_chain=1000,
+                coordinates=4,
+                sampling_seed=5,
+                rhat_max=1.002,
+                ess_bulk_min=945,
+                ess_tail_min=453,
+                ebfmi=[0.8, 0.89, 1.02, 1.08],
+                divergences=0,
+                depth_hits=0,
+            ),
+        ),
+    )
+    return data
+
+
+class StanTests(unittest.TestCase):
+    def test_separate_fitted_cost(self):
+        record = audit(stan_sample())
+        self.assertEqual(len(record["filter_checks"]), 1)
+        self.assertEqual(record["stan_checks"][0]["conditional_sum_nats"], 1.4)
+        self.assertEqual(record["stan_checks"][0]["draws"], 4000)
+        self.assertEqual(audit(sample())["stan_checks"], [])
+
+    def test_chain_refusals(self):
+        for field, value in (
+            ("chains", 1),
+            ("ess_bulk_min", 399),
+            ("ess_tail_min", float("inf")),
+            ("rhat_max", 1.01),
+            ("ebfmi", [1, 1, 1, 0.299]),
+            ("coordinates", 3),
+            ("depth_hits", 1),
+            ("divergences", False),
+        ):
+            data = stan_sample()
+            data["rows"][0]["stan_fit"]["diagnostics"][field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                audit(data)
+
+    def test_cost_refusals(self):
+        for field, value in (
+            ("index", "iteration"),
+            ("values", [1.3]),
+            ("values", [1, 0.4]),
+            ("convention", "bits"),
+        ):
+            data = stan_sample()
+            data["rows"][0]["native"]["stan_conditional_f"][field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                audit(data)
+        data = stan_sample()
+        data["rows"][0]["stan_fit"]["conditional_f_quantiles"]["q05"] = [2.0]
+        with self.assertRaises(ValueError):
+            audit(data)
+
+    def test_map_and_gaussian(self):
+        data = stan_sample()
+        row = data["rows"][0]
+        fit = row["stan_fit"]
+        row["views"]["state"]["family"] = "gaussian"
+        del row["energy"]
+        fit["diagnostics"]["coordinates"] = 1
+        fit["obs_noise_scale_rhat"] = fit.pop("rhat_max_A_est")
+        fit["log_lik_mean"] = fit.pop("log_marginal_mean")
+        self.assertEqual(audit(data)["stan_checks"][0]["residual_nats"], 0)
+        data = stan_sample()
+        row = data["rows"][0]
+        row["validation"] = dict(all_valid=True, conditional_f_ok=True, map_converged=True)
+        row["stan_fit"] = dict(
+            log_marginal_mean=-1.4, diagnostics=dict(profile="map", sampling_seed=5)
+        )
+        self.assertNotIn("draws", audit(data)["stan_checks"][0])
+        row["stan_fit"]["diagnostics"]["chains"] = 4
+        with self.assertRaises(ValueError):
+            audit(data)

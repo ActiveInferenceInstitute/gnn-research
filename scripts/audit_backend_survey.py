@@ -69,6 +69,105 @@ def check_energy(energy: dict[str, Any], steps: int) -> dict[str, float]:
     return {"max_abs_identity_error": max(errors), "max_kl_gap": max(gap)}
 
 
+def check_stan(row: dict[str, Any]) -> dict[str, Any] | None:
+    """Cross-check the optional native extension independently of the renderer."""
+    fit = row.get("stan_fit", {})
+    native = row.get("native", {})
+    if not (
+        "stan_conditional_f" in native or "diagnostics" in fit or "conditional_f_quantiles" in fit
+    ):
+        return None  # A legacy survey cannot establish these checks.
+    if row["framework"] != "stan" or row["status"] != "posterior" or len(row["views"]) != 1:
+        raise ValueError("Unexpected Stan evidence")
+    profile = fit["diagnostics"]
+    mode = profile["profile"]
+    view = next(iter(row["views"].values()))
+    steps = view["steps"]
+    gaussian = view["family"] == "gaussian"
+    trace = native["stan_conditional_f"]
+    validation = row["validation"]
+    if (
+        type(steps) is not int
+        or steps < 1
+        or view["family"] not in {"categorical", "gaussian"}
+        or trace.get("index") != "observation"
+        or "nats" not in trace.get("convention", "")
+        or type(profile.get("sampling_seed")) is not int
+        or validation.get("all_valid") is not True
+        or validation.get("conditional_f_ok") is not True
+    ):
+        raise ValueError("Invalid Stan observation axis, units or validation")
+    costs = series(trace["values"], steps)
+    total = math.fsum(costs)
+    logp = number(fit["log_lik_mean" if gaussian else "log_marginal_mean"])
+    if not math.isclose(total, -logp, rel_tol=1e-6, abs_tol=1e-4):
+        raise ValueError("Conditional state costs disagree with log likelihood")
+    result = dict(
+        model_id=row["model_id"],
+        profile=mode,
+        steps=steps,
+        conditional_sum_nats=total,
+        residual_nats=abs(total + logp),
+    )
+    if mode != "diagnostic" and "conditional_f_quantiles" in fit:
+        raise ValueError("Unqualified Stan interval")
+    if mode == "map":
+        if (
+            gaussian
+            or validation.get("map_converged") is not True
+            or "rhat_max_A_est" in fit
+            or set(profile) & {"chains", "rhat_max", "ess_bulk_min", "ess_tail_min"}
+        ):
+            raise ValueError("MAP optimization cannot establish chain statistics")
+        return result
+    if mode not in ("diagnostic", "quick"):
+        raise ValueError("Unknown Stan profile")
+    full = mode == "diagnostic"
+    expected = (4, 800, 1000) if full else (1, 300, 300)
+    schedule = tuple(profile[k] for k in ("chains", "warmup_per_chain", "draws_per_chain"))
+    rhat = number(profile["rhat_max"])
+    coordinates = 1 if gaussian else fit["num_a_est_parameters"]
+    if (
+        any(type(value) is not int for value in (*schedule, coordinates, profile["coordinates"]))
+        or schedule != expected
+        or coordinates < 1
+        or coordinates != profile["coordinates"]
+        or rhat != number(fit["obs_noise_scale_rhat" if gaussian else "rhat_max_A_est"])
+        or not 0 < rhat < (1.01 if full else 1.1)
+        or validation.get("rhat_ok") is not True
+    ):
+        raise ValueError("Inconsistent Stan sampling receipt")
+    result.update(rhat_max=rhat, draws=schedule[0] * schedule[2])
+    if full:
+        interval = fit["conditional_f_quantiles"]
+        lower, upper = (series(interval[k], steps) for k in ("q05", "q95"))
+        # A skewed distribution's mean can fall outside its central interval.
+        bulk, tail = (number(profile[k]) for k in ("ess_bulk_min", "ess_tail_min"))
+        bfmi = min(series(profile["ebfmi"], 4))
+        if (
+            any(lo > hi for lo, hi in zip(lower, upper, strict=True))
+            or min(bulk, tail) < 400
+            or bfmi < 0.30
+            or any(
+                type(profile[k]) is not int or profile[k] != 0
+                for k in ("depth_hits", "divergences")
+            )
+            or any(
+                validation.get(k) is not True
+                for k in (
+                    "ess_bulk_ok",
+                    "ess_tail_ok",
+                    "ebfmi_ok",
+                    "no_divergences",
+                    "no_depth_hits",
+                )
+            )
+        ):
+            raise ValueError("Invalid Stan interval or chain diagnostics")
+        result.update(ess_bulk_min=bulk, ess_tail_min=tail, ebfmi_min=bfmi)
+    return result
+
+
 def audit(report: dict[str, Any]) -> dict[str, Any]:
     if report.get("schema") != "gnn.backend_survey/v1" or not report.get("run_id"):
         raise ValueError("Expected one versioned GNN survey")
@@ -86,6 +185,7 @@ def audit(report: dict[str, Any]) -> dict[str, Any]:
     seen = set()
     by_backend: dict[str, Counter[str]] = {fw: Counter() for fw in frameworks}
     diagnostics = []
+    stan_checks = []
     times: dict[str, list[float]] = {fw: [] for fw in frameworks}
     for row in report["rows"]:
         model, fw, status = row["model_id"], row["framework"], row["status"]
@@ -110,6 +210,8 @@ def audit(report: dict[str, Any]) -> dict[str, Any]:
         }:
             raise ValueError("Unknown cell status")
         by_backend[fw][status] += 1
+        if checked := check_stan(row):
+            stan_checks.append(checked)
         if status != "posterior":
             if "energy" in row or "views" in row:
                 raise ValueError("Non-posterior cell claimed evidence")
@@ -141,6 +243,7 @@ def audit(report: dict[str, Any]) -> dict[str, Any]:
         "cell_count": len(seen),
         "counts": by_backend,
         "filter_checks": diagnostics,
+        "stan_checks": stan_checks,
         "posterior_median_seconds": {k: median(v) if v else None for k, v in times.items()},
     }
 
