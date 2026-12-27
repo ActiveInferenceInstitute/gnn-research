@@ -3,3 +3,28 @@
 Work from a clean checkout of [main](https://github.com/ActiveInferenceInstitute/gnn-research). Run `PYTHON=python3.15 sh run.sh check`, then repeat with Python 3.14. Check changes against the [model documentation](methods.md) and declared settings. The earlier repository identifiers are retained for digest verification. A study ID in a receipt is independent of the current branch name.
 
 Use a new dated protocol for changes to a frozen input. Review code and parameters before releasing test labels. Keep failed runs and report negative findings. Confirm independent reproduction before replacing a generated result. See [reproduction](release.md) for the public evidence boundary.
+
+## RxInfer 6.4.0 for new studies
+
+The [2026-12-26 draft lock](../protocols/2026-12-26-rxinfer-6.4/methods.lock.json) pins a successor Julia worker and environment while reusing the canonical non-RxInfer methods. It is not a published methods release and does not introduce scientific results. Existing registrations and their replay still use the original lock and worker.
+
+From the repository root with Julia **1.13.4** on `PATH` and the pinned dependencies already installed in the selected Julia depot, verify those package sources before running the successor directly on a synthetic batch. The worker runs only if depot verification succeeds:
+
+```sh
+rx="$PWD/protocols/2026-12-26-rxinfer-6.4/rx"
+export JULIA_LOAD_PATH='@:@stdlib' JULIA_PKG_OFFLINE=true JULIA_PKG_SERVER=''
+julia --startup-file=no --history-file=no --project="$rx" "$rx/verify_depot.jl" &&
+  julia --startup-file=no --history-file=no --project="$rx" "$rx/worker.jl" <<'JSON'
+{"rows":[{"study":"synthetic","phase":"example","wins":2,"losses":1,"ties":1,"shape":0.5}],"filters":[]}
+JSON
+```
+
+To stage the draft, use a domain checkout with its existing `domain.json`, `methods.lock.json`, and `round.lock.json`, before it has any registered study. The second command checks the installed bytes without writing:
+
+```sh
+consumer=/path/to/unregistered-domain-checkout
+python3.15 scripts/export_public.py "$consumer" --rxinfer-6-4 --apply
+python3.15 scripts/export_public.py "$consumer" --rxinfer-6-4
+```
+
+Without `--rxinfer-6-4`, the exporter still selects the original locked methods. The exporter refuses to write to a checkout containing either `studies/*/protocol.json` or the legacy `studies/*/freeze.json`, including when switching back from the draft. Read-only checks remain available.
