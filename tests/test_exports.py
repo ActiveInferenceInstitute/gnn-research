@@ -31,6 +31,36 @@ class Exports(TestCase):
             m.export(self.root, apply=True)
         self.assertEqual(p.read_text(), "uncommitted")
 
+    def test_sibling_consumer_from_both_entry_points(self):
+        consumer = Path("..") / self.root.name
+        with tempfile.TemporaryDirectory(dir=self.root.parent) as sibling:
+            for script, flags in (
+                ("export_public.py", ["--apply"]),
+                ("export_public.py", []),
+                ("export_methods.py", []),
+            ):
+                with self.subTest(script=script, flags=flags):
+                    if script == "export_methods.py":
+                        (self.root / "run.sh").unlink()
+                    result = subprocess.run(
+                        [sys.executable, m.HUB / "scripts" / script, consumer, *flags],
+                        cwd=sibling,
+                        capture_output=True,
+                        text=True,
+                    )
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                    self.assertEqual(
+                        result.stdout.strip(), f"{len(self.entries)} locked files checked"
+                    )
+                    self.assertEqual(m.export(self.root), len(self.entries))
+
+    def test_consumer_symlink_refused(self):
+        link = self.root / "alias"
+        link.symlink_to(self.root, target_is_directory=True)
+        with self.assertRaisesRegex(ValueError, "supply a domain checkout"):
+            m.export(link, apply=True)
+        self.assertFalse((self.root / "run.sh").exists())
+
     def test_unrecorded_local_edits(self):
         runner = "public_core/gnn_round/native.py"
         lock = self.root / "round.lock.json"
