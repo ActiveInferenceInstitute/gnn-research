@@ -12,7 +12,7 @@ def sha(p):
 
 
 def inventory(target, *, rxinfer_6_4=False):
-    if target == HUB or target.is_symlink() or not (target / "domain.json").is_file():
+    if target.is_symlink() or target.resolve() == HUB or not (target / "domain.json").is_file():
         raise ValueError("supply a domain checkout")
     methods_root = HUB / "protocols/2026-12-26-rxinfer-6.4" if rxinfer_6_4 else HUB
     methods_lock = methods_root / "methods.lock.json"
@@ -75,6 +75,9 @@ def _check_unregistered(studies):
 
 def export(target, apply=False, *, rxinfer_6_4=False):
     entries = inventory(target, rxinfer_6_4=rxinfer_6_4)
+    # Check the supplied checkout for a symlink before normalizing sibling paths.
+    # Keep the individual destinations unresolved so links below it are refused.
+    target = target.resolve(strict=True)
     changes = []
     for path, (src, h, prior) in entries.items():
         f = target / path
@@ -133,6 +136,6 @@ if __name__ == "__main__":
     p.add_argument("--rxinfer-6-4", action="store_true", help="Select the dated RxInfer 6.4.0 draft")
     args = p.parse_args()
     print(
-        export(args.consumer.absolute(), args.apply, rxinfer_6_4=args.rxinfer_6_4),
+        export(args.consumer, args.apply, rxinfer_6_4=args.rxinfer_6_4),
         "locked files checked",
     )

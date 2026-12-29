@@ -6,7 +6,7 @@ else:
 
 
 def export(target):
-    return checked_export(target.absolute(), apply=True)
+    return checked_export(target, apply=True)
 
 
 if __name__ == "__main__":
