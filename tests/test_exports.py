@@ -1,12 +1,13 @@
 """Build a disposable consumer from the canonical reviewed inputs."""
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
-import shutil
 from pathlib import Path
 from unittest import TestCase
 from unittest.mock import patch
+
 from scripts import export_public as m
 
 

@@ -1,7 +1,8 @@
+import unittest
 from copy import deepcopy
 from pathlib import Path
-import unittest
-from gnn_research.registry import index, load, resolve, archive_identity
+
+from gnn_research.registry import archive_identity, index, load, resolve
 
 
 class RegistryTests(unittest.TestCase):

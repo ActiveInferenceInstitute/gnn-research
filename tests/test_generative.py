@@ -1,5 +1,6 @@
-from dataclasses import replace
 import unittest
+from dataclasses import replace
+
 from scripts import generative as m
 
 

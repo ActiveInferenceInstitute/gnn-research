@@ -1,8 +1,11 @@
 """Historical Edition 7 generator. Only for rebuilding that revision from source."""
+import json
+import os
+import subprocess as sp
+import sys
 from pathlib import Path
-import json, subprocess as sp, sys, re, os
+
 import yaml
-from statistics import mean
 
 TITLES={
 'H':'What a reproducible experiment can establish about independent evidence',

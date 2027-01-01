@@ -1,5 +1,6 @@
-from copy import deepcopy
 import unittest
+from copy import deepcopy
+
 from dispatch import PLAN, verify
 
 

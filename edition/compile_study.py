@@ -1,7 +1,13 @@
 """Author a self-contained paired study from a reviewed component and the installed Core reader."""
+import argparse
+import hashlib
+import importlib.util
+import json
+import sys
 from pathlib import Path
-import argparse, importlib.util, json, sys, hashlib
+
 from gnn.model_record import read_model
+
 
 def write(path,data):
     path.write_text(json.dumps(data,indent=2,ensure_ascii=False,allow_nan=False,sort_keys=True)+'\n')

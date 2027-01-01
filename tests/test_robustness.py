@@ -1,8 +1,8 @@
 import json
 import unittest
 
-from scripts.robustness import ROOT, case, measure
 from scripts.paper_data import PLAN, receipt
+from scripts.robustness import ROOT, case, measure
 
 
 class ReportRobustnessTests(unittest.TestCase):
@@ -23,6 +23,7 @@ class ReportRobustnessTests(unittest.TestCase):
 
     def test_checkout_digest_tracks_each_observed_value(self):
         from hashlib import sha256
+
         from scripts.paper_data import encode
 
         example = receipt(PLAN[2])
