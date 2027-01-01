@@ -1,13 +1,13 @@
 """Assemble or inspect an independently restorable, checksum-bound release."""
 import argparse
-from pathlib import Path
 import hashlib
 import json
 import os
 import subprocess
 import sys
 import tempfile
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ARCHIVE = "AII-GNN-Restart.zip"
 DIRECTORIES = ("Studies", "Program", "Backends", "GNN-Toolchain-Changes")

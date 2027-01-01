@@ -1,8 +1,8 @@
 """Render the shared methods companion offline using Pandoc and XeLaTeX."""
 
 import argparse
-from pathlib import Path
 import subprocess
+from pathlib import Path
 from tempfile import TemporaryDirectory
 
 

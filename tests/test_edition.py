@@ -1,19 +1,20 @@
 """Compatibility entry point for gnn_research.test_edition with upgraded presentation checks."""
 
-from base64 import b64decode
-from dataclasses import dataclass
-from hashlib import sha256
-from pathlib import Path
-from urllib.parse import unquote
 import json
 import math
 import re
 import sys
 import unittest
+from base64 import b64decode
+from dataclasses import dataclass
+from hashlib import sha256
+from pathlib import Path
+from urllib.parse import unquote
 
 base = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(base / "packages"), str(base)]
 from gnn_research import test_edition as _previous  # noqa: E402
+
 from scripts.offline import Audit, digest  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]

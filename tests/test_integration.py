@@ -1,7 +1,7 @@
 """Compatibility entry point for gnn_research.test_integration with upgraded figure count."""
 
-from pathlib import Path
 import sys
+from pathlib import Path
 
 base = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(base / "packages"), str(base)]
